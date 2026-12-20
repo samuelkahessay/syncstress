@@ -1,0 +1,40 @@
+/* cohort-rain and retrodesign (fig_cohorts.js). */
+.cr-controls, .rd-controls { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+.rd-control-label { font-size: 13px; color: var(--text-secondary); }
+
+.cr-panel + .cr-panel { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--rule); }
+.cr-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 13px; line-height: 1.4; margin-bottom: 2px; }
+.cr-name { font-weight: 650; color: var(--text-primary); }
+.cr-meta { color: var(--text-secondary); }
+.cr-count { margin-left: auto; font-weight: 600; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+.cr-stage { position: relative; border-radius: var(--radius-control); }
+.cr-stage > canvas, .cr-stage > svg { position: absolute; left: 0; top: 0; }
+.cr-stage > svg { pointer-events: none; }
+.cr-stage:focus { outline: none; }
+.cr-stage:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.wb-svg .cr-cursor { fill: var(--text-primary); fill-opacity: 0.06; stroke: var(--focus); stroke-width: 1; }
+.wb-svg .cr-hover { fill: none; stroke: var(--text-primary); stroke-width: 1.5; }
+.wb-svg .cr-bracket { fill: none; stroke: var(--text-secondary); stroke-width: 1.25; }
+.cr-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: 0; }
+
+.rd-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 16px; margin: 2px 0 6px; }
+.rd-stat-label { font-size: 13px; color: var(--text-secondary); }
+.rd-stat-value { font-size: 22px; font-weight: 650; line-height: 1.2; color: var(--text-primary); letter-spacing: -0.01em; }
+.rd-stat-hint { font-size: 12.5px; line-height: 1.35; color: var(--text-secondary); }
+.wb-svg .rd-band { fill: var(--text-primary); fill-opacity: 0.035; }
+.wb-svg .rd-mid { fill: var(--neutral-mark); fill-opacity: 0.55; }
+.wb-svg .rd-left { fill: var(--series-1); }
+.wb-svg .rd-right { fill: var(--series-2); }
+.wb-svg .rd-cut-line { stroke: var(--text-tertiary); stroke-width: 1; }
+.wb-svg .rd-curve { fill: none; stroke: var(--text-secondary); stroke-width: 1.5; stroke-linejoin: round; }
+.wb-svg .rd-hit { fill: transparent; }
+.wb-svg .rd-hit:hover { fill: var(--text-primary); fill-opacity: 0.04; }
+.wb-svg .rd-hit:focus { outline: none; }
+.wb-svg .rd-hit:focus-visible { fill: var(--text-primary); fill-opacity: 0.05; stroke: var(--focus); stroke-width: 2; }
+
+@media (max-width: 520px) {
+  .cr-count { margin-left: 0; }
+  .rd-stats { gap: 8px 10px; }
+  .rd-stat-value { font-size: 19px; }
+  .rd-stat-hint { font-size: 12px; }
+}
