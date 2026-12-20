@@ -12,6 +12,11 @@ from syncstress import design, workbench
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "src" / "syncstress" / "assets"
 NODE = shutil.which("node")
+PAGE_SCRIPTS = workbench.scripts()
+
+
+def _page_js(include_calc: bool = False) -> dict[str, str]:
+    return {p.name: p.read_text() for p in PAGE_SCRIPTS if include_calc or p.name != "calc.js"}
 
 
 def test_markdown_subset():
@@ -46,7 +51,16 @@ def _data(page: str) -> dict:
 def test_page_is_self_contained(page):
     assert not re.search(r'<(script|img|link|iframe)[^>]+(src|href)="https?://', page)
     assert "@import" not in page and "fetch(" not in page and "XMLHttpRequest" not in page
-    assert "__DATA__" not in page and "/*__" not in page
+    assert "__DATA__" not in page and "/*__" not in page and "<!--__" not in page
+
+
+def test_page_loads_every_script_once_in_order(page):
+    """The formulas, then the kit, then every figure file by name, then the views that place the figures."""
+    names = [p.name for p in PAGE_SCRIPTS]
+    assert names[:2] == ["calc.js", "kit.js"] and names[-1] == "views.js"
+    assert names[2:-1] == sorted(n for n in names if n.startswith("fig_")) and "fig_legacy.js" in names
+    loaded = re.findall(r"<script>/\* (\S+\.js) \*/", page)
+    assert loaded == names
 
 
 def test_page_says_the_data_are_synthetic(page):
@@ -66,19 +80,33 @@ def test_page_carries_every_claim_source_and_check(page):
 
 
 def test_every_citation_button_in_the_page_points_to_a_claim(page):
+    """Any claim id quoted in a page script is a citation, as is every cite button in the documents."""
     data = _data(page)
     known = {c["id"] for c in data["claims"]}
     in_docs = set(re.findall(r'data-claim=\\?"(C-[A-Z0-9-]+)', json.dumps(data["docs"])))
-    in_app = set(re.findall(r'"data-claim": "(C-[A-Z0-9-]+)"', (ASSETS / "app.js").read_text()))
+    in_js = {cid for js in _page_js().values() for cid in re.findall(r"[\"'`](C-[A-Z]+-[A-Z0-9-]+)[\"'`]", js)}
     dag = {c for e in data["dag"]["edges"] for c in e["claims"]}
-    assert in_docs and in_app
-    assert (in_docs | in_app | dag) <= known, sorted((in_docs | in_app | dag) - known)
+    assert in_docs and in_js
+    assert (in_docs | in_js | dag) <= known, sorted((in_docs | in_js | dag) - known)
 
 
 @pytest.mark.skipif(NODE is None, reason="node is not installed")
-@pytest.mark.parametrize("name", ["calc.js", "app.js"])
+@pytest.mark.parametrize("name", [p.name for p in PAGE_SCRIPTS])
 def test_scripts_parse(name):
     subprocess.run([NODE, "--check", str(ASSETS / name)], check=True)
+
+
+# Conventional levels a script may write as a percentage: the residual-variance bound, the nominal test level,
+# the planning power targets, the confidence level, and full width. Anything else is a result and must come from DATA.
+CONVENTIONAL_PERCENTAGES = {"1", "5", "50", "80", "95", "100"}
+
+
+@pytest.mark.parametrize("name", [n for n in _page_js()])
+def test_no_page_script_types_a_result(name):
+    """Rule: in every page script except calc.js, a number written directly before a % sign is a typed result unless it
+    is one of the conventional levels above. Modulo is written with spaces (`i % 2`), so it never matches."""
+    typed = [m for m in re.findall(r"(?<![\w.])(\d+(?:\.\d+)?)%", _page_js()[name]) if m not in CONVENTIONAL_PERCENTAGES]
+    assert not typed, f"{name} types these percentages instead of reading them from DATA: {typed}"
 
 
 @pytest.mark.skipif(NODE is None, reason="node is not installed")
@@ -113,24 +141,46 @@ def test_browser_calculator_agrees_with_python():
 
 def test_the_page_uses_one_definition_of_reliability():
     """Power on the page must come from the score reliability, as in the Python package."""
-    app = (ASSETS / "app.js").read_text()
-    assert "C.scoreReliability(" in app and "C.slopeReliability(" not in app
+    scripts = _page_js()
+    assert any("C.scoreReliability(" in js for js in scripts.values())
+    assert not [name for name, js in scripts.items() if "C.slopeReliability(" in js]
 
 
-def test_the_page_uses_the_same_residual_variance_as_the_audit():
-    from syncstress.audit import OTHER_R2
+def test_the_page_uses_the_audits_constants(page):
+    """The calculator reads its residual variance and planning variances from DATA, which holds the audit's own values."""
+    from syncstress.audit import OTHER_R2, PLANNING
 
-    app = (ASSETS / "app.js").read_text()
-    assert f"C.interactionSe(nOut, rel, {OTHER_R2:.2f})" in app
-    assert f"C.nForPower(calc.effect, rel, 0.8, 0.05, {OTHER_R2:.2f})" in app
+    constants = _data(page)["constants"]
+    assert constants["other_r2"] == OTHER_R2
+    assert constants["planning"] == PLANNING
 
 
-def test_calculator_presets_match_the_scenarios():
+def test_the_page_designs_are_the_scenarios(page):
     from syncstress.scenarios import PROPOSED, PUBLISHED
 
-    app = (ASSETS / "app.js").read_text()
-    assert f'"Proposed design": {{ dyads: {PROPOSED.n_dyads}, attrition: {PROPOSED.attrition_rate * 100:.0f}, minutes: {PROPOSED.n_epochs // 4},' in app
-    assert f'"Published design": {{ dyads: {PUBLISHED.n_dyads}, attrition: {PUBLISHED.attrition_rate * 100:.0f}, minutes: {PUBLISHED.n_epochs // 4},' in app
+    designs = _data(page)["designs"]
+    for name, params in (("published", PUBLISHED), ("proposed", PROPOSED)):
+        assert designs[name] == {
+            "n_dyads": params.n_dyads, "n_epochs": params.n_epochs, "attrition_rate": params.attrition_rate,
+            "epoch_seconds": workbench.EPOCH_SECONDS,
+        }
+
+
+def test_the_page_carries_the_example_cohort_and_first_stage_check(page):
+    import csv
+
+    data = _data(page)
+    dyads = data["example"]["dyads"]
+    with (ROOT / "examples" / "SYNTHETIC_dyads.csv").open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    with (ROOT / "examples" / "SYNTHETIC_epochs.csv").open(newline="") as f:
+        first = [r for r in csv.DictReader(f) if r["dyad_id"] == rows[0]["dyad_id"]]
+    assert [d["id"] for d in dyads] == [r["dyad_id"] for r in rows]
+    assert dyads[0]["mother"] == [float(r["mother_rsa"]) for r in sorted(first, key=lambda r: int(r["epoch"]))]
+    assert all(len(d["mother"]) == len(d["infant"]) == data["designs"]["published"]["n_epochs"] for d in dyads)
+    missing = [d for d in dyads if d["outcome"] is None]
+    assert len(missing) == sum(1 for r in rows if not r["child_internalizing"])
+    assert data["first_stage_error_check"] == json.loads((ROOT / "results" / "first_stage_error_check.json").read_text())
 
 
 def test_the_page_data_is_strict_json_even_when_a_result_is_missing():

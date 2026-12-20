@@ -5,6 +5,7 @@ results/*.json. Nothing is computed here except counts for the summary tiles.
 """
 from __future__ import annotations
 
+import csv
 import html
 import json
 import math
@@ -26,6 +27,8 @@ NODES = {
     "NEURO": ("Neuroimaging", "What is and is not known about brain measures here."),
     "CONTEXT": ("People and cohort", "Public descriptions used as starting points only."),
 }
+# The published method's epoch length [C-LAN-02]. The simulator counts epochs, not seconds.
+EPOCH_SECONDS = 15
 DOCS = (
     ("brief", "Reviewer brief"),
     ("scientific_case", "Scientific case"),
@@ -120,6 +123,40 @@ def _json(path: Path, default=None):
     return json.loads(path.read_text()) if path.exists() else default
 
 
+def _number(text: str) -> float | None:
+    return float(text) if text else None
+
+
+def _example() -> dict:
+    """The synthetic example cohort, one record per dyad with its epoch series in order."""
+    folder = ROOT / "examples"
+    epochs: dict[str, list[dict]] = {}
+    with (folder / "SYNTHETIC_epochs.csv").open(newline="") as f:
+        for row in csv.DictReader(f):
+            epochs.setdefault(row["dyad_id"], []).append(row)
+    dyads = []
+    with (folder / "SYNTHETIC_dyads.csv").open(newline="") as f:
+        for row in csv.DictReader(f):
+            series = sorted(epochs.get(row["dyad_id"], []), key=lambda r: int(r["epoch"]))
+            dyads.append({
+                "id": row["dyad_id"],
+                "mother": [_number(r["mother_rsa"]) for r in series],
+                "infant": [_number(r["infant_rsa"]) for r in series],
+                "exposure": _number(row["maternal_symptoms"]),
+                "outcome": _number(row["child_internalizing"]),
+            })
+    return {"dyads": dyads}
+
+
+def _design(params) -> dict:
+    return {
+        "n_dyads": params.n_dyads,
+        "n_epochs": params.n_epochs,
+        "attrition_rate": params.attrition_rate,
+        "epoch_seconds": EPOCH_SECONDS,
+    }
+
+
 def collect() -> dict:
     """Everything the page shows, read from the files that hold it."""
     evidence = ROOT / "evidence"
@@ -130,7 +167,8 @@ def collect() -> dict:
     for entry in published["values"]:
         entry["status"] = status.get(entry["key"], "not checked")
     scenarios = [_json(p) for p in sorted((ROOT / "results" / "scenarios").glob("*.json"))]
-    from .scenarios import SCENARIOS
+    from .audit import OTHER_R2, PLANNING
+    from .scenarios import PROPOSED, PUBLISHED, SCENARIOS
 
     order = {s.key: i for i, s in enumerate(SCENARIOS)}
     scenarios.sort(key=lambda s: order.get(s["key"], 99))
@@ -152,6 +190,10 @@ def collect() -> dict:
         "dag": _json(evidence / "dag.json"),
         "scenarios": scenarios,
         "grid": _json(ROOT / "results" / "design_grid.json", {"cells": []}),
+        "first_stage_error_check": _json(ROOT / "results" / "first_stage_error_check.json"),
+        "example": _example(),
+        "designs": {"published": _design(PUBLISHED), "proposed": _design(PROPOSED)},
+        "constants": {"other_r2": OTHER_R2, "planning": dict(PLANNING)},
         "docs": docs,
     }
 
@@ -167,15 +209,34 @@ def _finite(value):
     return value
 
 
+def scripts() -> list[Path]:
+    """The page's scripts in load order: the formulas, the kit, every figure, then the views that place them."""
+    return [ASSETS / "calc.js", ASSETS / "kit.js", *sorted(ASSETS.glob("fig_*.js")), ASSETS / "views.js"]
+
+
+def styles() -> list[Path]:
+    return [ASSETS / "app.css", *sorted(ASSETS.glob("fig_*.css"))]
+
+
+def _script_tags() -> str:
+    tags = []
+    for path in scripts():
+        source = path.read_text()
+        if "</script" in source.lower():
+            raise ValueError(f"{path.name} contains </script, which would end its script element early")
+        # One element per file, so a syntax error in one figure file leaves the rest of the page running.
+        tags.append(f"<script>/* {path.name} */\n{source}</script>")
+    return "\n".join(tags)
+
+
 def build(out: Path | None = None) -> Path:
     out = out or ROOT / "workbench" / "index.html"
     # Python writes NaN into JSON and a browser refuses to parse it, which would leave the page blank.
     data = _finite(collect())
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False).replace("</", "<\\/")
     page = (ASSETS / "page.html").read_text()
-    page = page.replace("/*__CSS__*/", (ASSETS / "app.css").read_text())
-    page = page.replace("/*__CALC__*/", (ASSETS / "calc.js").read_text())
-    page = page.replace("/*__APP__*/", (ASSETS / "app.js").read_text())
+    page = page.replace("/*__CSS__*/", "\n".join(path.read_text() for path in styles()))
+    page = page.replace("<!--__SCRIPTS__-->", _script_tags())
     page = page.replace('"__DATA__"', payload)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page)
