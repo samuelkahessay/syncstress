@@ -1,0 +1,72 @@
+/* fig_evidence.js: the claim map, the published fan and the variance U. */
+
+/* Context claims are content, so their gray is a step darker than --neutral-mark to clear 3:1 on the surface. */
+:root { --ev-context-mark: #8a8a8a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ev-context-mark: #7a7a7a; } }
+:root[data-theme="dark"] { --ev-context-mark: #7a7a7a; }
+
+/* ------------------------------------------------------------- claim map */
+.ev-map { container-type: inline-size; --ev-pitch: 20px; --ev-gap: 10px; }
+.ev-head, .ev-row { display: grid; column-gap: 16px;
+  grid-template-columns: minmax(150px, 1fr) minmax(0, calc(var(--ev-marks) * var(--ev-pitch) + 2 * var(--ev-gap))); }
+.ev-zones { display: grid; column-gap: var(--ev-gap); }
+.ev-row { border-top: 1px solid var(--rule); }
+.ev-row:last-child { border-bottom: 1px solid var(--rule); }
+.ev-row.is-on { background: var(--surface-2); box-shadow: inset 3px 0 0 var(--text-primary); }
+.ev-map[data-node] .ev-row:not(.is-on) .ev-zones { opacity: 0.32; }
+
+/* A zone name wider than its zone overflows outward (grid items aligned to an edge overflow on the other side). */
+.ev-zone-name { font-size: 12.5px; line-height: 1.3; color: var(--text-secondary); padding: 0 0 6px; white-space: nowrap; }
+.ev-zone-name[data-stance="supports"] { justify-self: end; }
+.ev-zone-name[data-stance="context"] { justify-self: center; }
+.ev-zone-name[data-stance="challenges"] { justify-self: start; }
+.ev-short { display: none; }
+
+.ev-zone { display: flex; flex-wrap: wrap; align-content: center; padding: 5px 0; min-height: calc(var(--ev-pitch) + 10px); }
+/* Supports stack leftward from the centre: the first mark in the DOM sits nearest the context zone. */
+.ev-zone[data-stance="supports"] { flex-direction: row-reverse; }
+.ev-zone[data-stance="context"] { justify-content: center; box-shadow: -1px 0 0 var(--grid), 1px 0 0 var(--grid); }
+
+.ev-node { appearance: none; display: flex; flex-direction: column; gap: 1px; align-self: center; text-align: left; font: inherit; color: inherit;
+  background: none; border: 0; border-radius: var(--radius-control); padding: 6px 8px 6px 10px; cursor: pointer; }
+.ev-node:hover { background: var(--surface-hover); }
+.ev-nhead { font-size: 13.5px; line-height: 1.3; }
+.ev-nid { font: 600 12px var(--font-mono); color: var(--text-secondary); }
+.ev-ntitle { font-weight: 650; }
+.ev-nsum { font-size: 12px; line-height: 1.35; color: var(--text-secondary); }
+
+.ev-mark { appearance: none; flex: none; display: grid; place-items: center; width: var(--ev-pitch); height: var(--ev-pitch); margin: 0; padding: 0;
+  border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.ev-mark:hover, .ev-mark:focus-visible { background: var(--surface-hover); }
+.ev-mark:hover .ev-glyph, .ev-mark:focus-visible .ev-glyph { transform: scale(1.2); }
+.ev-mark:focus-visible { outline: 2px solid var(--focus); outline-offset: -1px; }
+
+.ev-glyph { display: block; width: 13px; height: 13px; overflow: visible; }
+.ev-glyph .fill { fill: currentColor; }
+.ev-glyph .hollow { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-dasharray: 2.6 1.9; }
+.ev-supports { color: var(--series-1); }
+.ev-challenges { color: var(--series-2); }
+.ev-context { color: var(--ev-context-mark); }
+.ev-ink { color: var(--text-secondary); }
+.ev-legend .ev-glyph { width: 12px; height: 12px; }
+.ev-legend-break { flex-basis: 100%; height: 0; }
+
+@container (max-width: 600px) {
+  .ev-head, .ev-row { grid-template-columns: minmax(0, 1fr); }
+  .ev-head > span:first-child { display: none; }
+  .ev-node { padding: 8px 6px 2px; }
+  .ev-nsum { display: none; }
+  .ev-long { display: none; }
+  .ev-short { display: inline; }
+}
+
+/* ------------------------------------------------ published fan, variance U */
+.ev-panels { display: grid; gap: 20px; }
+.ev-panels.two-up { grid-template-columns: 1fr 1fr; gap: 28px; }
+.ev-panel { min-width: 0; }
+.ev-panel-title { font-size: 13.5px; font-weight: 600; margin: 0 0 4px; }
+.ev-panel-letter { font-weight: 700; }
+.wb-svg .ev-hit { fill: transparent; }
+.wb-svg .ev-ink-line { stroke: var(--text-primary); }
+.wb-svg .ev-range { fill: var(--ev-context-mark); }
+.wb-svg text.ev-sublabel { fill: var(--text-tertiary); }
