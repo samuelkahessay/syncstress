@@ -1,0 +1,94 @@
+/* fig_worlds.js: the world matrix, the hidden-moderator dose, the impostors and the decision rule.
+   --wf-wald is the robust Wald line beside the likelihood-ratio line (--series-2). The pair passes the palette
+   validator in each theme: light #f47230/#943a03, dark #e76624/#a3400c. */
+:root { --wf-wald: #943a03; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --wf-wald: #a3400c; } }
+:root[data-theme="dark"] { --wf-wald: #a3400c; }
+
+.wf-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Shared row furniture: the truth chip, a row's title and its secondary line. */
+.wf-truth { display: inline-block; font: 600 11.5px/1.35 var(--font-sans); padding: 0 6px; border-radius: var(--radius-control);
+  border: 1px solid var(--rule-strong); color: var(--text-secondary); white-space: nowrap; }
+.wf-truth-buffers { border: 1.5px solid var(--series-1); color: var(--text-primary); }
+.wf-row-title { display: block; font: 600 13.5px/1.35 var(--font-sans); color: var(--text-primary); }
+.wf-row-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 4px; font-size: 12.5px; color: var(--text-secondary); }
+
+/* SVG marks: a 2px surface ring keeps overlapping marks apart. */
+.wb-svg .wf-mark { stroke: var(--surface-1); stroke-width: 2; }
+.wb-svg .wf-ring { fill: var(--surface-1); stroke-width: 2.5; }
+.wb-svg .wf-whisker { fill: none; stroke-width: 1.5; stroke-linecap: round; }
+.wb-svg .wf-leader { fill: none; stroke: var(--text-tertiary); stroke-width: 1; }
+.wb-svg text.wf-annot { fill: var(--text-primary); paint-order: stroke; stroke: var(--surface-1); stroke-width: 4px; stroke-linejoin: round; }
+.wb-svg text.wf-ref-label { fill: var(--text-primary); font-weight: 600; }
+.wf-inline-legend { margin-top: 6px; }
+
+/* ------------------------------------------------------------- matrix */
+.wf-matrix-scroll { overflow-x: auto; overscroll-behavior-x: contain; }
+.wf-matrix { width: 100%; min-width: 860px; table-layout: fixed; border-collapse: separate; border-spacing: 0; font: 13px/1.3 var(--font-sans); }
+.wf-matrix th, .wf-matrix td { border-bottom: 0; background: none; padding: 0; vertical-align: middle; }
+.wf-matrix thead th { font: 600 12.5px/1.3 var(--font-sans); color: var(--text-secondary); text-align: center; vertical-align: bottom;
+  padding: 0 4px 8px; border-bottom: 1px solid var(--rule-strong); cursor: help; }
+.wf-matrix thead th.wf-world-head { text-align: left; padding-left: 10px; cursor: default; }
+.wf-matrix .wf-world { width: 35%; position: sticky; left: 0; z-index: 1; background: var(--surface-1); text-align: left; }
+/* The truth chip follows the title's last word, so a row label wraps to as few lines as it can. */
+.wf-world-inner { display: block; padding: 5px 8px 5px 10px; line-height: 1.5; }
+.wf-world-inner .wf-truth { margin-left: 6px; vertical-align: 1px; }
+.wf-rowbtn { display: inline; appearance: none; border: 0; background: none; padding: 0; margin: 0; font: 600 13px/1.35 var(--font-sans);
+  color: var(--text-primary); text-align: left; cursor: pointer; border-radius: 2px; }
+.wf-matrix-scroll.is-narrow .wf-matrix { min-width: 660px; }
+.wf-matrix-scroll.is-narrow .wf-world { width: 172px; }
+.wf-matrix-scroll.is-narrow .wf-world-inner { padding: 3px 6px 3px 4px; line-height: 1.4; }
+.wf-matrix-scroll.is-narrow .wf-rowbtn { font-size: 12px; }
+.wf-matrix-scroll.is-narrow .wf-truth { margin-left: 4px; font-size: 11px; padding: 0 4px; }
+.wf-matrix-scroll.is-narrow .wf-group-label { left: 4px; padding-left: 4px; }
+.wf-matrix-scroll.is-narrow .wf-box { font-size: 12px; }
+.wf-group th { text-align: left; padding: 16px 0 6px; border-bottom: 1px solid var(--rule); }
+.wf-matrix tbody:first-of-type .wf-group th { padding-top: 10px; }
+.wf-group-label { position: sticky; left: 10px; display: inline-flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; padding-left: 10px; }
+.wf-group-name { font-weight: 650; font-size: 13.5px; color: var(--text-primary); }
+.wf-group-size { font-weight: 400; font-size: 12.5px; color: var(--text-secondary); }
+.wf-row { cursor: pointer; }
+.wf-row > * { border-bottom: 1px solid var(--rule); }
+.wf-row:hover > * { background: var(--surface-hover); }
+.wf-row.is-selected > * { background: var(--surface-2); }
+.wf-row.is-selected > .wf-world { box-shadow: inset 3px 0 0 var(--text-primary); }
+.wf-cell { padding: 3px 3px; text-align: center; }
+.wf-matrix .wf-control { border-left: 1px solid var(--rule-strong); }
+.wf-box { display: flex; align-items: center; justify-content: center; gap: 3px; min-height: 28px; border-radius: var(--radius-control);
+  font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wf-box.wf-quiet { color: var(--text-secondary); font-weight: 400; }
+.wf-flag { font-size: 9px; line-height: 1; }
+.wf-missing { color: var(--text-tertiary); }
+
+.wf-legend { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 28px; font-size: 12.5px; color: var(--text-secondary); }
+.wf-key { display: inline-flex; align-items: center; gap: 7px; }
+.wf-ramp-key { display: grid; gap: 4px; justify-items: start; }
+.wf-key-label { max-width: 300px; line-height: 1.35; }
+.wf-ramp { display: block; width: 200px; height: 10px; border-radius: 3px; }
+.wf-ramp-ticks { position: relative; display: block; width: 200px; height: 15px; font-variant-numeric: tabular-nums; }
+.wf-ramp-tick { position: absolute; top: 0; transform: translateX(-50%); font-size: 11.5px; line-height: 15px; white-space: nowrap; }
+.wf-ramp-tick.is-first { transform: none; }
+.wf-ramp-tick.is-last { transform: translateX(-100%); }
+.wf-key-swatch { display: inline-block; width: 26px; height: 16px; border: 1px solid var(--rule-strong); border-radius: var(--radius-control); }
+.wf-key-dash { display: inline-block; width: 26px; text-align: center; color: var(--text-tertiary); }
+
+/* ---------------------------------------------------------- impostors */
+.wf-imp { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; row-gap: 4px; }
+.wf-imp .wf-imp-label { padding-top: 14px; }
+.wf-imp.is-wide { row-gap: 10px; }
+.wf-imp.is-wide .wf-imp-label { padding-top: 0; }
+.wf-imp-reading { margin: 0; font: 13.5px/1.45 var(--font-sans); color: var(--text-primary); }
+.wf-imp:not(.is-wide) .wf-imp-reading { color: var(--text-secondary); padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+.wb-svg .wf-track-base { stroke: var(--axis); stroke-width: 1; }
+.wb-svg .wf-connector { stroke: var(--text-tertiary); stroke-width: 2; stroke-linecap: round; }
+
+/* ------------------------------------------------------ decision rule */
+.wf-dec-group { font: 650 13.5px/1.3 var(--font-sans); color: var(--text-primary); padding: 14px 0 6px; border-bottom: 1px solid var(--rule); }
+.wf-dec-group:first-child { padding-top: 2px; }
+.wf-dec-row { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 8px; padding: 12px 0; }
+.wf-dec-row + .wf-dec-row { border-top: 1px solid var(--rule); }
+.wf-bar { display: flex; gap: 2px; height: 28px; }
+.wf-seg { flex: none; height: 28px; border-radius: var(--radius-control); padding-left: 6px; font: 600 12px/28px var(--font-sans);
+  font-variant-numeric: tabular-nums; white-space: nowrap; overflow: visible; cursor: default; }
+.wf-seg:hover { filter: brightness(1.06); }
