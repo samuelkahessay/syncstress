@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "Synchrony stress test: an evidence-to-hypothesis workbench for one published moderation finding"
+message: "If you use this software, please cite it as below, and cite the study it examines."
+type: software
+authors:
+  - family-names: Kahessay
+    given-names: Samuel
+license: MIT
+repository-code: "https://github.com/samuelkahessay/syncstress"
+url: "https://samuelkahessay.github.io/syncstress/"
+version: 0.1.0
+date-released: 2026-12-20
+abstract: >-
+  Sourced evidence, arithmetic on published numbers, a falsifiable study design and a
+  simulation on synthetic data, built around Lan et al. (2024) on mother-infant RSA
+  synchrony as a moderator of the association between maternal postnatal depressive
+  symptoms and child internalizing. Produced by an AI agent with independent review by
+  other AI models. Not reviewed by a domain expert. No cohort or patient data.
+references:
+  - type: article
+    title: "Maternal postnatal depressive symptoms and children's internalizing problems: the moderating role of mother-infant RSA synchrony"
+    authors:
+      - family-names: Lan
+        given-names: Q.
+      - family-names: Zhang
+        given-names: C.
+      - family-names: Lunkenheimer
+        given-names: E.
+      - family-names: Chang
+        given-names: S.
+      - family-names: Li
+        given-names: Z.
+      - family-names: Wang
+        given-names: L.
+    journal: "Development and Psychopathology"
+    volume: 36
+    issue: 4
+    start: 1776
+    end: 1788
+    year: 2024
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/"

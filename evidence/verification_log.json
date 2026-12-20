@@ -1,0 +1,1151 @@
+{
+ "checked_at": "2026-12-20T11:46Z",
+ "records": [
+  {
+   "claim": "C-LAN-01",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "f01987e75e01486b",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-02",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "561d190321c4cd26",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-03",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "e3081a84266fbfa8",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-04",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "ad06ce3976903dfb",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-05",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "09e7118a6a8ef4be",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-06",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "73695127807d69cf",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-07",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "6a9c1732f9341375",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-08",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "3380c5dfde8ad8e8",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-09",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "26e33bdad632f6c1",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-10",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "2f7fb28a11443a91",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-11",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "2844cf76b3ccff13",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-LAN-12",
+   "source": "lan2024",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+   "retrieved_by": "pmcid:PMC10932888",
+   "quote_hash": "579a09ab1787de54",
+   "record_sha256": "8f7eccb5ad93bd39",
+   "record_chars": 168065,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-01",
+   "source": "somers2025",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255825/",
+   "retrieved_by": "pmid:39801007",
+   "quote_hash": "c51ba0c787718bd7",
+   "record_sha256": "638b57f73448d9be",
+   "record_chars": 3427,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-02",
+   "source": "somers2025",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255825/",
+   "retrieved_by": "pmcid:PMC12255825",
+   "quote_hash": "3da1a0f194f3294d",
+   "record_sha256": "27e569b98a6ec59b",
+   "record_chars": 181532,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-03",
+   "source": "west2020",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31750690/",
+   "retrieved_by": "pmid:31750690",
+   "quote_hash": "15afc2b1fe628926",
+   "record_sha256": "6c45ab5a651bcbd3",
+   "record_chars": 3605,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-04",
+   "source": "oshri2023",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36914289/",
+   "retrieved_by": "pmid:36914289",
+   "quote_hash": "6f82046c15f8c102",
+   "record_sha256": "58b875eefcfd4e3c",
+   "record_chars": 3335,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-05",
+   "source": "aitken2026",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488035/",
+   "retrieved_by": "pmid:42585979",
+   "quote_hash": "32f1a4fac1333558",
+   "record_sha256": "b2ab8a1d162cbff4",
+   "record_chars": 3935,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-06",
+   "source": "smith2022",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9693696/",
+   "retrieved_by": "pmid:33563343",
+   "quote_hash": "178989045cc2ebc3",
+   "record_sha256": "94062c7efa3ead65",
+   "record_chars": 3129,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-07",
+   "source": "miller2023",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36567655/",
+   "retrieved_by": "pmid:36567655",
+   "quote_hash": "3f0c26c44189863c",
+   "record_sha256": "d715a52a7b2d5c1d",
+   "record_chars": 3042,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-08",
+   "source": "depasquale2020",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33427185/",
+   "retrieved_by": "pmid:33427185",
+   "quote_hash": "d07be8da58d1c3b5",
+   "record_sha256": "d8bb65c2a6c7ddbc",
+   "record_chars": 3539,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-09",
+   "source": "lavezzo2026",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41771364/",
+   "retrieved_by": "pmid:41771364",
+   "quote_hash": "7083e0983b81e260",
+   "record_sha256": "9d672699d351087a",
+   "record_chars": 4101,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-10",
+   "source": "ostlund2017",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5546096/",
+   "retrieved_by": "pmid:27481553",
+   "quote_hash": "6d0ee4b13d27776a",
+   "record_sha256": "8209a3ac93e188ee",
+   "record_chars": 2393,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-11",
+   "source": "shakiba2025",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40827038/",
+   "retrieved_by": "pmid:40827038",
+   "quote_hash": "04a4740cea099cf2",
+   "record_sha256": "9657c82a8291a610",
+   "record_chars": 3186,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-12",
+   "source": "lunkenheimer2018",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5773380/",
+   "retrieved_by": "pmid:28845519",
+   "quote_hash": "2d919cddf6bd22f3",
+   "record_sha256": "ddcc7e2b295eb4ea",
+   "record_chars": 3529,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-13",
+   "source": "lan2022",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35785691/",
+   "retrieved_by": "pmid:35785691",
+   "quote_hash": "d1e68569a349d5c5",
+   "record_sha256": "8d040683b37a191f",
+   "record_chars": 3831,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-14",
+   "source": "somers2025",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255825/",
+   "retrieved_by": "pmcid:PMC12255825",
+   "quote_hash": "51d308558a48573c",
+   "record_sha256": "27e569b98a6ec59b",
+   "record_chars": 181532,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-15",
+   "source": "somers2025",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255825/",
+   "retrieved_by": "pmcid:PMC12255825",
+   "quote_hash": "b6eb77a74415569a",
+   "record_sha256": "27e569b98a6ec59b",
+   "record_chars": 181532,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-16",
+   "source": "somers2025",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255825/",
+   "retrieved_by": "pmcid:PMC12255825",
+   "quote_hash": "c5a3d08ea79b3700",
+   "record_sha256": "27e569b98a6ec59b",
+   "record_chars": 181532,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-17",
+   "source": "somers2025",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255825/",
+   "retrieved_by": "pmcid:PMC12255825",
+   "quote_hash": "f46695bd3f3dfd0f",
+   "record_sha256": "27e569b98a6ec59b",
+   "record_chars": 181532,
+   "status": "match"
+  },
+  {
+   "claim": "C-SYN-18",
+   "source": "somers2025",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255825/",
+   "retrieved_by": "pmcid:PMC12255825",
+   "quote_hash": "293a7b866a1c95b6",
+   "record_sha256": "27e569b98a6ec59b",
+   "record_chars": 181532,
+   "status": "match"
+  },
+  {
+   "claim": "C-MEA-01",
+   "source": "neubauer2020",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30633577/",
+   "retrieved_by": "pmid:30633577",
+   "quote_hash": "311d249981b8c1c1",
+   "record_sha256": "980ca4b69f8d8fa0",
+   "record_chars": 2953,
+   "status": "match"
+  },
+  {
+   "claim": "C-MEA-02",
+   "source": "lai2026",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41989457/",
+   "retrieved_by": "pmid:41989457",
+   "quote_hash": "26be359058441897",
+   "record_sha256": "4936be40f2d2643b",
+   "record_chars": 2557,
+   "status": "match"
+  },
+  {
+   "claim": "C-MEA-03",
+   "source": "liu2022",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34632565/",
+   "retrieved_by": "pmid:34632565",
+   "quote_hash": "95afb0f7c8add4d4",
+   "record_sha256": "2670ce24e03c379d",
+   "record_chars": 2475,
+   "status": "match"
+  },
+  {
+   "claim": "C-MEA-04",
+   "source": "moulder2018",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6163103/",
+   "retrieved_by": "pmid:29595296",
+   "quote_hash": "058818baf56baf80",
+   "record_sha256": "d4b57237d32f83d3",
+   "record_chars": 3437,
+   "status": "match"
+  },
+  {
+   "claim": "C-MEA-05",
+   "source": "barhaim2000",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/10937660/",
+   "retrieved_by": "pmid:10937660",
+   "quote_hash": "9e9a410e19ccccb1",
+   "record_sha256": "c895570449dd3183",
+   "record_chars": 2003,
+   "status": "match"
+  },
+  {
+   "claim": "C-MEA-06",
+   "source": "lewis2012",
+   "origin": "pmc",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3269511/",
+   "retrieved_by": "pmcid:PMC3269511",
+   "quote_hash": "a0c8de4b18b880f7",
+   "record_sha256": "d068b5677fae42af",
+   "record_chars": 201594,
+   "status": "match"
+  },
+  {
+   "claim": "C-MEA-07",
+   "source": "grossman2007",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/17081672/",
+   "retrieved_by": "pmid:17081672",
+   "quote_hash": "21756f5740b9f025",
+   "record_sha256": "48c99257e75d3b38",
+   "record_chars": 3635,
+   "status": "match"
+  },
+  {
+   "claim": "C-MEA-08",
+   "source": "reilly2003",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3976417/",
+   "retrieved_by": "pmid:12647896",
+   "quote_hash": "81b19360f3bcfb48",
+   "record_sha256": "83828495a6662645",
+   "record_chars": 2253,
+   "status": "match"
+  },
+  {
+   "claim": "C-INT-01",
+   "source": "keller2014",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3859520/",
+   "retrieved_by": "pmid:24135711",
+   "quote_hash": "ea4d4a9f325ad2ad",
+   "record_sha256": "1a795bd927bbf853",
+   "record_chars": 2881,
+   "status": "match"
+  },
+  {
+   "claim": "C-INT-02",
+   "source": "belzak2019",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30262130/",
+   "retrieved_by": "pmid:30262130",
+   "quote_hash": "04cdb844bbff42ca",
+   "record_sha256": "4bf21bf15b8ffdc1",
+   "record_chars": 3331,
+   "status": "match"
+  },
+  {
+   "claim": "C-INT-03",
+   "source": "rohrer2021",
+   "origin": "crossref",
+   "source_url": "https://doi.org/10.1177/25152459211007368",
+   "retrieved_by": "doi:10.1177/25152459211007368",
+   "quote_hash": "7b2c579f11dc0326",
+   "record_sha256": "b4ce106b34c5f092",
+   "record_chars": 1263,
+   "status": "match"
+  },
+  {
+   "claim": "C-INT-04",
+   "source": "mcclelland1993",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/8416037/",
+   "retrieved_by": "pmid:8416037",
+   "quote_hash": "76e981eabed175ba",
+   "record_sha256": "d2d9d460067dfea6",
+   "record_chars": 2085,
+   "status": "match"
+  },
+  {
+   "claim": "C-INT-05",
+   "source": "aguinis2005",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/15641892/",
+   "retrieved_by": "pmid:15641892",
+   "quote_hash": "480c128449481056",
+   "record_sha256": "28d7bf977c9c4e25",
+   "record_chars": 1733,
+   "status": "match"
+  },
+  {
+   "claim": "C-INT-06",
+   "source": "gelman2014",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/26186114/",
+   "retrieved_by": "pmid:26186114",
+   "quote_hash": "a4f24c6eaeef7910",
+   "record_sha256": "3a2a43042ecd4ff7",
+   "record_chars": 1973,
+   "status": "match"
+  },
+  {
+   "claim": "C-INT-07",
+   "source": "roisman2012",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22559121/",
+   "retrieved_by": "pmid:22559121",
+   "quote_hash": "47a6b248f5a0dd95",
+   "record_sha256": "0964bbac4e4c7e71",
+   "record_chars": 3047,
+   "status": "match"
+  },
+  {
+   "claim": "C-INT-08",
+   "source": "jolicoeur2020",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30626458/",
+   "retrieved_by": "pmid:30626458",
+   "quote_hash": "c732fc38c7fe37af",
+   "record_sha256": "04ad490e3e3e363d",
+   "record_chars": 2827,
+   "status": "match"
+  },
+  {
+   "claim": "C-CON-01",
+   "source": "ringoot2015",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/25900418/",
+   "retrieved_by": "pmid:25900418",
+   "quote_hash": "5dfa88f2d41177a8",
+   "record_sha256": "8eb9e27a2702c3be",
+   "record_chars": 3211,
+   "status": "match"
+  },
+  {
+   "claim": "C-CON-02",
+   "source": "richters1992",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/1438639/",
+   "retrieved_by": "pmid:1438639",
+   "quote_hash": "672d71cf6627e81d",
+   "record_sha256": "f0a45bb600b2cb30",
+   "record_chars": 2045,
+   "status": "match"
+  },
+  {
+   "claim": "C-CON-03",
+   "source": "olino2020",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8372832/",
+   "retrieved_by": "pmid:32757586",
+   "quote_hash": "833550404bd65db0",
+   "record_sha256": "1a42750c3d9bffc9",
+   "record_chars": 3031,
+   "status": "match"
+  },
+  {
+   "claim": "C-CON-04",
+   "source": "gjerde2017",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5484352/",
+   "retrieved_by": "pmid:28229455",
+   "quote_hash": "1630d132a8a9d3d5",
+   "record_sha256": "ff64344d2890d9be",
+   "record_chars": 3397,
+   "status": "match"
+  },
+  {
+   "claim": "C-CON-05",
+   "source": "hannigan2018",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30245187/",
+   "retrieved_by": "pmid:30245187",
+   "quote_hash": "619ef4731cf24e1c",
+   "record_sha256": "9060eb92922aa36f",
+   "record_chars": 4591,
+   "status": "match"
+  },
+  {
+   "claim": "C-CON-06",
+   "source": "lewis2011",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3136241/",
+   "retrieved_by": "pmid:21515194",
+   "quote_hash": "c5b64795f6272619",
+   "record_sha256": "584b82e0d41ed4af",
+   "record_chars": 4211,
+   "status": "match"
+  },
+  {
+   "claim": "C-CON-07",
+   "source": "netsi2018",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5885957/",
+   "retrieved_by": "pmid:29387878",
+   "quote_hash": "49c303165313706b",
+   "record_sha256": "53b9cdf78fa1690d",
+   "record_chars": 6265,
+   "status": "match"
+  },
+  {
+   "claim": "C-CAU-01",
+   "source": "vanderweele2009",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/19806059/",
+   "retrieved_by": "pmid:19806059",
+   "quote_hash": "c333ea64905efa46",
+   "record_sha256": "a3245e252e592fb1",
+   "record_chars": 1963,
+   "status": "match"
+  },
+  {
+   "claim": "C-CAU-02",
+   "source": "lipsitch2010",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/",
+   "retrieved_by": "pmid:20335814",
+   "quote_hash": "971cc88dbd152967",
+   "record_sha256": "6d6cf15a0206da6f",
+   "record_chars": 2917,
+   "status": "match"
+  },
+  {
+   "claim": "C-CAU-03",
+   "source": "lawlor2016",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28108528/",
+   "retrieved_by": "pmid:28108528",
+   "quote_hash": "c195dfbfc602034d",
+   "record_sha256": "a0c2c7b50e20e557",
+   "record_chars": 3219,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-01",
+   "source": "lebel2016",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/26822800/",
+   "retrieved_by": "pmid:26822800",
+   "quote_hash": "4f5c21618ee82b5f",
+   "record_sha256": "70904eafdfad98cd",
+   "record_chars": 3925,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-02",
+   "source": "hay2020",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7470926/",
+   "retrieved_by": "pmid:32788182",
+   "quote_hash": "955ada0de0c2ede3",
+   "record_sha256": "ee3c203ed598e6f1",
+   "record_chars": 5658,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-03",
+   "source": "manning2022",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9110020/",
+   "retrieved_by": "pmid:35871095",
+   "quote_hash": "02db698a7d071e22",
+   "record_sha256": "346d82f126417089",
+   "record_chars": 4418,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-04",
+   "source": "jaffer2026",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13685447/",
+   "retrieved_by": "pmid:42869868",
+   "quote_hash": "cc4e59d49ff23478",
+   "record_sha256": "efde9be0ee2504c6",
+   "record_chars": 3837,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-05",
+   "source": "uy2023",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36331294/",
+   "retrieved_by": "pmid:36331294",
+   "quote_hash": "18d05939b111182b",
+   "record_sha256": "21caf4db67d35ba3",
+   "record_chars": 3877,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-06",
+   "source": "wang2021",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8335644/",
+   "retrieved_by": "pmid:34147630",
+   "quote_hash": "9ea5c59a1fe6c6a9",
+   "record_sha256": "bc44792d7b0fc102",
+   "record_chars": 4601,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-07",
+   "source": "marek2022",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8991999/",
+   "retrieved_by": "pmid:35296861",
+   "quote_hash": "eb3f5459f134b83b",
+   "record_sha256": "0a8489d740373ee7",
+   "record_chars": 3733,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-08",
+   "source": "tsotsi2022",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34809993/",
+   "retrieved_by": "pmid:34809993",
+   "quote_hash": "7501ab8781d4013c",
+   "record_sha256": "cb8a77f63125dd57",
+   "record_chars": 3949,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-09",
+   "source": "reindl2022",
+   "origin": "pubmed",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35149229/",
+   "retrieved_by": "pmid:35149229",
+   "quote_hash": "796f8e4663450104",
+   "record_sha256": "d9991f74ecd38853",
+   "record_chars": 2549,
+   "status": "match"
+  },
+  {
+   "claim": "C-NEU-10",
+   "source": "giesbrecht2021",
+   "origin": "pubmed",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8080963/",
+   "retrieved_by": "pmid:33848971",
+   "quote_hash": "a7501a335011abc2",
+   "record_sha256": "b51d26a07535ee4f",
+   "record_chars": 5861,
+   "status": "match"
+  },
+  {
+   "claim": "C-CTX-03",
+   "source": "lab_studies",
+   "origin": "page",
+   "source_url": "https://www.developmentalneuroimaginglab.ca/ongoing-studies",
+   "retrieved_by": "url:https://www.developmentalneuroimaginglab.ca/ongoing-studies",
+   "quote_hash": "e597af06c8aba6f5",
+   "record_sha256": "321b36bbe9b24ce9",
+   "record_chars": 1902,
+   "status": "match"
+  }
+ ],
+ "published_values_from": {
+  "source": "lan2024",
+  "origin": "pmc",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/",
+  "retrieved_by": "pmcid:PMC10932888"
+ },
+ "published_values": [
+  {
+   "key": "n_enrolled",
+   "value": 166,
+   "where": {
+    "table": "Table 1",
+    "row": "1. Infant age",
+    "occurrence": 0,
+    "column": 1
+   },
+   "status": "match"
+  },
+  {
+   "key": "n_outcome",
+   "value": 115,
+   "where": {
+    "table": "Table 1",
+    "row": "5. Child internalizing problems (24 months)",
+    "occurrence": 0,
+    "column": 1
+   },
+   "status": "match"
+  },
+  {
+   "key": "n_epochs",
+   "value": 12,
+   "where": {
+    "text": "mothers and infants each had 12 epochs of RSA data",
+    "index": 0
+   },
+   "status": "match"
+  },
+  {
+   "key": "epds_mean",
+   "value": 7.45,
+   "where": {
+    "table": "Table 1",
+    "row": "4. Maternal depressive symptoms (6 months)",
+    "occurrence": 0,
+    "column": 2
+   },
+   "status": "match"
+  },
+  {
+   "key": "epds_sd",
+   "value": 4.48,
+   "where": {
+    "table": "Table 1",
+    "row": "4. Maternal depressive symptoms (6 months)",
+    "occurrence": 0,
+    "column": 3
+   },
+   "status": "match"
+  },
+  {
+   "key": "cbcl_mean",
+   "value": 9.84,
+   "where": {
+    "table": "Table 1",
+    "row": "5. Child internalizing problems (24 months)",
+    "occurrence": 0,
+    "column": 2
+   },
+   "status": "match"
+  },
+  {
+   "key": "cbcl_sd",
+   "value": 6.14,
+   "where": {
+    "table": "Table 1",
+    "row": "5. Child internalizing problems (24 months)",
+    "occurrence": 0,
+    "column": 3
+   },
+   "status": "match"
+  },
+  {
+   "key": "r_dep_outcome",
+   "value": 0.18,
+   "where": {
+    "table": "Table 1",
+    "row": "5. Child internalizing problems (24 months)",
+    "occurrence": 0,
+    "column": 9
+   },
+   "status": "match"
+  },
+  {
+   "key": "sync_fixed",
+   "value": 0.04,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 0,
+    "column": 4
+   },
+   "status": "match"
+  },
+  {
+   "key": "b_interaction",
+   "value": -7.6,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 4
+   },
+   "status": "match"
+  },
+  {
+   "key": "se_interaction",
+   "value": 2.53,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 5
+   },
+   "status": "match"
+  },
+  {
+   "key": "p_interaction",
+   "value": 0.003,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 6
+   },
+   "status": "match"
+  },
+  {
+   "key": "b_interaction_mother_model",
+   "value": -4.36,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 10
+   },
+   "status": "match"
+  },
+  {
+   "key": "se_interaction_mother_model",
+   "value": 1.67,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 11
+   },
+   "status": "match"
+  },
+  {
+   "key": "b_dep_main_model",
+   "value": 0.3,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS",
+    "occurrence": 0,
+    "column": 1
+   },
+   "status": "match"
+  },
+  {
+   "key": "b_dep_at_zero_sync",
+   "value": 0.65,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS",
+    "occurrence": 0,
+    "column": 4
+   },
+   "status": "match"
+  },
+  {
+   "key": "b_sync",
+   "value": -4.79,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 2,
+    "column": 4
+   },
+   "status": "match"
+  },
+  {
+   "key": "se_sync",
+   "value": 10.15,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 2,
+    "column": 5
+   },
+   "status": "match"
+  },
+  {
+   "key": "sync_variance_table",
+   "value": 0.01,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 4
+   },
+   "status": "match"
+  },
+  {
+   "key": "se_sync_variance_main_model",
+   "value": 0.01,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 2
+   },
+   "status": "match"
+  },
+  {
+   "key": "p_sync_variance_main_model",
+   "value": 0.09,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 3
+   },
+   "status": "match"
+  },
+  {
+   "key": "between_var_infant",
+   "value": 0.42,
+   "where": {
+    "table": "Table 2",
+    "row": "Intercept of RSA",
+    "occurrence": 1,
+    "column": 4
+   },
+   "status": "match"
+  },
+  {
+   "key": "between_var_mother",
+   "value": 0.65,
+   "where": {
+    "table": "Table 2",
+    "row": "Intercept of RSA",
+    "occurrence": 1,
+    "column": 10
+   },
+   "status": "match"
+  },
+  {
+   "key": "icc_infant",
+   "value": 0.58,
+   "where": {
+    "text": "was 0.58 for infant RSA and 0.57 for mother RSA",
+    "index": 0
+   },
+   "status": "match"
+  },
+  {
+   "key": "icc_mother",
+   "value": 0.57,
+   "where": {
+    "text": "was 0.58 for infant RSA and 0.57 for mother RSA",
+    "index": 1
+   },
+   "status": "match"
+  },
+  {
+   "key": "sync_low",
+   "value": -0.05,
+   "where": {
+    "text": "\u22121 SD synchrony [\u22120.05]; Mean synchrony [0.04]",
+    "index": 1
+   },
+   "status": "match"
+  },
+  {
+   "key": "sync_mid",
+   "value": 0.04,
+   "where": {
+    "text": "\u22121 SD synchrony [\u22120.05]; Mean synchrony [0.04]",
+    "index": 2
+   },
+   "status": "match"
+  },
+  {
+   "key": "sync_high",
+   "value": 0.13,
+   "where": {
+    "text": "+1 SD synchrony [0.13]",
+    "index": 1
+   },
+   "status": "match"
+  },
+  {
+   "key": "slope_low",
+   "value": 1.07,
+   "where": {
+    "text": "low RSA synchrony: B = 1.07, SE = 0.34",
+    "index": 0
+   },
+   "status": "match"
+  },
+  {
+   "key": "slope_mid",
+   "value": 0.35,
+   "where": {
+    "text": "mean RSA synchrony: B = 0.35, SE = 0.20",
+    "index": 0
+   },
+   "status": "match"
+  },
+  {
+   "key": "slope_high",
+   "value": -0.37,
+   "where": {
+    "text": "was non-significant (B = \u22120.37, SE = 0.28, p = .19)",
+    "index": 0
+   },
+   "status": "match"
+  },
+  {
+   "key": "factor_score_min",
+   "value": -0.07,
+   "where": {
+    "text": "ranged from \u22120.07 to 0.16",
+    "index": 0
+   },
+   "status": "match"
+  },
+  {
+   "key": "factor_score_max",
+   "value": 0.16,
+   "where": {
+    "text": "ranged from \u22120.07 to 0.16",
+    "index": 1
+   },
+   "status": "match"
+  },
+  {
+   "key": "n_exposure",
+   "value": 149,
+   "where": {
+    "table": "Table 1",
+    "row": "4. Maternal depressive symptoms (6 months)",
+    "occurrence": 0,
+    "column": 1
+   },
+   "status": "match"
+  },
+  {
+   "key": "n_incomplete_rsa",
+   "value": 41,
+   "where": {
+    "text": "41 dyads (24.70%) had incomplete RSA data",
+    "index": 0
+   },
+   "status": "match"
+  },
+  {
+   "key": "sync_variance_mother_model",
+   "value": 0.02,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 10
+   },
+   "status": "match"
+  },
+  {
+   "key": "p_sync_variance_interaction_model",
+   "value": 0.03,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 6
+   },
+   "status": "match"
+  },
+  {
+   "key": "johnson_neyman_bound",
+   "value": 0.19,
+   "where": {
+    "text": "RSA synchrony > 0.19 [1.54 SD]",
+    "index": 0
+   },
+   "status": "match"
+  },
+  {
+   "key": "johnson_neyman_bound_in_sd",
+   "value": 1.54,
+   "where": {
+    "text": "RSA synchrony > 0.19 [1.54 SD]",
+    "index": 1
+   },
+   "status": "match"
+  }
+ ]
+}

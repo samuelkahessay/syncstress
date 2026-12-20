@@ -1,0 +1,408 @@
+{
+ "source": "lan2024",
+ "origin": "pmc",
+ "note": "Every number the audit takes from the paper, with the table cell or sentence it is read from. For a sentence, `index` says which signed number in it is meant. `syncstress provenance --online` re-reads each one from the fetched record.",
+ "values": [
+  {
+   "key": "n_enrolled",
+   "value": 166,
+   "where": {
+    "table": "Table 1",
+    "row": "1. Infant age",
+    "occurrence": 0,
+    "column": 1
+   },
+   "note": ""
+  },
+  {
+   "key": "n_outcome",
+   "value": 115,
+   "where": {
+    "table": "Table 1",
+    "row": "5. Child internalizing problems (24 months)",
+    "occurrence": 0,
+    "column": 1
+   },
+   "note": ""
+  },
+  {
+   "key": "n_epochs",
+   "value": 12,
+   "where": {
+    "text": "mothers and infants each had 12 epochs of RSA data",
+    "index": 0
+   },
+   "note": ""
+  },
+  {
+   "key": "epds_mean",
+   "value": 7.45,
+   "where": {
+    "table": "Table 1",
+    "row": "4. Maternal depressive symptoms (6 months)",
+    "occurrence": 0,
+    "column": 2
+   },
+   "note": ""
+  },
+  {
+   "key": "epds_sd",
+   "value": 4.48,
+   "where": {
+    "table": "Table 1",
+    "row": "4. Maternal depressive symptoms (6 months)",
+    "occurrence": 0,
+    "column": 3
+   },
+   "note": ""
+  },
+  {
+   "key": "cbcl_mean",
+   "value": 9.84,
+   "where": {
+    "table": "Table 1",
+    "row": "5. Child internalizing problems (24 months)",
+    "occurrence": 0,
+    "column": 2
+   },
+   "note": ""
+  },
+  {
+   "key": "cbcl_sd",
+   "value": 6.14,
+   "where": {
+    "table": "Table 1",
+    "row": "5. Child internalizing problems (24 months)",
+    "occurrence": 0,
+    "column": 3
+   },
+   "note": ""
+  },
+  {
+   "key": "r_dep_outcome",
+   "value": 0.18,
+   "where": {
+    "table": "Table 1",
+    "row": "5. Child internalizing problems (24 months)",
+    "occurrence": 0,
+    "column": 9
+   },
+   "note": ""
+  },
+  {
+   "key": "sync_fixed",
+   "value": 0.04,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 0,
+    "column": 4
+   },
+   "note": "infant model, interaction-effect column"
+  },
+  {
+   "key": "b_interaction",
+   "value": -7.6,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 4
+   },
+   "note": "infant model"
+  },
+  {
+   "key": "se_interaction",
+   "value": 2.53,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 5
+   },
+   "note": ""
+  },
+  {
+   "key": "p_interaction",
+   "value": 0.003,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 6
+   },
+   "note": ""
+  },
+  {
+   "key": "b_interaction_mother_model",
+   "value": -4.36,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 10
+   },
+   "note": ""
+  },
+  {
+   "key": "se_interaction_mother_model",
+   "value": 1.67,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS*RSA synchrony",
+    "occurrence": 0,
+    "column": 11
+   },
+   "note": ""
+  },
+  {
+   "key": "b_dep_main_model",
+   "value": 0.3,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS",
+    "occurrence": 0,
+    "column": 1
+   },
+   "note": "main-effect model"
+  },
+  {
+   "key": "b_dep_at_zero_sync",
+   "value": 0.65,
+   "where": {
+    "table": "Table 2",
+    "row": "MDS",
+    "occurrence": 0,
+    "column": 4
+   },
+   "note": "interaction-effect model: slope where synchrony = 0"
+  },
+  {
+   "key": "b_sync",
+   "value": -4.79,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 2,
+    "column": 4
+   },
+   "note": ""
+  },
+  {
+   "key": "se_sync",
+   "value": 10.15,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 2,
+    "column": 5
+   },
+   "note": ""
+  },
+  {
+   "key": "sync_variance_table",
+   "value": 0.01,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 4
+   },
+   "note": "random-effect variance, interaction-effect model"
+  },
+  {
+   "key": "se_sync_variance_main_model",
+   "value": 0.01,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 2
+   },
+   "note": ""
+  },
+  {
+   "key": "p_sync_variance_main_model",
+   "value": 0.09,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 3
+   },
+   "note": ""
+  },
+  {
+   "key": "between_var_infant",
+   "value": 0.42,
+   "where": {
+    "table": "Table 2",
+    "row": "Intercept of RSA",
+    "occurrence": 1,
+    "column": 4
+   },
+   "note": ""
+  },
+  {
+   "key": "between_var_mother",
+   "value": 0.65,
+   "where": {
+    "table": "Table 2",
+    "row": "Intercept of RSA",
+    "occurrence": 1,
+    "column": 10
+   },
+   "note": ""
+  },
+  {
+   "key": "icc_infant",
+   "value": 0.58,
+   "where": {
+    "text": "was 0.58 for infant RSA and 0.57 for mother RSA",
+    "index": 0
+   },
+   "note": ""
+  },
+  {
+   "key": "icc_mother",
+   "value": 0.57,
+   "where": {
+    "text": "was 0.58 for infant RSA and 0.57 for mother RSA",
+    "index": 1
+   },
+   "note": ""
+  },
+  {
+   "key": "sync_low",
+   "value": -0.05,
+   "where": {
+    "text": "−1 SD synchrony [−0.05]; Mean synchrony [0.04]",
+    "index": 1
+   },
+   "note": ""
+  },
+  {
+   "key": "sync_mid",
+   "value": 0.04,
+   "where": {
+    "text": "−1 SD synchrony [−0.05]; Mean synchrony [0.04]",
+    "index": 2
+   },
+   "note": ""
+  },
+  {
+   "key": "sync_high",
+   "value": 0.13,
+   "where": {
+    "text": "+1 SD synchrony [0.13]",
+    "index": 1
+   },
+   "note": ""
+  },
+  {
+   "key": "slope_low",
+   "value": 1.07,
+   "where": {
+    "text": "low RSA synchrony: B = 1.07, SE = 0.34",
+    "index": 0
+   },
+   "note": ""
+  },
+  {
+   "key": "slope_mid",
+   "value": 0.35,
+   "where": {
+    "text": "mean RSA synchrony: B = 0.35, SE = 0.20",
+    "index": 0
+   },
+   "note": ""
+  },
+  {
+   "key": "slope_high",
+   "value": -0.37,
+   "where": {
+    "text": "was non-significant (B = −0.37, SE = 0.28, p = .19)",
+    "index": 0
+   },
+   "note": ""
+  },
+  {
+   "key": "factor_score_min",
+   "value": -0.07,
+   "where": {
+    "text": "ranged from −0.07 to 0.16",
+    "index": 0
+   },
+   "note": ""
+  },
+  {
+   "key": "factor_score_max",
+   "value": 0.16,
+   "where": {
+    "text": "ranged from −0.07 to 0.16",
+    "index": 1
+   },
+   "note": ""
+  },
+  {
+   "key": "n_exposure",
+   "value": 149,
+   "where": {
+    "table": "Table 1",
+    "row": "4. Maternal depressive symptoms (6 months)",
+    "occurrence": 0,
+    "column": 1
+   },
+   "note": "dyads with the 6-month EPDS; the simulation gives every dyad the exposure"
+  },
+  {
+   "key": "n_incomplete_rsa",
+   "value": 41,
+   "where": {
+    "text": "41 dyads (24.70%) had incomplete RSA data",
+    "index": 0
+   },
+   "note": "the simulation's main scenarios have complete RSA"
+  },
+  {
+   "key": "sync_variance_mother_model",
+   "value": 0.02,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 10
+   },
+   "note": "random-effect variance, mother model, interaction-effect column"
+  },
+  {
+   "key": "p_sync_variance_interaction_model",
+   "value": 0.03,
+   "where": {
+    "table": "Table 2",
+    "row": "RSA synchrony",
+    "occurrence": 1,
+    "column": 6
+   },
+   "note": "the main-effect model gives .09 for the same variance"
+  },
+  {
+   "key": "johnson_neyman_bound",
+   "value": 0.19,
+   "where": {
+    "text": "RSA synchrony > 0.19 [1.54 SD]",
+    "index": 0
+   },
+   "note": ""
+  },
+  {
+   "key": "johnson_neyman_bound_in_sd",
+   "value": 1.54,
+   "where": {
+    "text": "RSA synchrony > 0.19 [1.54 SD]",
+    "index": 1
+   },
+   "note": "(0.19 - 0.04) / 1.54 gives a synchrony SD of 0.097"
+  }
+ ]
+}

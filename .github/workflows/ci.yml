@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  fast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - name: Fast tests (the Monte Carlo checks are marked slow and run by hand)
+        run: uv run pytest -q -m "not slow and not network"
+      - name: Evidence base, offline checks
+        run: uv run syncstress provenance
+      - name: Published-numbers audit
+        run: uv run syncstress audit

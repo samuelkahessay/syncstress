@@ -1,0 +1,189 @@
+{
+ "design": {
+  "covariates": [],
+  "covariates_also_multiplied_by_exposure": [],
+  "dyads": 166,
+  "dyads_dropped_for_too_few_epochs": 0,
+  "dyads_dropped_for_unidentified_slope": 0,
+  "dyads_in_outcome_model": 102,
+  "dyads_with_exposure": 166,
+  "dyads_with_outcome": 102,
+  "median_epochs_per_dyad": 12.0
+ },
+ "design_analysis_at_this_standard_error": {
+  "-0.1": {
+   "exaggeration": 3.0724406735298913,
+   "power": 0.12540143612028393,
+   "wrong_sign": 0.023238756169095504
+  },
+  "-0.15": {
+   "exaggeration": 2.1191292568526556,
+   "power": 0.2232388893300421,
+   "wrong_sign": 0.0035831227760517144
+  },
+  "-0.25": {
+   "exaggeration": 1.389673845039575,
+   "power": 0.5133365751018064,
+   "wrong_sign": 7.508837123711788e-05
+  }
+ },
+ "design_analysis_note": "Uses the standard error implied by the reference estimate's p-value. The true effect sizes are assumptions. Omitted when neither model gave an estimate.",
+ "design_analysis_reference": "latent model",
+ "falsification": {
+  "outcome_variance_changes_with_exposure_p": 0.2243186563617225,
+  "outcome_variance_test_uses": "the dyads in the outcome model, with the covariates in the mean model",
+  "repaired_mothers": {
+   "chance_of_this_many_or_more_at_5_percent": 0.36975059027539064,
+   "collapse": 11,
+   "collapse_means": "estimated reliability of the re-paired score below 0.01",
+   "failure": 0,
+   "gave_an_estimate": 9,
+   "median_reliability": 0.003704491401951782,
+   "pairings": 20,
+   "passes": true,
+   "quiet": 8,
+   "significant": 1
+  },
+  "shuffled_family_permutation": {
+   "covariates": [],
+   "exact_under": "exchangeability: a dyad's whole RSA recording is unrelated to the family's exposure, outcome, covariates and missingness",
+   "n_permutations": 199,
+   "p": 0.305,
+   "shuffled_median": 0.7650758962172404,
+   "statistic": 1.3538798498093456
+  }
+ },
+ "interaction": {
+  "baseline_observed_slope": {
+   "ci95": [
+    -0.4106997001636282,
+    0.04441273263811321
+   ],
+   "exposure_slope_at_mean_synchrony": 0.11695040100950596,
+   "fitted": true,
+   "interaction": -0.1831434837627575,
+   "p": 0.11345104547705319,
+   "se": 0.1146686562603429
+  },
+  "latent_model": {
+   "ci95": [
+    -0.4136676265819579,
+    0.062347850005287114
+   ],
+   "converged": true,
+   "exposure_slope_at_mean_synchrony": 0.12038028940572898,
+   "fitted": true,
+   "improper": false,
+   "improper_seen": 9,
+   "interaction": -0.1756598882883354,
+   "lrt": 1.3538798497593234,
+   "max_gradient": 0.00011131068954028933,
+   "newton_decrement": 1.0752599211648005e-11,
+   "nll": 2097.020377328734,
+   "p": 0.16134156211298478,
+   "p_is": "cluster-robust Wald test of the unstandardized interaction",
+   "p_lrt": 0.244600979824677,
+   "p_raw_model": 0.2400357584406333,
+   "p_standardized_model": 0.23223833080686618,
+   "p_standardized_robust": 0.1480265742169767,
+   "se": 0.12143474997174566,
+   "se_and_ci95_are": "for the standardized interaction; this interval undercovers when reliability is low"
+  },
+  "latent_model_adjusted_for_own_rsa_level": {
+   "ci95": [
+    -0.41946413973325264,
+    0.04823531425871663
+   ],
+   "converged": true,
+   "exposure_slope_at_mean_synchrony": 0.1256275843062703,
+   "fitted": true,
+   "improper": false,
+   "improper_seen": 7,
+   "interaction": -0.185614412737268,
+   "max_gradient": 0.00043850538312995013,
+   "newton_decrement": 1.9497544312745856e-11,
+   "nll": 2095.7409710473976,
+   "p": 0.12862323874251716,
+   "p_is": "cluster-robust Wald test of the unstandardized interaction",
+   "p_raw_model": 0.21042863361002628,
+   "p_standardized_model": 0.2031604057504216,
+   "p_standardized_robust": 0.119781942575635,
+   "se": 0.11931327667037998,
+   "se_and_ci95_are": "for the standardized interaction; this interval undercovers when reliability is low"
+  },
+  "latent_model_fitted_from_one_start": {
+   "ci95": [
+    -0.41366737559731237,
+    0.06234704772804445
+   ],
+   "converged": true,
+   "exposure_slope_at_mean_synchrony": 0.12038028922680898,
+   "fitted": true,
+   "improper": false,
+   "improper_seen": 1,
+   "interaction": -0.17566016393463396,
+   "lrt": 1.3538798498093456,
+   "max_gradient": 0.000319776547449635,
+   "newton_decrement": 9.831532824927512e-12,
+   "nll": 2097.0203773287285,
+   "p": 0.16134011166098106,
+   "p_is": "cluster-robust Wald test of the unstandardized interaction",
+   "p_lrt": 0.24460097981596152,
+   "p_raw_model": 0.24003468908152192,
+   "p_standardized_model": 0.23223723031749433,
+   "p_standardized_robust": 0.1480250410086554,
+   "se": 0.12143448127755327,
+   "se_and_ci95_are": "for the standardized interaction; this interval undercovers when reliability is low"
+  },
+  "mean_structure_only": {
+   "ci95": [
+    -0.6365484577285839,
+    0.16118928099813912
+   ],
+   "exposure_slope_at_mean_synchrony": 0.11098361631468906,
+   "fitted": true,
+   "interaction": -0.2376795883652224,
+   "p": 0.23986350880094576,
+   "se": 0.20099541993353298,
+   "se_ignoring_first_stage": 0.19892616789074907,
+   "se_is": "robust (HC3) plus the sampling error of the first-stage synchrony model"
+  },
+  "mean_structure_only_adjusted_for_own_rsa_level": {
+   "ci95": [
+    -0.6662123129809924,
+    0.1512455552553431
+   ],
+   "exposure_slope_at_mean_synchrony": 0.11462064385319934,
+   "fitted": true,
+   "interaction": -0.25748337886282463,
+   "p": 0.21411083781426735,
+   "se": 0.20585449937267875,
+   "se_ignoring_first_stage": 0.20436406321931078,
+   "se_is": "robust (HC3) plus the sampling error of the first-stage synchrony model"
+  }
+ },
+ "not_done_by_this_command": [
+  "an outcome from a second informant",
+  "the same analysis in a stress task",
+  "a log or count scale for the outcome",
+  "a comparison with the authors' software or its starting values",
+  "products of covariates with synchrony"
+ ],
+ "reading": [
+  "166 dyads have enough epochs for the synchrony model and 102 of them have the exposure, the outcome and every covariate. The rest contribute their physiology only.",
+  "A dyad's synchrony score has estimated reliability 0.30 (itself imprecise with few epochs). Most of what distinguishes one dyad from another on this score is sampling noise. About 27 usable epochs per dyad would give 0.5.",
+  "Latent model: -0.18 (p = 0.161). Mean structure only: -0.24 (p = 0.240). The two agree on significance.",
+  "Shuffled families: the real assignment's evidence ranks at p = 0.305 among 199 shuffles (statistic 1.35, shuffled median 0.77). The real assignment does not stand out. That is not evidence that family assignment is irrelevant, only that this check did not detect that it matters.",
+  "Re-paired mothers: of 20 re-pairings, 11 left a synchrony score with estimated reliability under 0.01 (nothing to moderate with), 9 gave an estimate, of which 1 were significant, and 0 failed for another reason. That count is within what chance alone gives (binomial p = 0.370), so this control passes. It did not find that the score reflects one partner, and it cannot show that it does not.",
+  "Outcome variance changes with the exposure: p = 0.224. No clear dependence of the outcome's spread on the exposure.",
+  "If the true interaction were -0.15, a design with this precision would detect it 22% of the time and a significant estimate would overstate it 2.1-fold on average (precision taken from the latent model).",
+  "None of this is causal. An interaction here says the association differs across dyads, not that changing synchrony would change what maternal symptoms do."
+ ],
+ "synchrony": {
+  "between_dyad_sd": 0.1617636745843914,
+  "epochs_for_reliability_0.5": 27,
+  "epochs_for_reliability_0.8": 99,
+  "mean_slope": 0.009688336667904187,
+  "reliability_of_dyad_score": 0.29728572108223483
+ }
+}

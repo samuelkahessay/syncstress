@@ -1,0 +1,317 @@
+{
+ "note": "Assumed structure for the two-wave design. An assumption set, not a result.",
+ "nodes": [
+  {
+   "id": "G",
+   "label": "Maternal heritable liability, history of depression",
+   "wave": "before birth",
+   "status": "unmeasured",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "A",
+   "label": "Family adversity, low SES, partner support",
+   "wave": "before birth",
+   "status": "partly measured",
+   "col": 0,
+   "row": 2.6
+  },
+  {
+   "id": "P",
+   "label": "Prenatal depressive symptoms",
+   "wave": "before birth",
+   "status": "unmeasured in the anchor study",
+   "col": 0,
+   "row": 4.6
+  },
+  {
+   "id": "N",
+   "label": "Infant temperament and early regulation",
+   "wave": "6 months",
+   "status": "measured with error",
+   "col": 1,
+   "row": 6.2
+  },
+  {
+   "id": "D",
+   "label": "Maternal depressive symptoms (EPDS)",
+   "wave": "6 months",
+   "status": "self-report, reliability about .76",
+   "col": 1,
+   "row": 2
+  },
+  {
+   "id": "S",
+   "label": "True dyadic RSA coupling during play",
+   "wave": "6 months",
+   "status": "latent",
+   "col": 1,
+   "row": 5.0
+  },
+  {
+   "id": "R",
+   "label": "Each partner's own RSA level and reactivity",
+   "wave": "6 months",
+   "status": "measurable from the same recording",
+   "col": 1,
+   "row": 8.6
+  },
+  {
+   "id": "M",
+   "label": "Movement, vocalizing, respiration, posture, contact",
+   "wave": "6 months",
+   "status": "unmeasured in the anchor study",
+   "col": 1,
+   "row": 7.4
+  },
+  {
+   "id": "Sm",
+   "label": "Measured synchrony slope (12 epochs)",
+   "wave": "6 months",
+   "status": "observed, reliability about 0.1",
+   "col": 2,
+   "row": 5.8
+  },
+  {
+   "id": "U",
+   "label": "Other moderators of the D to Y association",
+   "wave": "any",
+   "status": "unmeasured",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "D2",
+   "label": "Maternal depressive symptoms",
+   "wave": "24 months",
+   "status": "unmeasured in the anchor study",
+   "col": 2,
+   "row": 1.6
+  },
+  {
+   "id": "Y",
+   "label": "Child internalizing problems",
+   "wave": "24 months",
+   "status": "latent",
+   "col": 3,
+   "row": 3.4
+  },
+  {
+   "id": "Ym",
+   "label": "Mother-reported internalizing (CBCL)",
+   "wave": "24 months",
+   "status": "observed",
+   "col": 4,
+   "row": 2.0
+  },
+  {
+   "id": "Z",
+   "label": "Retained at 24 months",
+   "wave": "24 months",
+   "status": "69% retained",
+   "col": 4,
+   "row": 5.4
+  }
+ ],
+ "edges": [
+  {
+   "source": "D",
+   "target": "Y",
+   "role": "target",
+   "note": "The association of interest. Whether it is causal is not established by this design.",
+   "claims": [
+    "C-LAN-08",
+    "C-CON-06"
+   ]
+  },
+  {
+   "source": "S",
+   "target": "Y",
+   "role": "target",
+   "note": "H1 says S changes the size of the D to Y path. A DAG cannot draw an interaction, so it is listed here.",
+   "claims": [
+    "C-LAN-01",
+    "C-CAU-01"
+   ]
+  },
+  {
+   "source": "U",
+   "target": "Y",
+   "role": "bias",
+   "note": "Any unmeasured moderator of D to Y makes the outcome fan out with D. A latent-moderator model with an unreliable moderator can credit that fan to S.",
+   "claims": [
+    "C-AUD-07",
+    "C-AUD-08"
+   ]
+  },
+  {
+   "source": "G",
+   "target": "D",
+   "role": "confounding",
+   "note": "Shared genetic liability opens a path from D to Y that is not an effect of exposure.",
+   "claims": [
+    "C-CON-05"
+   ]
+  },
+  {
+   "source": "G",
+   "target": "Y",
+   "role": "confounding",
+   "note": "",
+   "claims": [
+    "C-CON-05"
+   ]
+  },
+  {
+   "source": "A",
+   "target": "D",
+   "role": "confounding",
+   "note": "Adversity raises both maternal symptoms and child problems.",
+   "claims": []
+  },
+  {
+   "source": "A",
+   "target": "Y",
+   "role": "confounding",
+   "note": "",
+   "claims": []
+  },
+  {
+   "source": "P",
+   "target": "D",
+   "role": "confounding",
+   "note": "Prenatal symptoms precede and predict postnatal symptoms, and have their own associations with child outcomes.",
+   "claims": [
+    "C-NEU-02"
+   ]
+  },
+  {
+   "source": "P",
+   "target": "Y",
+   "role": "confounding",
+   "note": "",
+   "claims": []
+  },
+  {
+   "source": "D",
+   "target": "D2",
+   "role": "confounding",
+   "note": "Symptoms persist, so D at 6 months partly stands for exposure and reporter state at 24 months.",
+   "claims": [
+    "C-CON-07",
+    "C-CON-04"
+   ]
+  },
+  {
+   "source": "D2",
+   "target": "Y",
+   "role": "confounding",
+   "note": "Concurrent symptoms were the robust predictor in a sibling comparison.",
+   "claims": [
+    "C-CON-04"
+   ]
+  },
+  {
+   "source": "D2",
+   "target": "Ym",
+   "role": "measurement",
+   "note": "The mother's state when she rates the child may colour the rating. Contested.",
+   "claims": [
+    "C-CON-01",
+    "C-CON-02",
+    "C-CON-03",
+    "C-LAN-07"
+   ]
+  },
+  {
+   "source": "Y",
+   "target": "Ym",
+   "role": "measurement",
+   "note": "",
+   "claims": []
+  },
+  {
+   "source": "S",
+   "target": "Sm",
+   "role": "measurement",
+   "note": "Twelve epochs carry little information about one dyad's slope.",
+   "claims": [
+    "C-LAN-02",
+    "C-AUD-03"
+   ]
+  },
+  {
+   "source": "R",
+   "target": "Sm",
+   "role": "measurement",
+   "note": "A partner's own level or task reactivity can enter the slope without any coupling.",
+   "claims": [
+    "C-MEA-04",
+    "C-SYN-02"
+   ]
+  },
+  {
+   "source": "M",
+   "target": "Sm",
+   "role": "measurement",
+   "note": "Movement and speech change RSA through respiration and activity.",
+   "claims": [
+    "C-MEA-07",
+    "C-MEA-08"
+   ]
+  },
+  {
+   "source": "N",
+   "target": "S",
+   "role": "confounding",
+   "note": "Infant traits may shape both coupling and later problems. The anchor study found no association with negative affect.",
+   "claims": [
+    "C-LAN-09",
+    "C-LAN-11"
+   ]
+  },
+  {
+   "source": "N",
+   "target": "Y",
+   "role": "confounding",
+   "note": "",
+   "claims": []
+  },
+  {
+   "source": "N",
+   "target": "M",
+   "role": "measurement",
+   "note": "Fussy infants move and vocalize more.",
+   "claims": []
+  },
+  {
+   "source": "D",
+   "target": "S",
+   "role": "confounding",
+   "note": "Reported as absent in the anchor study and in preschoolers.",
+   "claims": [
+    "C-LAN-09",
+    "C-SYN-12"
+   ]
+  },
+  {
+   "source": "D",
+   "target": "Z",
+   "role": "selection",
+   "note": "If dropout depends on maternal symptoms and on the child's problems, conditioning on retention biases the interaction.",
+   "claims": [
+    "C-LAN-03"
+   ]
+  },
+  {
+   "source": "Y",
+   "target": "Z",
+   "role": "selection",
+   "note": "",
+   "claims": [
+    "C-LAN-03"
+   ]
+  }
+ ]
+}

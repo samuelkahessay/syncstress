@@ -1,0 +1,1324 @@
+[
+ {
+  "id": "C-LAN-01",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "H1"
+  ],
+  "statement": "The anchor finding: the association of 6-month maternal depressive symptoms with 24-month child internalizing was weaker at higher mother-infant RSA synchrony (unstandardized interaction B = -7.60, SE = 2.53, p = .003).",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "Importantly, this association between maternal depressive symptoms and children’s internalizing problems was significantly moderated by mother-infant RSA synchrony (B = −7.60, SE =2.53, p = .003).",
+  "quote_from": "pmc",
+  "locator": "Results, Moderating Role of RSA Synchrony; Table 2",
+  "uncertainty": "One sample. The two reported models (infant-on-mother and mother-on-infant) use the same data and are not independent replications."
+ },
+ {
+  "id": "C-LAN-02",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN",
+   "A1"
+  ],
+  "statement": "Synchrony was estimated from up to twelve 15-second RSA epochs per person in a 3-minute free play.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "Thus, in the 3-minute free play task, mothers and infants each had 12 epochs of RSA data.",
+  "quote_from": "pmc",
+  "locator": "Method, Maternal and Infant RSA",
+  "uncertainty": "The paper reports incomplete RSA for 41 of 166 dyads, with epoch-by-epoch missing rates of 0.6% to 7.2%, so some dyads have fewer than twelve usable epochs."
+ },
+ {
+  "id": "C-LAN-03",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN",
+   "A1"
+  ],
+  "statement": "166 dyads were enrolled and 115 attended the 24-month follow-up.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "At Time 2, 115 dyads attended the follow-up visit, with 31% of dyads dropping out who indicated that they had no interest or time for a follow-up visit or that they had moved to other places.",
+  "quote_from": "pmc",
+  "locator": "Method, Participants",
+  "uncertainty": "Table 1 lists the 6-month maternal symptom score for 149 of the 166 dyads. How many dyads have both the symptom score and the outcome is not reported. The authors used full-information maximum likelihood."
+ },
+ {
+  "id": "C-LAN-04",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "The between-dyad variance of the synchrony slope, the quantity the moderation depends on, was reported as marginally significant in the main-effects model (p = .09) and significant in the interaction model (p = .03).",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "the random effect of RSA synchrony was marginally significant or significant (in the main effects model: B = 0.01, SE = 0.01, p = .09; in the interaction effect model: B = 0.01, SE = 0.004, p = .03)",
+  "quote_from": "pmc",
+  "locator": "Results; Table 2",
+  "uncertainty": "A significance test of a variance component says the dyads differ. It is not an estimate of how reliably one dyad's slope is measured."
+ },
+ {
+  "id": "C-LAN-05",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "Estimated factor scores for synchrony spanned -0.07 to 0.16, narrower than the latent distribution the model implies (mean 0.04, SD about 0.09).",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "RSA synchrony in our sample ranged from −0.07 to 0.16",
+  "quote_from": "pmc",
+  "locator": "Results, region of significance",
+  "uncertainty": "The authors attribute the narrow range to shrinkage of factor scores."
+ },
+ {
+  "id": "C-LAN-06",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "A1",
+   "DESIGN"
+  ],
+  "statement": "About 42% of infant RSA variance and 43% of mother RSA variance was within-person.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "Results showed that intraclass correlation (ICC, proportion of between-person variance out of the total between- and within-person variances) was 0.58 for infant RSA and 0.57 for mother RSA.",
+  "quote_from": "pmc",
+  "locator": "Data Analysis Plan",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-LAN-07",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A4"
+  ],
+  "statement": "The mother reported both her own depressive symptoms and, 18 months later, the child's internalizing problems. No independent informant and no measure of maternal symptoms at 24 months is described.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "At 24 months, families were invited back for follow-up visits in the same setting, during which mothers reported the toddler’s internalizing problems.",
+  "quote_from": "pmc",
+  "locator": "Method, Procedure",
+  "uncertainty": "Absence of a 24-month maternal symptom measure is inferred from the Method section not describing one."
+ },
+ {
+  "id": "C-LAN-08",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "A4"
+  ],
+  "statement": "The main association being moderated is small: r = .18 between 6-month maternal symptoms and 24-month internalizing.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "Maternal depressive symptoms at 6 months were associated with children’s greater internalizing problems at 24 months (r = .18, p = .07, marginally significant).",
+  "quote_from": "pmc",
+  "locator": "Results, Descriptive Statistics; Table 1",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-LAN-09",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "H1",
+   "A2"
+  ],
+  "statement": "No statistically significant concurrent association of synchrony with maternal symptoms or with observed infant negative affect was detected.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "Finally, the supplementary analyses of concurrent relations between predictors indicated non-significant concurrent effects of maternal depressive symptoms and infant negative affect on mother-infant RSA synchrony (See Table S3).",
+  "quote_from": "pmc",
+  "locator": "Results",
+  "uncertainty": "A non-significant association is not evidence of independence, least of all for a score this noisy, and it does not rule out synchrony standing in for either variable. Table S3 could not be retrieved, so the size of these associations is unknown here."
+ },
+ {
+  "id": "C-LAN-10",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A3"
+  ],
+  "statement": "The authors themselves note that their protective finding runs against earlier reports that high synchrony strengthens the effect of risk.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "this protective effect is inconsistent with some literature that high RSA synchrony may exaggerate the impact of risk exposure",
+  "quote_from": "pmc",
+  "locator": "Discussion",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-LAN-11",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A4"
+  ],
+  "statement": "The authors state that reverse direction (weaker synchrony as an outcome of child or maternal symptoms) cannot be ruled out.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "This alternative explanation (i.e., weaker RSA synchrony being an outcome of greater child psychopathology) could not be ruled out",
+  "quote_from": "pmc",
+  "locator": "Discussion",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-LAN-12",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN"
+  ],
+  "statement": "The stated justification for 15-second epochs is a developmental paper on infants and young children.",
+  "sources": [
+   "lan2024"
+  ],
+  "quote": "The epoch length of 15 seconds was chosen because it has been shown to be valid for estimating RSA",
+  "quote_from": "pmc",
+  "locator": "Method, Maternal and Infant RSA",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-AUD-01",
+  "kind": "inference",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "On a standardized scale the published interaction is about -0.50: one SD of synchrony changes the depression slope by half an SD of the outcome per SD of depression. The zero-order correlation of maternal symptoms with the outcome is .18.",
+  "sources": [
+   "lan2024"
+  ],
+  "basis": "Computed as B x SD(EPDS) x SD(synchrony) / SD(CBCL) = -7.60 x 4.48 x 0.09 / 6.14, with SDs from Table 1 and the synchrony SD from the reported +/-1 SD points (-0.05, 0.04, 0.13). Recomputed by `syncstress audit`.",
+  "uncertainty": "Uses rounded published values. Four readings of the synchrony SD give 0.090 to 0.100, and the table's variance of 0.01 gives -0.55. A standardized interaction and a correlation are different kinds of summary, so the comparison is for scale only."
+ },
+ {
+  "id": "C-AUD-02",
+  "kind": "inference",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "Taken literally, the fitted interaction term would generate roughly a quarter of the variance in 24-month internalizing (25% to 31% depending on which reported synchrony variance is used). At the end of the 95% interval for B nearer zero the figure is 3%.",
+  "sources": [
+   "lan2024"
+  ],
+  "basis": "B^2 x Var(synchrony) x Var(EPDS) / Var(CBCL): a model-implied variance component for centred, independent, normal synchrony and EPDS. Recomputed by `syncstress audit`.",
+  "uncertainty": "This is not an observed incremental R-squared. Independence of synchrony and EPDS is assumed, not shown. The interval end holds the three SDs fixed and so understates the uncertainty. The paper does not report the outcome's residual variance, so the figure cannot be checked against the model's own R-squared."
+ },
+ {
+  "id": "C-AUD-03",
+  "kind": "inference",
+  "stance": "challenges",
+  "nodes": [
+   "A1",
+   "DESIGN"
+  ],
+  "statement": "A planning estimate of the reliability of one dyad's synchrony score at this design is about 0.11, with a range of 0.05 to 0.28 across the readings of the published inputs. On that estimate roughly nine tenths of the between-dyad variance in a 12-epoch score is sampling noise.",
+  "sources": [
+   "lan2024"
+  ],
+  "basis": "Sampling variance of a 12-epoch slope, from within-person variances derived from the published ICCs and Table 2, against the published slope variance. The range covers four readings of the synchrony SD, the rounding of a variance printed as 0.01, and within-person variances 25% lower or higher. A simulation with the same inputs reproduces the arithmetic, which checks the formula and not the inputs. A separate rough heuristic from the range of the published factor scores gives 0.23. See results/published_audit.json.",
+  "uncertainty": "Model-based, not measured. The ICCs come from baseline models while the between-person variances are first-epoch intercept variances from Table 2, the infant figure is total within-person variance, and independent epochs with constant residual variance are assumed. The paper does not report this reliability and it cannot be recovered uniquely from what is printed. A model fitted to the data would estimate it, with sampling uncertainty and under that model's assumptions."
+ },
+ {
+  "id": "C-AUD-04",
+  "kind": "inference",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "If the true standardized interaction were -0.15, a design with the published standard error would detect it about 15% of the time, and the estimates that reached significance would overstate it about 2.7-fold on average. With the standard error held at the published value, the smallest estimate that can reach p < .05 is 0.33, so a significant estimate would then be at least twice a true effect of that size.",
+  "sources": [
+   "lan2024",
+   "gelman2014"
+  ],
+  "basis": "Gelman and Carlin's design analysis with the published SE rescaled to standardized units (0.166). Recomputed by `syncstress audit` and checked against simulation in results/scenarios/published_signal.json.",
+  "uncertainty": "The plausible true effect (-0.15) is this project's assumption. The calculation treats the estimate as normal with a known standard error. It describes what the design could show under that assumption. It does not show that the published estimate of 0.50 is inflated. A standard error is itself estimated and varies between samples, so the 0.33 bound is approximate."
+ },
+ {
+  "id": "C-AUD-05",
+  "kind": "inference",
+  "stance": "supports",
+  "nodes": [
+   "H1"
+  ],
+  "statement": "The published simple slopes are arithmetically consistent with the published coefficients (recomputed 1.03, 0.35, -0.34 against reported 1.07, 0.35, -0.37), and B/SE reproduces the reported p-value. These two checks found no inconsistency. The rest of the table was not checked this way.",
+  "sources": [
+   "lan2024"
+  ],
+  "basis": "Recomputed by `syncstress audit` from Table 2.",
+  "uncertainty": "Differences are within rounding of the synchrony levels."
+ },
+ {
+  "id": "C-AUD-06",
+  "kind": "inference",
+  "stance": "supports",
+  "nodes": [
+   "A1",
+   "H1"
+  ],
+  "statement": "In this project's re-implementation, the published model class kept the false-positive rate of its robust Wald test near or below 5% when synchrony was inert, including with a skewed sum-score outcome. An early conjecture of this project, that outcome skew alone would manufacture the interaction, was not supported.",
+  "sources": [],
+  "basis": "Simulation results in results/scenarios/published_null.json and confounded_null.json.",
+  "uncertainty": "The re-implementation follows the published equations but is not Mplus and was not compared with Mplus output. The statement is about the robust Wald test of the raw coefficient. Other tests of the same model behaved differently (docs/results.md)."
+ },
+ {
+  "id": "C-AUD-07",
+  "kind": "inference",
+  "stance": "challenges",
+  "nodes": [
+   "A1",
+   "DESIGN"
+  ],
+  "statement": "The published coefficients imply that the spread of child internalizing scores depends on maternal symptoms in a U shape. The outcome variance the fitted model attributes to unobserved synchrony is 0.2 at the EPDS mean, 6.9 one SD below it, 12.2 one SD above it and 43.0 two SDs above it. Averaged over EPDS it is 9.6 of a total outcome variance of 37.7.",
+  "sources": [
+   "lan2024"
+  ],
+  "basis": "(B_sync + B_interaction x EPDS)^2 x Var(synchrony), with B_sync = -4.79, B_interaction = -7.60, grand-mean-centred EPDS with SD 4.48, synchrony SD 0.09 and CBCL SD 6.14 from the paper's tables. Recomputed by `syncstress audit`.",
+  "uncertainty": "A conditional variance above the overall variance at one EPDS level is not a contradiction, because only the average is bounded. This is a prediction of the fitted model under normal, independent synchrony, which the existing data could be compared with. With 115 outcomes that comparison would be noisy, and a variance pattern of this shape has other possible causes. The paper reports no residual variances by EPDS level."
+ },
+ {
+  "id": "C-AUD-08",
+  "kind": "inference",
+  "stance": "challenges",
+  "nodes": [
+   "A1",
+   "DESIGN"
+  ],
+  "statement": "In this project's re-implementation at the published design, with synchrony inert and an unmeasured moderator of the symptom-to-outcome slope of strength 0.15, 0.30 and 0.50, the latent model's robust Wald test reported moderation by synchrony in 6.7%, 9.6% and 14.2% of synthetic cohorts (nominal 5%). The mean-structure estimate did so in 2.2%, 1.8% and 2.8%, with a standard error that is conservative at twelve epochs.",
+  "sources": [],
+  "basis": "results/scenarios/published_hidden_moderator_small.json, published_hidden_moderator.json, published_hidden_moderator_large.json (600, 1,000 and 600 cohorts, 166 dyads, 12 epochs). The hidden moderator is independent of synchrony and of the RSA series. A cohort in which the model gave no estimate counts as not rejecting.",
+  "uncertainty": "Synthetic data, one data-generating model and this project's implementation of the latent model, which is not the authors' software. The size of any such moderator in real data is unknown, and at the weakest strength the excess over 5% is within a few Monte Carlo standard errors. The statement is about the robust Wald test of the raw coefficient. The likelihood-ratio test of the same fit responds more strongly (docs/results.md, section 4)."
+ },
+ {
+  "id": "C-AUD-09",
+  "kind": "inference",
+  "stance": "challenges",
+  "nodes": [
+   "A1",
+   "DESIGN"
+  ],
+  "statement": "The likelihood of the published model class can have no maximum unless the outcome's residual variance is bounded below, and at the published design the bounded fit often has no proper solution. With the residual variance held to at least 1% of the outcome's variance, this project's check on 360 synthetic cohorts found the best solution to be improper in 68 cohorts: the bound was active or a solution on the bound fitted as well, so latent synchrony stood in for the outcome's residual. A fit from a single set of starting values stopped more than 0.05 log-likelihood units short of a 32-start search in 35 cohorts, and the multi-start search this package uses stopped short in 1. Where the search and the single start both gave an estimate (270 cohorts), the two had opposite signs in 6 and disagreed about significance in 1.",
+  "sources": [],
+  "basis": "results/optimizer_check.json, written by tools/check_optimizer.py --seed 8000 (120 cohorts in each of three synthetic worlds, 166 dyads, 12 epochs). Unboundedness needs a dyad whose exposure value no other dyad with the outcome shares, which a continuous score usually supplies and a coarse one may not: if the coefficient of latent synchrony is zero at one dyad's exposure and the regression passes through that dyad's outcome, its likelihood contribution grows without limit as the residual variance shrinks (tests/test_estimators.py reproduces a constructed case found by an independent reviewer). Separately, with an unreliable synchrony score the residual variance and the coefficient of latent synchrony trade off along a ridge whose end is on the bound, and the outcome variance depends on the squared combination of the synchrony coefficient and the interaction, which has mirror-image solutions.",
+  "uncertainty": "Measured on this project's re-implementation, its own optimizer, its own variance bound and its own rule for calling a solution improper (estimators._Joint.improper). Moving the bound between 0.1% and 5% changed no classification in 120 of these cohorts. No finite search certifies a global maximum, so the counts of short fits are lower bounds. It says nothing about the search, the starting values, the parameter bounds or the warnings of the software the authors used, which was not available here."
+ },
+ {
+  "id": "C-SYN-01",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "H1"
+  ],
+  "statement": "A conceptual replication in an independent sample found the same sign: free-play synchrony at 24 weeks weakened the association of postpartum depressive symptoms with 36-month internalizing.",
+  "sources": [
+   "somers2025"
+  ],
+  "quote": "the protective benefits of positive RSA synchrony on 12-month maternal depressive symptoms and 36-month child internalizing problems were specific to its assessment during a playful interaction.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Mother-reported outcome; several outcomes and two contexts were tested."
+ },
+ {
+  "id": "C-SYN-02",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A2",
+   "A3"
+  ],
+  "statement": "In the same replication sample, 'synchrony' measured while mother and infant were not interacting also moderated outcomes. The author describes it as amplifying the risk associated with maternal symptoms for maternal depressive symptoms at 12 and 36 months and for child externalizing at 36 months.",
+  "sources": [
+   "somers2025"
+  ],
+  "quote": "Rather than acting as a buffer against the effects of PPD symptoms, stronger positive RSA synchrony during a non-interactive baseline task acted as a diathesis and amplified risk associated with maternal PPD symptoms on maternal depressive symptoms at 12 and 36 months and on child externalizing problems at 36 months.",
+  "quote_from": "pmc",
+  "locator": "Discussion",
+  "uncertainty": "The baseline results differ by outcome. For 36-month internalizing the author reads the baseline interaction as vantage sensitivity: more baseline synchrony went with fewer problems only at average or low maternal symptoms. The author reads the whole pattern as context specificity. It is also what a non-dyadic physiological property would produce. That second reading is this project's, not the author's."
+ },
+ {
+  "id": "C-SYN-03",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A3"
+  ],
+  "statement": "With the same exposure and moderator in preadolescents during conflict, the sign was opposite: positive synchrony strengthened the link between maternal and child symptoms.",
+  "sources": [
+   "west2020"
+  ],
+  "quote": "Moderation analyses indicated that the link between mother and child symptoms was exacerbated for dyads who displayed low levels of positivity and low levels of engagement, as well as in the context of positive physiological synchrony.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-SYN-04",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A3"
+  ],
+  "statement": "In low-SES youth, high synchrony intensified the effects of both positive and negative parenting, a susceptibility pattern rather than a buffer.",
+  "sources": [
+   "oshri2023"
+  ],
+  "quote": "High dyadic synchrony intensified the relations between parenting behaviors and youth behavior problems, such that in the context of high dyadic synchrony, positive and negative parenting behaviors were associated with decreased and increased behavioral problems, respectively.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-SYN-05",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A3"
+  ],
+  "statement": "At 3 months, higher synchrony went with a stronger link between maternal anxiety and lower infant RSA.",
+  "sources": [
+   "aitken2026"
+  ],
+  "quote": "Finally, physiological synchrony moderated the effect of maternal anxiety on infant RSA in a context-dependent manner - among high-synchrony dyads, greater anxiety predicted lower RSA, while no such association emerged among low-synchrony dyads.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Different exposure (anxiety) and a physiological outcome."
+ },
+ {
+  "id": "C-SYN-06",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A3"
+  ],
+  "statement": "Across a day at home, more anxious mothers showed stronger physiological synchrony with their 12-month-olds.",
+  "sources": [
+   "smith2022"
+  ],
+  "quote": "Our results indicated that physiological synchrony across the day was stronger in dyads including more rather than less anxious mothers.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-SYN-07",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "H1",
+   "A1"
+  ],
+  "statement": "Meta-analytically, the within-dyad association between mother and child RSA fluctuations is positive and modest.",
+  "sources": [
+   "miller2023"
+  ],
+  "quote": "We found that there was a statistically significant, albeit modest, positive within-dyad association between mother and child fluctuations in RSA.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Concerns mean synchrony, not synchrony as a moderator."
+ },
+ {
+  "id": "C-SYN-08",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "A3"
+  ],
+  "statement": "A systematic review concluded that synchrony may carry different developmental meaning with and without risk.",
+  "sources": [
+   "depasquale2020"
+  ],
+  "quote": "Synchrony may have different developmental consequences for dyads with and without certain risk factors.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-SYN-09",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "A3",
+   "H1"
+  ],
+  "statement": "A 2026 review of infant studies concluded that synchrony is neither uniformly protective nor uniformly risky.",
+  "sources": [
+   "lavezzo2026"
+  ],
+  "quote": "Further, synchrony functions neither as uniformly protective nor risky but as a bi-directional, multimodal process that can support resilience or reflect co-dysregulation.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-SYN-10",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A2"
+  ],
+  "statement": "At 5 months, within-dyad RSA covariation after the still-face was negative on average, and maternal depression and anxiety did not predict it.",
+  "sources": [
+   "ostlund2017"
+  ],
+  "quote": "During the reengagement phase of the Still Face Paradigm, mother-infant dyads exhibited negative attunement, as measured by inverse covariation of respiratory sinus arrhythmia (RSA).",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-SYN-11",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "H1"
+  ],
+  "statement": "With a teacher-reported outcome, positive caregiver-child RSA concordance protected behaviourally inhibited preschoolers against internalizing problems under low nurturance.",
+  "sources": [
+   "shakiba2025"
+  ],
+  "quote": "We found that a more positive concordance (i.e., caregivers and children demonstrated similar patterns of epoch-to-epoch RSA change across tasks) protected against teacher-reported internalizing problems in the context of low parental nurturance.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Different exposure; caregiver watched the child and did not interact."
+ },
+ {
+  "id": "C-SYN-12",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "A4",
+   "H1"
+  ],
+  "statement": "In preschoolers, higher maternal depressive symptoms related to each partner's own RSA but not to their concordance.",
+  "sources": [
+   "lunkenheimer2018"
+  ],
+  "quote": "Higher maternal depressive symptoms were related to disrupted individual mother and child RSA but not to RSA concordance.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-SYN-13",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN"
+  ],
+  "statement": "The Peking University group recorded mother and infant RSA during a still-face task at about 6 months in 204 dyads.",
+  "sources": [
+   "lan2022"
+  ],
+  "quote": "204 mother-infant dyads (infant mean age 6 months) completed the face-to-face still-face (FFSF) task.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Whether these dyads overlap the Lan 2024 sample is not stated. If they do, a stress-task contrast may already exist."
+ },
+ {
+  "id": "C-SYN-14",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN",
+   "A1"
+  ],
+  "statement": "The replication measured RSA differently from the anchor study: time-varying RSA across five minutes per task, estimated with RSAseconds, against up to twelve 15-second epochs.",
+  "sources": [
+   "somers2025"
+  ],
+  "quote": "Time-varying RSA across the five minutes of baseline and of free play was estimated from the cleaned R-R interval data, using the MATLAB toolbox RSAseconds (Gates et al., 2015).",
+  "quote_from": "pmc",
+  "locator": "Method, Measures",
+  "uncertainty": "Longer and denser sampling is not shown to carry more information. Second-by-second estimates come from overlapping windows and are strongly autocorrelated, the series were first-differenced before analysis, and synchrony entered the outcome model as plausible values. The effective number of independent observations and the reliability of the dyad-level slope are not reported."
+ },
+ {
+  "id": "C-SYN-15",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN",
+   "A1"
+  ],
+  "statement": "129 dyads in the replication had free-play dyadic RSA data, fewer than the 166 enrolled in the anchor study.",
+  "sources": [
+   "somers2025"
+  ],
+  "quote": "Of these 210 families, 182 (87%) had baseline dyadic RSA data and 129 (61%) had free play dyadic RSA data.",
+  "quote_from": "pmc",
+  "locator": "Results, Missing data",
+  "uncertainty": "This is the number with free-play RSA, not a verified analysis sample for the 36-month outcome, which was not extracted. The design had planned missingness."
+ },
+ {
+  "id": "C-SYN-16",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "H1"
+  ],
+  "statement": "The replication's free-play interaction on 36-month internalizing was B = -3.04 (SE 1.16, p = .009), the same sign as the anchor study.",
+  "sources": [
+   "somers2025"
+  ],
+  "quote": "36-month internalizing problems, B = −3.04, SE (B) = 1.16, p = .009",
+  "quote_from": "pmc",
+  "locator": "Results, free play",
+  "uncertainty": "Interactions were tested for five outcomes in each of two contexts. Mother-reported outcome. The interaction was estimated from plausible values of the synchrony slope in a second step."
+ },
+ {
+  "id": "C-SYN-17",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A2",
+   "A3"
+  ],
+  "statement": "In the same sample, 'synchrony' recorded while mother and infant sat without interacting moderated the same outcome with the opposite sign (B = +1.69, SE 0.47, p = .001).",
+  "sources": [
+   "somers2025"
+  ],
+  "quote": "36-month internalizing problems, B = 1.69, SE B = .47, p = .001",
+  "quote_from": "pmc",
+  "locator": "Results, baseline",
+  "uncertainty": "A slope computed between two people who are not interacting is the closest existing analogue to a surrogate control. It was not presented as one by the author."
+ },
+ {
+  "id": "C-SYN-18",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A1",
+   "DESIGN"
+  ],
+  "statement": "In the replication sample, maternal postpartum depressive symptoms were positively associated with free-play RSA synchrony.",
+  "sources": [
+   "somers2025"
+  ],
+  "quote": "Surprisingly, maternal PPD symptoms were positively correlated with mother-infant RSA synchrony, φ = 0.08, SE φ = 0.03, p = 0.005.",
+  "quote_from": "pmc",
+  "locator": "Results, free play model",
+  "uncertainty": "A small association in one sample. It matters here because a shuffled-family permutation is exact only if a dyad's physiology is unrelated to the family's symptoms, and because the anchor study detected no such association [C-LAN-09]."
+ },
+ {
+  "id": "C-MEA-01",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "Reliability of person-specific slopes has been neglected, and where estimated it was low.",
+  "sources": [
+   "neubauer2020"
+  ],
+  "quote": "Reliability and test-retest correlations of stress reactivity estimates were rather low, challenging the implicit assumption of stress reactivity as a stable person-level variable.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Daily-diary stress reactivity, not physiological synchrony."
+ },
+ {
+  "id": "C-MEA-02",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "Empirical-Bayes random slopes used as predictors of cluster-level outcomes are generally unreliable and can bias results. A two-stage correction has been proposed.",
+  "sources": [
+   "lai2026"
+  ],
+  "quote": "However, the empirical Bayes estimates of random slopes, commonly used as predictors of cluster-level outcomes, are generally not reliable and could lead to biased results.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Prior art for the calibrated two-stage estimator used here. This project did not read the full text and does not claim equivalence."
+ },
+ {
+  "id": "C-MEA-03",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "A1",
+   "H1"
+  ],
+  "statement": "Treating random effects as latent, as Lan et al. did, gives generally unbiased coefficients where two-step estimates are attenuated, but larger standard errors, which can lower power relative to the two-step approach.",
+  "sources": [
+   "liu2022"
+  ],
+  "quote": "ML-SEM produces generally unbiased regression coefficient estimates but also larger standard errors, which can lead to lower power than the two-step approach.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "A simulation study. How much power is lost depends on the design, and the abstract says only that it can be."
+ },
+ {
+  "id": "C-MEA-04",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A2"
+  ],
+  "statement": "Synchrony measures can show apparent synchrony between people who never interacted, which is why surrogate pairings are needed as a null.",
+  "sources": [
+   "moulder2018"
+  ],
+  "quote": "However, many current methods of testing and quantifying nonverbal synchrony will show some level of observed synchrony even when research participants have not interacted with one another.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Written about movement synchrony."
+ },
+ {
+  "id": "C-MEA-05",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN"
+  ],
+  "statement": "The developmental source cited for short epochs supports them for young infants.",
+  "sources": [
+   "barhaim2000"
+  ],
+  "quote": "First, shorter analysis epoch lengths may be used for younger infants.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "It does not address adult epochs."
+ },
+ {
+  "id": "C-MEA-06",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "DESIGN",
+   "A1"
+  ],
+  "statement": "The Porges-Bohrer implementation described by Lewis and colleagues computes RSA over 30-second epochs. The anchor study used 15-second epochs.",
+  "sources": [
+   "lewis2012"
+  ],
+  "quote": "The final filtered series was divided into 30-second epochs, the variance of each epoch is transformed with a natural logarithm",
+  "quote_from": "pmc",
+  "locator": "Method",
+  "uncertainty": "Lewis and colleagues give 30 seconds as an example of a short epoch, and their implementation used it. They do not show that the method needs that length. This project found no study validating 15-second Porges epochs in adults, and absence of a validation study is not evidence that 15-second epochs are invalid."
+ },
+ {
+  "id": "C-MEA-07",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A2"
+  ],
+  "statement": "RSA measurement is strongly influenced by momentary physical activity, which can bias estimates of individual differences in vagal tone.",
+  "sources": [
+   "grossman2007"
+  ],
+  "quote": "RSA measurement is profoundly influenced by concurrent levels of momentary physical activity, which can bias estimation of individual differences in vagal tone.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "A review of RSA measurement in general. It did not study mother-infant dyads. That shared movement could produce RSA covariation between partners is this project's extrapolation, stated separately in C-MEA-09."
+ },
+ {
+  "id": "C-MEA-08",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A2"
+  ],
+  "statement": "In an experiment with adults, reading aloud changed breathing and was accompanied by larger RSA amplitude.",
+  "sources": [
+   "reilly2003"
+  ],
+  "quote": "The results indicated that the increases in respiratory duration, lung volume, and inspiratory velocity associated with reading aloud were accompanied by similar increases in the amplitude of RSA.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Adults reading aloud in a laboratory, not mothers talking to infants. That a mother's speech during play changes her RSA for respiratory reasons is this project's extrapolation, stated separately in C-MEA-09."
+ },
+ {
+  "id": "C-MEA-09",
+  "kind": "inference",
+  "stance": "challenges",
+  "nodes": [
+   "A2"
+  ],
+  "statement": "Two people who move or vocalize at the same moments could show correlated RSA without any physiological co-regulation. Neither source behind this tested it in mother-infant dyads.",
+  "sources": [
+   "grossman2007",
+   "reilly2003"
+  ],
+  "basis": "Extrapolation from C-MEA-07 (physical activity changes measured RSA) and C-MEA-08 (speaking changes breathing and RSA amplitude) to free play, where a mother and infant move and vocalize together.",
+  "uncertainty": "Plausible, not demonstrated. How large such shared artifacts are in 15-second epochs during play is unknown. Respiration and movement recordings would be needed to estimate it."
+ },
+ {
+  "id": "C-INT-01",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A2",
+   "A5"
+  ],
+  "statement": "Controlling a confounder as a main effect does not control its effect on an interaction. Both the covariate-by-exposure and the covariate-by-moderator terms must be in the model.",
+  "sources": [
+   "keller2014"
+  ],
+  "quote": "Rather, to properly control for confounders, researchers need to enter the covariate × environment and the covariate × gene interaction terms in the same model that tests the G × E term.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Written for gene-by-environment studies. When the moderator is a latent slope, the covariate-by-moderator product has no simple observed form. This project's adjusted analyses enter each partner's own RSA level and its product with the exposure, and do not enter covariate-by-synchrony products. That is a partial application of the recommendation."
+ },
+ {
+  "id": "C-INT-02",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A5"
+  ],
+  "statement": "An omitted nonlinear effect of one predictor can appear as an interaction with a correlated predictor.",
+  "sources": [
+   "belzak2019"
+  ],
+  "quote": "This lack of attention to the possible nonlinear effects of individual predictors is problematic because it may result in identification of entirely spurious interactions with other, correlated predictors.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-INT-03",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A5"
+  ],
+  "statement": "Interactions can appear or vanish with the scaling of the outcome, especially with floors and ceilings.",
+  "sources": [
+   "rohrer2021"
+  ],
+  "quote": "First, interactions can be removable in the sense that they appear or disappear depending on scaling decisions, with consequences for a variety of situations (e.g., binary or categorical outcomes, bounded scales with floor and ceiling effects).",
+  "quote_from": "crossref",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-INT-04",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "Interaction tests in observational data are statistically inefficient.",
+  "sources": [
+   "mcclelland1993"
+  ],
+  "quote": "We show that tests of interactions in field studies will often have less than 20% of the efficiency of optimal experimental tests, and we discuss implications for the design of field studies.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-INT-05",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "Observed moderator effects are typically tiny.",
+  "sources": [
+   "aguinis2005"
+  ],
+  "quote": "The median observed effect size (f(2)) is only .002, but 72% of the moderator tests reviewed had power of .80 or greater to detect a targeted effect conventionally defined as small.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Categorical moderators in applied psychology."
+ },
+ {
+  "id": "C-INT-06",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "In noisy, small-sample settings statistically significant results can mislead. A significant estimate can be in the wrong direction (Type S error) or overstate the size of the effect (Type M error).",
+  "sources": [
+   "gelman2014"
+  ],
+  "quote": "In noisy, small-sample settings, statistically significant results can often be misleading. To help researchers address this problem in the context of their own studies, we recommend design calculations in which (a) the probability of an estimate being in the wrong direction (Type S [sign] error) and (b) the factor by which the magnitude of an effect might be overestimated (Type M [magnitude] error or exaggeration ratio) are estimated.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-INT-07",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A4"
+  ],
+  "statement": "In a large re-analysis, a well-known developmental moderation held across outcomes except mother-reported psychopathology.",
+  "sources": [
+   "roisman2012"
+  ],
+  "quote": "We find that, with the exception of mother reports of psychopathology, there is consistent evidence in the Study of Early Child Care and Youth Development that the predictive significance of early sensitivity is moderated by difficult temperament over time.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-INT-08",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A1"
+  ],
+  "statement": "Judging the form of an interaction from regions of significance performed poorly in simulation, and better methods needed 250 to 500 participants.",
+  "sources": [
+   "jolicoeur2020"
+  ],
+  "quote": "The competitive-confirmatory approach generally had good accuracy (a) when effect size was moderate and N ≥ 500 and (b) when effect size was large and N ≥ 250, whereas RoS performed poorly.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CON-01",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A4"
+  ],
+  "statement": "When a parent reports both their own depression and the child's problems, the association is inflated relative to other informants.",
+  "sources": [
+   "ringoot2015"
+  ],
+  "quote": "However, if parents reported about their own depression and about child problems, associations were inflated.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CON-02",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "A4",
+   "H1"
+  ],
+  "statement": "The case for depression-related distortion of mothers' reports is contested: an early critical review found no study that met the criteria for demonstrating it.",
+  "sources": [
+   "richters1992"
+  ],
+  "quote": "None of the studies that claimed evidence for a depression-->distortion influence on mothers' ratings of their children met the necessary and sufficient criteria for establishing distortion.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CON-03",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "A4",
+   "H1"
+  ],
+  "statement": "Mothers' reports of child temperament had the same measurement structure regardless of maternal depressive symptoms.",
+  "sources": [
+   "olino2020"
+  ],
+  "quote": "We found little evidence that mothers' current depressive symptoms or history of depressive symptoms, anxiety, or substance use disorders were associated with the structure of their reports of child temperament.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CON-04",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A4"
+  ],
+  "statement": "In a sibling comparison of 17,830 siblings from 11,599 families, only maternal depression concurrent with the child outcome stayed significantly associated with internalizing. Depression at the earlier time points did not.",
+  "sources": [
+   "gjerde2017"
+  ],
+  "quote": "After sibling comparison, however, only concurrent maternal depression was significantly associated with internalizing [estimate = 2.82 (1.91-3.73, 95% CI)] and externalizing problems [estimate = 2.40 (1.56-3.23, 95% CI)].",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Concurrent exposure coincides with the time of maternal report. Losing significance after sibling comparison is not evidence that the earlier association is zero."
+ },
+ {
+  "id": "C-CON-05",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A4"
+  ],
+  "statement": "In an extended-family genetic design, the association of maternal prenatal depressive symptoms with child internalizing ran mainly through shared genetic factors.",
+  "sources": [
+   "hannigan2018"
+  ],
+  "quote": "Maternal prenatal depressive symptoms were found to be associated with early-life psychopathology primarily via intergenerationally shared genetic factors, which explained 41% (95% CI 36-46) of variance in children's internalising problems and 37% (30-44) of variance in children's externalising problems.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CON-06",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "H1",
+   "A4"
+  ],
+  "statement": "An environmental pathway exists: parent and child symptoms were associated in mother-child pairs who were genetically unrelated.",
+  "sources": [
+   "lewis2011"
+  ],
+  "quote": "Significant associations between parent and child symptoms were found for genetically unrelated mother-child (r = 0.32, p < .001) and father-child (r = 0.17, p < .05) pairs and genetically related mother-child (r = 0.31, p < .001) and father-child (r = 0.23, p < .001) pairs and were not explained by the shared adversity measurements.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CON-07",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "A4"
+  ],
+  "statement": "Postnatal depression that is severe at 2 and 8 months tends to persist for years, so a 6-month symptom score partly indexes chronic exposure and the mother's state when she later rates her child.",
+  "sources": [
+   "netsi2018"
+  ],
+  "quote": "Compared with women with PND that was not persistent and women who did not score above the EPDS threshold, for all 3 severity levels, women with persistent PND showed elevated depressive symptoms up to 11 years after childbirth.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CAU-01",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN",
+   "H1"
+  ],
+  "statement": "Effect modification (the depression association differs across levels of synchrony) and causal interaction (changing synchrony would change the effect of depression) are different claims with different assumptions.",
+  "sources": [
+   "vanderweele2009"
+  ],
+  "quote": "Interaction is defined in terms of the effects of 2 interventions whereas effect modification is defined in terms of the effect of one intervention varying across strata of a second variable.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CAU-02",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN"
+  ],
+  "statement": "Negative controls can detect confounding and other sources of error in observational studies.",
+  "sources": [
+   "lipsitch2010"
+  ],
+  "quote": "In epidemiology, analogous negative controls help to identify and resolve confounding as well as other sources of error, including recall bias or analytic flaws.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-CAU-03",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "DESIGN"
+  ],
+  "statement": "Triangulation is most persuasive when the approaches combined have biases that would push results in opposite directions.",
+  "sources": [
+   "lawlor2016"
+  ],
+  "quote": "This is particularly the case when the key sources of bias of some of the approaches would predict that findings would point in opposite directions if they were due to such biases.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-NEU-01",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "Lebel-lab work links postpartum maternal depressive symptoms to preschool children's cortical thickness and white-matter diffusivity, independent of prenatal symptoms.",
+  "sources": [
+   "lebel2016"
+  ],
+  "quote": "Postpartum EPDS scores negatively correlated with children's right superior frontal cortical thickness and with diffusivity in white matter originating from that region, even after correcting for prenatal EPDS.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "52 mother-child pairs; no behavioural outcome."
+ },
+ {
+  "id": "C-NEU-02",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "Lebel-lab work links prenatal depressive symptoms to amygdala-frontal structural connectivity, which mediated the link to externalizing in boys.",
+  "sources": [
+   "hay2020"
+  ],
+  "quote": "Amygdala-frontal connectivity mediated the relationship between third trimester depressive symptoms and child externalizing behavior in males.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Prenatal exposure, externalizing outcome, boys only, 54 pairs."
+ },
+ {
+  "id": "C-NEU-03",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "The Pregnancy During the Pandemic imaging substudy scanned 75 infants at about 3 months and tested social support as a protective factor.",
+  "sources": [
+   "manning2022"
+  ],
+  "quote": "For a subsample of participants, their infants (n = 75) underwent magnetic resonance imaging at 3 months of age to examine whether prenatal maternal distress was associated with infant brain architecture, including the role of social support as a potential protective factor.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "The closest structural analogue to a moderated brain outcome. The full text reports 58 diffusion and 41 resting-state fMRI datasets analysed."
+ },
+ {
+  "id": "C-NEU-04",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "At 2 years in the same cohort, network functional connectivity was not related to prenatal or postnatal maternal distress.",
+  "sources": [
+   "jaffer2026"
+  ],
+  "quote": "Child brain connectivity was not related to maternal distress or behaviour.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "62 usable scans; network-level connectivity, the amygdala-prefrontal edge was not tested."
+ },
+ {
+  "id": "C-NEU-05",
+  "kind": "finding",
+  "stance": "supports",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "One birth-cohort study links worse postnatal maternal mental health to more negative child frontoamygdala connectivity.",
+  "sources": [
+   "uy2023"
+  ],
+  "quote": "Worse maternal postnatal mental health was also uniquely associated with more negative child frontoamygdala resting-state functional connectivity, over and above maternal childhood trauma (both neglect and abuse) and prenatal mental health.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "89 children with imaging at 6 years; composite of anxiety and depression."
+ },
+ {
+  "id": "C-NEU-06",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "Edge-level functional connectivity in infants had poor test-retest reliability within a scanning session.",
+  "sources": [
+   "wang2021"
+  ],
+  "quote": "Consistent with resting fMRI studies from adults, our findings indicated poor edge-level reliability (ICC = 0.14-0.18), but moderate-to-good subject-level intra-session reliability for whole-brain, DMN, and SMN connectivity (ICC = 0.40-0.78).",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Within-session reliability. Reliability across sessions or days is not addressed by this figure."
+ },
+ {
+  "id": "C-NEU-07",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "Brain-behaviour associations in large samples are smaller than earlier small studies suggested, which makes typical sample sizes underpowered and their estimates inflated.",
+  "sources": [
+   "marek2022"
+  ],
+  "quote": "BWAS associations were smaller than previously thought, resulting in statistically underpowered studies, inflated effect sizes and replication failures at typical sample sizes.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Brain-wide associations in older children and adults, not one pre-specified circuit in infants."
+ },
+ {
+  "id": "C-NEU-08",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "In one developmental study, preschool resting RSA had no significant association with neonatal amygdala volume.",
+  "sources": [
+   "tsotsi2022"
+  ],
+  "quote": "No significant associations were present between resting-state RSA and right or left amygdala, or right hippocampal volume.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "73 children; individual RSA, not synchrony. A nonsignificant association in a sample this size does not show that there is none."
+ },
+ {
+  "id": "C-NEU-09",
+  "kind": "finding",
+  "stance": "challenges",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "Physiological and neural synchrony are distinct in the same mother-child dyads.",
+  "sources": [
+   "reindl2022"
+  ],
+  "quote": "Multimodal hyperscanning reveals that synchrony of body and mind are distinct in mother-child dyads",
+  "quote_from": "pubmed",
+  "locator": "title",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-NEU-10",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "NEURO",
+   "CONTEXT"
+  ],
+  "statement": "The published protocol of the Pregnancy During the Pandemic cohort describes online surveys at 3, 6 and 12 months postpartum.",
+  "sources": [
+   "giesbrecht2021"
+  ],
+  "quote": "In the postpartum period, surveys were sent at 3, 6, and 12 months of infant age to assess maternal stress, psychological distress, and infant development.",
+  "quote_from": "pubmed",
+  "locator": "abstract",
+  "uncertainty": "Later waves and substudies are described elsewhere."
+ },
+ {
+  "id": "C-NEU-11",
+  "kind": "gap",
+  "stance": "context",
+  "nodes": [
+   "NEURO"
+  ],
+  "statement": "No study was found that relates mother-infant RSA or cardiac synchrony to infant or child MRI, or that tests synchrony as a moderator of a maternal depression to child brain association.",
+  "sources": [],
+  "basis": "Six PubMed and Europe PMC queries and two web searches run on 2026-12-19 by a research agent of this project; first 15 titles screened per Europe PMC query; grey literature not searched.",
+  "uncertainty": "A search can miss work. Absence here is provisional."
+ },
+ {
+  "id": "C-NEU-12",
+  "kind": "gap",
+  "stance": "context",
+  "nodes": [
+   "NEURO",
+   "CONTEXT"
+  ],
+  "statement": "This project found no documentation of ECG, RSA, heart rate variability or coded mother-infant interaction in the Pregnancy During the Pandemic cohort in the public sources it checked.",
+  "sources": [
+   "giesbrecht2021",
+   "lab_studies"
+  ],
+  "basis": "Full-text term search of the protocol, the full texts of two imaging papers, the study site and the lab's ongoing-studies page, 2026-12-19.",
+  "uncertainty": "Public pages do not list everything a cohort collects. This is not a statement about what the investigators hold."
+ },
+ {
+  "id": "C-CTX-03",
+  "kind": "finding",
+  "stance": "context",
+  "nodes": [
+   "CONTEXT"
+  ],
+  "statement": "The lab's public page lists the Pregnancy During the COVID-19 Pandemic study among its ongoing studies.",
+  "sources": [
+   "lab_studies"
+  ],
+  "quote": "This study aims to study the well-being of those pregnant during the pandemic, and their babies.",
+  "quote_from": "page",
+  "locator": "abstract",
+  "uncertainty": ""
+ },
+ {
+  "id": "C-NOV-01",
+  "kind": "gap",
+  "stance": "context",
+  "nodes": [
+   "A1",
+   "DESIGN"
+  ],
+  "statement": "No published estimate was found of the reliability, test-retest stability or cross-task stability of a dyad's RSA synchrony.",
+  "sources": [],
+  "basis": "Three PubMed queries (27, 14 and 27 hits, none relevant) and one extended web search run on 2026-12-19 by a research agent of this project. Queries are listed in docs/novelty_search.md.",
+  "uncertainty": "Provisional. Dissertations, preprints and supplementary materials were not searched."
+ },
+ {
+  "id": "C-NOV-02",
+  "kind": "gap",
+  "stance": "context",
+  "nodes": [
+   "A1",
+   "DESIGN"
+  ],
+  "statement": "No simulation or power analysis was found for moderation by a physiological-synchrony random slope.",
+  "sources": [
+   "liu2022",
+   "lai2026"
+  ],
+  "basis": "Two PubMed queries (29 and 0 hits) on 2026-12-19. Nearest general work: Liu and Rhemtulla 2022; Lai and Liu 2026.",
+  "uncertainty": "Provisional, as above."
+ },
+ {
+  "id": "C-NOV-03",
+  "kind": "gap",
+  "stance": "context",
+  "nodes": [
+   "A2",
+   "DESIGN"
+  ],
+  "statement": "No study was found that uses surrogate (re-paired) dyads as a negative control for a synchrony moderation effect. Surrogates have been used only to show that mean synchrony exceeds chance.",
+  "sources": [
+   "abney2021",
+   "aitken2026",
+   "moulder2018"
+  ],
+  "basis": "Two PubMed queries (38 and 2 hits) on 2026-12-19.",
+  "uncertainty": "Provisional, as above."
+ },
+ {
+  "id": "C-NOV-04",
+  "kind": "gap",
+  "stance": "context",
+  "nodes": [
+   "A3",
+   "DESIGN"
+  ],
+  "statement": "No study was found that tests a risk-by-synchrony interaction on a child outcome in both a low-stress and a stress task in the same dyads.",
+  "sources": [
+   "somers2025"
+  ],
+  "basis": "One PubMed query (1 hit, not this design) on 2026-12-19. Somers 2025 contrasts play with a resting baseline, not a stressor.",
+  "uncertainty": "Provisional, as above."
+ }
+]
