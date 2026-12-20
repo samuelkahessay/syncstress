@@ -1,0 +1,211 @@
+{
+ "checks": [
+  {
+   "how": "0.65 + (-7.60) x synchrony level; differences within rounding of the levels",
+   "label": "Simple slopes recomputed from Table 2",
+   "status": "consistent",
+   "value": "[1.03, 0.35, -0.34] against reported [1.07, 0.35, -0.37]"
+  },
+  {
+   "how": "B / SE, two-sided normal",
+   "label": "Wald z and p for the interaction",
+   "status": "consistent",
+   "value": "z = -3.00, p = 0.0027 against reported p = 0.003"
+  },
+  {
+   "how": "The paper prints the variance to two decimals, which alone allows 0.071 to 0.122. The first reading is used below.",
+   "label": "SD of latent synchrony, four readings",
+   "status": "derived",
+   "value": "0.090 from plotted levels (-0.05, 0.04, 0.13); 0.095 from simple slopes at +/-1 SD; 0.097 from region-of-significance bound (0.19 is 1.54 SD above the mean); 0.100 from Table 2 variance of 0.01"
+  },
+  {
+   "how": "B x SD(EPDS) x SD(synchrony) / SD(CBCL). The SE treats the three SDs as known.",
+   "label": "Standardized interaction",
+   "status": "derived",
+   "value": "-0.50 (synchrony SD 0.09) or -0.55 (SD 0.10); SE about 0.166"
+  },
+  {
+   "how": "Square of the standardized interaction: a model-implied variance component for centred, independent, normal synchrony and EPDS. It is not an observed incremental R-squared, and the interval end holds the SDs fixed. For scale, the squared correlation of EPDS with the outcome is 3.2%, a different kind of summary.",
+   "label": "Outcome variance the fitted interaction term would generate",
+   "status": "flag",
+   "value": "25% to 31% of the outcome's variance; 3.0% at the end of the 95% interval nearer zero"
+  },
+  {
+   "how": "Same dyads and same RSA series with the roles swapped, so it is a second view of one dataset, not a replication.",
+   "label": "The second reported model (mother RSA on infant RSA)",
+   "status": "derived",
+   "value": "standardized interaction about -0.45 (B = -4.36, SE = 1.67, synchrony variance 0.02)"
+  },
+  {
+   "how": "between-person variance x (1 - ICC) / ICC. Two approximations: the ICCs come from baseline random-intercept models, while the between-person variances are read from Table 2, where they are first-epoch intercept variances of models that also contain time and the partner's RSA. And the infant figure is total within-person variance, slightly more than the residual variance the calculation needs.",
+   "label": "Within-person RSA variance, a proxy",
+   "status": "derived",
+   "value": "mother 0.49, infant 0.30 (ln ms^2)^2"
+  },
+  {
+   "how": "true slope variance / (true + sampling variance of a 12-epoch slope), with inputs rounded to SD(synchrony) 0.09, within-person SD of mother RSA 0.7 and residual SD of infant RSA 0.55. Assumes independent epochs with constant residual variance and all 12 epochs usable. The paper does not report this reliability, and it cannot be recovered uniquely from what is printed. The actual value needs the data.",
+   "label": "Reliability of one dyad's synchrony score at 12 epochs: a planning estimate",
+   "status": "flag",
+   "value": "0.11 for the precision-weighted score (0.09 for a raw per-dyad OLS slope); 0.05 to 0.28 across the readings and rounding of the synchrony SD and within-person variances 25% either way"
+  },
+  {
+   "how": "range / expected range of 166 normal draws gives a factor-score SD, and its squared ratio to the latent SD is a reliability. Assumes normal scores of equal precision. If the scores also used the outcome, this overstates the reliability of the physiology alone.",
+   "label": "A separate rough heuristic: the range of the published factor scores",
+   "status": "flag",
+   "value": "0.23 (factor-score SD about 0.043 against latent SD 0.09)"
+  },
+  {
+   "how": "mean estimated score reliability across synthetic cohorts generated with the same inputs. It confirms the formula, not the inputs, so it is not independent evidence.",
+   "label": "Check of the arithmetic by simulation",
+   "status": "derived",
+   "value": "0.11"
+  },
+  {
+   "how": "Gelman and Carlin (2014) for a normally distributed estimate with SE 0.166 standardized. The true effect sizes are assumptions.",
+   "label": "Design analysis at the published standard error",
+   "status": "flag",
+   "value": "true -0.15: power 15%, exaggeration x2.7, wrong sign 1.4%; true -0.25: power 32%, exaggeration x1.7, wrong sign 0.1%; true -0.5: power 85%, exaggeration x1.1, wrong sign 0.0%"
+  },
+  {
+   "how": "1.96 x SE",
+   "label": "Smallest standardized estimate that reaches p < .05 at the published SE",
+   "status": "derived",
+   "value": "0.33; the published estimate is 0.50"
+  },
+  {
+   "how": "inverting the reliability calculation with the planning inputs",
+   "label": "Epochs needed for a reliable dyad-level score",
+   "status": "derived",
+   "value": "80 epochs (20 min at 15 s) for 0.5; 309 epochs (77 min) for 0.8"
+  },
+  {
+   "how": "(z_alpha + z_power)^2 x (1 - R^2) / (effect^2 x reliability) for the mean-structure analysis, with R^2 = 0.04 for the main association; enrolment assumes 25% loss to follow-up",
+   "label": "Dyads needed for 80% power at a true interaction of -0.15",
+   "status": "derived",
+   "value": "2,946 with the outcome (3,928 enrolled) at 12 epochs; 554 with the outcome (739 enrolled) at 120 epochs"
+  },
+  {
+   "how": "(B_sync + B_interaction x EPDS)^2 x Var(synchrony), EPDS centred. The pattern is U-shaped with its lowest point 0.6 EPDS points below the mean. A conditional variance above the overall variance at one EPDS level is not a contradiction: only the average is bounded. It is a prediction about how the spread of internalizing scores changes with maternal symptoms, which the existing data could be compared with. With 115 outcomes such a comparison would be noisy.",
+   "label": "Outcome variance the fitted model attributes to unobserved synchrony, by EPDS level",
+   "status": "flag",
+   "value": "6.9 at -1 SD; 0.2 at mean; 12.2 at +1 SD; 43.0 at +2 SD; 21.8 at EPDS of 0. Averaged over EPDS: 9.6 of a total outcome variance of 37.7"
+  }
+ ],
+ "derived": {
+  "epochs_for_080": 309,
+  "epochs_for_half": 80,
+  "n_enrolled_needed_120_epochs": 739,
+  "n_needed_120_epochs": 554,
+  "n_needed_12_epochs": 2946,
+  "reliability_from_range": 0.22669837227940018,
+  "reliability_ols": 0.09499419599583545,
+  "reliability_range": [
+   0.04594026407247218,
+   0.2771279249478571
+  ],
+  "reliability_score": 0.11369612910180184,
+  "reliability_score_unrounded_inputs": 0.11323410486163205,
+  "reliability_simulated": 0.10750139184463223,
+  "retrodesign": {
+   "-0.15": {
+    "exaggeration": 2.7366152895234936,
+    "power": 0.14733064372260415,
+    "wrong_sign": 0.014249879304352854
+   },
+   "-0.25": {
+    "exaggeration": 1.7364271024014106,
+    "power": 0.324746755686593,
+    "wrong_sign": 0.0008172141246582886
+   },
+   "-0.5": {
+    "exaggeration": 1.0895860532140147,
+    "power": 0.8530393460548672,
+    "wrong_sign": 3.9348174579209823e-07
+   }
+  },
+  "smallest_significant": 0.3256272672269334,
+  "standardized_interaction": -0.49907491856677527,
+  "standardized_se": 0.16613941368078178,
+  "sync_sd": 0.09,
+  "sync_sd_readings": {
+   "Table 2 variance of 0.01": 0.1,
+   "plotted levels (-0.05, 0.04, 0.13)": 0.09,
+   "region-of-significance bound (0.19 is 1.54 SD above the mean)": 0.0974025974025974,
+   "simple slopes at +/-1 SD": 0.09473684210526316
+  },
+  "variance_component_average": 9.5759042724,
+  "variance_component_by_epds": {
+   "+1 SD": 12.2179609764,
+   "+2 SD": 43.0301888676,
+   "-1 SD": 6.933847568400001,
+   "EPDS of 0": 21.759426089999998,
+   "mean": 0.18584720999999998
+  },
+  "variance_share": 0.24907577434243336,
+  "variance_share_lower": 0.030082012112748843,
+  "within_var_infant": 0.3041379310344828,
+  "within_var_mother": 0.49035087719298254
+ },
+ "note": "Values under 'published' are printed in the paper. Every check is this project's computation under the stated assumptions, not a result reported by the authors and not a finding about the cohort.",
+ "planning_inputs": {
+  "infant_resid_sd": 0.55,
+  "mother_within_sd": 0.7,
+  "sync_sd": 0.09
+ },
+ "published": {
+  "b_dep_at_zero_sync": 0.65,
+  "b_dep_main_model": 0.3,
+  "b_interaction": -7.6,
+  "b_interaction_mother_model": -4.36,
+  "b_sync": -4.79,
+  "between_var_infant": 0.42,
+  "between_var_mother": 0.65,
+  "cbcl_mean": 9.84,
+  "cbcl_sd": 6.14,
+  "epds_mean": 7.45,
+  "epds_sd": 4.48,
+  "factor_score_max": 0.16,
+  "factor_score_min": -0.07,
+  "factor_score_range": [
+   -0.07,
+   0.16
+  ],
+  "icc_infant": 0.58,
+  "icc_mother": 0.57,
+  "johnson_neyman_bound": 0.19,
+  "johnson_neyman_bound_in_sd": 1.54,
+  "n_enrolled": 166,
+  "n_epochs": 12,
+  "n_exposure": 149,
+  "n_incomplete_rsa": 41,
+  "n_outcome": 115,
+  "p_interaction": 0.003,
+  "p_sync_variance_interaction_model": 0.03,
+  "p_sync_variance_main_model": 0.09,
+  "r_dep_outcome": 0.18,
+  "se_interaction": 2.53,
+  "se_interaction_mother_model": 1.67,
+  "se_sync": 10.15,
+  "se_sync_variance_main_model": 0.01,
+  "simple_slopes": [
+   1.07,
+   0.35,
+   -0.37
+  ],
+  "slope_high": -0.37,
+  "slope_low": 1.07,
+  "slope_mid": 0.35,
+  "sync_fixed": 0.04,
+  "sync_high": 0.13,
+  "sync_levels": [
+   -0.05,
+   0.04,
+   0.13
+  ],
+  "sync_low": -0.05,
+  "sync_mid": 0.04,
+  "sync_variance_mother_model": 0.02,
+  "sync_variance_table": 0.01
+ },
+ "source": "Lan et al. 2024, PMC10932888, Table 1, Table 2 and Results text"
+}

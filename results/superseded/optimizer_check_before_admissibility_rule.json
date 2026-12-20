@@ -1,0 +1,35 @@
+{
+ "synthetic": true,
+ "tolerance_loglik": 0.05,
+ "brute_force_starts": 18,
+ "seed": 7000,
+ "worlds": {
+  "synchrony inert": {
+   "cohorts": 120,
+   "single_start_short_of_brute_force": 19,
+   "search_short_of_brute_force": 3,
+   "search_short_and_opposite_sign": 2,
+   "search_better_than_brute_force": 1,
+   "largest_shortfall": 0.5862338665269817,
+   "not_converged": 0
+  },
+  "hidden moderator -0.30": {
+   "cohorts": 120,
+   "single_start_short_of_brute_force": 18,
+   "search_short_of_brute_force": 0,
+   "search_short_and_opposite_sign": 0,
+   "search_better_than_brute_force": 1,
+   "largest_shortfall": 0.003494365581900638,
+   "not_converged": 0
+  },
+  "true interaction -0.15": {
+   "cohorts": 120,
+   "single_start_short_of_brute_force": 17,
+   "search_short_of_brute_force": 1,
+   "search_short_and_opposite_sign": 1,
+   "search_better_than_brute_force": 0,
+   "largest_shortfall": 0.17446409183730793,
+   "not_converged": 0
+  }
+ }
+}

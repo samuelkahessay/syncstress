@@ -1,0 +1,2895 @@
+{
+ "cells": [
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.11369612910180177,
+   "analytic_se": 0.27150897340988267,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.022124646889837587,
+     "n": 200,
+     "rate": 0.11
+    },
+    "p_raw_model": {
+     "mc_se": 0.008595056718835542,
+     "n": 200,
+     "rate": 0.015
+    },
+    "p_standardized_model": {
+     "mc_se": 0.024163505540380516,
+     "n": 200,
+     "rate": 0.135
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.025248762345905194,
+     "n": 200,
+     "rate": 0.15
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.008417483295775486,
+      "n": 167,
+      "rate": 0.9880239520958084
+     },
+     "empirical_sd": 0.3356068658055181,
+     "estimates_structural_effect": true,
+     "failed": 33,
+     "mean": 0.011330179952564445,
+     "mean_se": 0.46029163137309265,
+     "median": 0.003048155143138609,
+     "median_significant_abs": 0.4885487854315058,
+     "reject": {
+      "mc_se": 0.007035623639735145,
+      "n": 200,
+      "rate": 0.01
+     },
+     "reject_fitted": {
+      "mc_se": 0.00841748329577549,
+      "n": 167,
+      "rate": 0.011976047904191617
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.0
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.031914672243801165,
+      "n": 154,
+      "rate": 0.8051948051948052
+     },
+     "empirical_sd": 0.23551841124304382,
+     "estimates_structural_effect": true,
+     "failed": 46,
+     "failed_reasons": {
+      "boundary": 2,
+      "improper": 44,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.0038545679947035445,
+     "mean_se": 0.163895092665773,
+     "median": 0.02155564645007077,
+     "median_significant_abs": 0.35981874829757166,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.016120638945153507,
+      "n": 200,
+      "rate": 0.055
+     },
+     "reject_fitted": {
+      "mc_se": 0.020753114398142015,
+      "n": 154,
+      "rate": 0.07142857142857142
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.45454545454545453
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.032194157590999285,
+      "n": 148,
+      "rate": 0.8108108108108109
+     },
+     "empirical_sd": 0.2276185272091026,
+     "estimates_structural_effect": true,
+     "failed": 52,
+     "failed_reasons": {
+      "boundary": 9,
+      "improper": 43,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.007500702926895889,
+     "mean_se": 0.16061557007673127,
+     "median": 0.018117591624448058,
+     "median_significant_abs": 0.33788171650438514,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "reject_fitted": {
+      "mc_se": 0.02063226798733351,
+      "n": 148,
+      "rate": 0.06756756756756757
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.09020272114302574,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": 0.0037780748525836068,
+     "mean_se": 0.09590373323103439,
+     "median": -0.0034926138465125227,
+     "median_significant_abs": 0.2128099914126388,
+     "reject": {
+      "mc_se": 0.011039701082909808,
+      "n": 200,
+      "rate": 0.025
+     },
+     "reject_fitted": {
+      "mc_se": 0.011039701082909808,
+      "n": 200,
+      "rate": 0.025
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.6
+    }
+   },
+   "n_dyads": 166,
+   "n_epochs": 12,
+   "replicates": 200,
+   "simulated_reliability": 0.11217476566980122
+  },
+  {
+   "analytic_power": 0.08563528490252807,
+   "analytic_reliability": 0.11369612910180177,
+   "analytic_se": 0.27150897340988267,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.024535688292770596,
+     "n": 200,
+     "rate": 0.14
+    },
+    "p_raw_model": {
+     "mc_se": 0.012995191418367026,
+     "n": 200,
+     "rate": 0.035
+    },
+    "p_standardized_model": {
+     "mc_se": 0.028015620642777128,
+     "n": 200,
+     "rate": 0.195
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.031206970375222264,
+     "n": 200,
+     "rate": 0.265
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.010277981808296522,
+      "n": 167,
+      "rate": 0.9820359281437125
+     },
+     "empirical_sd": 0.34920248504736,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.962054100575624,
+     "failed": 33,
+     "mean": -0.1765029440390557,
+     "mean_se": 0.5191997742924415,
+     "median": -0.17279078529656344,
+     "median_significant_abs": 0.4443081150863436,
+     "reject": {
+      "mc_se": 0.007035623639735145,
+      "n": 200,
+      "rate": 0.01
+     },
+     "reject_fitted": {
+      "mc_se": 0.00841748329577549,
+      "n": 167,
+      "rate": 0.011976047904191617
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 2,
+      "rate": 0.0
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.03524146476601575,
+      "n": 156,
+      "rate": 0.7371794871794872
+     },
+     "empirical_sd": 0.23500389978675051,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.282324366246734,
+     "failed": 44,
+     "failed_reasons": {
+      "boundary": 1,
+      "improper": 43,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.11588322488056267,
+     "mean_se": 0.16487745239114818,
+     "median": -0.11836709291145826,
+     "median_significant_abs": 0.31338479119849283,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.022124646889837587,
+      "n": 200,
+      "rate": 0.11
+     },
+     "reject_fitted": {
+      "mc_se": 0.027866141756682308,
+      "n": 156,
+      "rate": 0.14102564102564102
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.9545454545454546,
+     "wrong_sign": {
+      "mc_se": 0.04440947367810884,
+      "n": 22,
+      "rate": 0.045454545454545456
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.03581433604950211,
+      "n": 150,
+      "rate": 0.74
+     },
+     "empirical_sd": 0.23225098180596232,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.282323693310301,
+     "failed": 50,
+     "failed_reasons": {
+      "boundary": 6,
+      "improper": 44,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.11758595852984956,
+     "mean_se": 0.16159592467303976,
+     "median": -0.11518480314050786,
+     "median_significant_abs": 0.31338455984716873,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.022124646889837587,
+      "n": 200,
+      "rate": 0.11
+     },
+     "reject_fitted": {
+      "mc_se": 0.02888546988315008,
+      "n": 150,
+      "rate": 0.14666666666666667
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.9545454545454546,
+     "wrong_sign": {
+      "mc_se": 0.04440947367810884,
+      "n": 22,
+      "rate": 0.045454545454545456
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.09152948609477833,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.046836498329608435,
+     "mean_se": 0.09570167978103324,
+     "median": -0.0527098456982773,
+     "median_significant_abs": 0.20898011761789234,
+     "reject": {
+      "mc_se": 0.013856406460551017,
+      "n": 200,
+      "rate": 0.04
+     },
+     "reject_fitted": {
+      "mc_se": 0.013856406460551017,
+      "n": 200,
+      "rate": 0.04
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 8,
+      "rate": 0.0
+     }
+    }
+   },
+   "n_dyads": 166,
+   "n_epochs": 12,
+   "replicates": 200,
+   "simulated_reliability": 0.11217476566980122
+  },
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.3288833209080185,
+   "analytic_se": 0.15963793546365132,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.02023610634484806,
+     "n": 200,
+     "rate": 0.09
+    },
+    "p_raw_model": {
+     "mc_se": 0.01804161855266872,
+     "n": 200,
+     "rate": 0.07
+    },
+    "p_standardized_model": {
+     "mc_se": 0.021213203435596427,
+     "n": 200,
+     "rate": 0.1
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.02378024390118823,
+     "n": 200,
+     "rate": 0.13
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.019719913792915014,
+      "n": 200,
+      "rate": 0.915
+     },
+     "empirical_sd": 0.20012093393457203,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "mean": -0.013567185115609504,
+     "mean_se": 0.1829015112219343,
+     "median": -0.012776884226179086,
+     "median_significant_abs": 0.3983739001583555,
+     "reject": {
+      "mc_se": 0.01918332609325088,
+      "n": 200,
+      "rate": 0.08
+     },
+     "reject_fitted": {
+      "mc_se": 0.01918332609325088,
+      "n": 200,
+      "rate": 0.08
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5625
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.023890767999809864,
+      "n": 199,
+      "rate": 0.8693467336683417
+     },
+     "empirical_sd": 0.17505739785691915,
+     "estimates_structural_effect": true,
+     "failed": 1,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 1,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.015070933419052926,
+     "mean_se": 0.1531785645177592,
+     "median": -0.007968031450520309,
+     "median_significant_abs": 0.32948598241115096,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.022124646889837587,
+      "n": 200,
+      "rate": 0.11
+     },
+     "reject_fitted": {
+      "mc_se": 0.022228919801307003,
+      "n": 199,
+      "rate": 0.11055276381909548
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5909090909090909
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.023890767999809864,
+      "n": 199,
+      "rate": 0.8693467336683417
+     },
+     "empirical_sd": 0.173628669100279,
+     "estimates_structural_effect": true,
+     "failed": 1,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 1,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.018087822528242013,
+     "mean_se": 0.15346030809830746,
+     "median": -0.008192988080088236,
+     "median_significant_abs": 0.32948635110852953,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.022124646889837587,
+      "n": 200,
+      "rate": 0.11
+     },
+     "reject_fitted": {
+      "mc_se": 0.022228919801307003,
+      "n": 199,
+      "rate": 0.11055276381909548
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5909090909090909
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.1088430166155096,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.008042823365110658,
+     "mean_se": 0.09642673683699851,
+     "median": -0.01094223644009936,
+     "median_significant_abs": 0.21724873324821456,
+     "reject": {
+      "mc_se": 0.017432010784760317,
+      "n": 200,
+      "rate": 0.065
+     },
+     "reject_fitted": {
+      "mc_se": 0.017432010784760317,
+      "n": 200,
+      "rate": 0.065
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5384615384615384
+    }
+   },
+   "n_dyads": 166,
+   "n_epochs": 40,
+   "replicates": 200,
+   "simulated_reliability": 0.3179130858016945
+  },
+  {
+   "analytic_power": 0.15565241814273836,
+   "analytic_reliability": 0.3288833209080185,
+   "analytic_se": 0.15963793546365132,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.028546015483776367,
+     "n": 200,
+     "rate": 0.205
+    },
+    "p_raw_model": {
+     "mc_se": 0.028015620642777128,
+     "n": 200,
+     "rate": 0.195
+    },
+    "p_standardized_model": {
+     "mc_se": 0.02975735203273302,
+     "n": 200,
+     "rate": 0.23
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.03224709289222828,
+     "n": 200,
+     "rate": 0.295
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.01743201078476031,
+      "n": 200,
+      "rate": 0.935
+     },
+     "empirical_sd": 0.19662415087158772,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.7869850244610794,
+     "failed": 0,
+     "mean": -0.17093497876058752,
+     "mean_se": 0.18512242487629652,
+     "median": -0.1658836215186213,
+     "median_significant_abs": 0.4152090601552842,
+     "reject": {
+      "mc_se": 0.027739863013360393,
+      "n": 200,
+      "rate": 0.19
+     },
+     "reject_fitted": {
+      "mc_se": 0.027739863013360393,
+      "n": 200,
+      "rate": 0.19
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.9473684210526315,
+     "wrong_sign": {
+      "mc_se": 0.036223536926930804,
+      "n": 38,
+      "rate": 0.05263157894736842
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.021676600286945368,
+      "n": 200,
+      "rate": 0.895
+     },
+     "empirical_sd": 0.16756654992703843,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.1377713393399547,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.14810613022380179,
+     "mean_se": 0.14405957556084953,
+     "median": -0.16285484728401847,
+     "median_significant_abs": 0.3266347673239849,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.030411757594719844,
+      "n": 200,
+      "rate": 0.245
+     },
+     "reject_fitted": {
+      "mc_se": 0.030411757594719844,
+      "n": 200,
+      "rate": 0.245
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.9591836734693877,
+     "wrong_sign": {
+      "mc_se": 0.028266354853739527,
+      "n": 49,
+      "rate": 0.04081632653061224
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.021676600286945368,
+      "n": 200,
+      "rate": 0.895
+     },
+     "empirical_sd": 0.16756657812936476,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.1377717914102954,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.14810618858146707,
+     "mean_se": 0.14405975534648402,
+     "median": -0.16285466030940704,
+     "median_significant_abs": 0.3266330314346886,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.030411757594719844,
+      "n": 200,
+      "rate": 0.245
+     },
+     "reject_fitted": {
+      "mc_se": 0.030411757594719844,
+      "n": 200,
+      "rate": 0.245
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.9591836734693877,
+     "wrong_sign": {
+      "mc_se": 0.028266354853739527,
+      "n": 49,
+      "rate": 0.04081632653061224
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.10730718829141729,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.09507308413677315,
+     "mean_se": 0.09595836108649293,
+     "median": -0.102177155617382,
+     "median_significant_abs": 0.23278752787000528,
+     "reject": {
+      "mc_se": 0.028801041647829335,
+      "n": 200,
+      "rate": 0.21
+     },
+     "reject_fitted": {
+      "mc_se": 0.028801041647829335,
+      "n": 200,
+      "rate": 0.21
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.9523809523809523,
+     "wrong_sign": {
+      "mc_se": 0.03286026473058829,
+      "n": 42,
+      "rate": 0.047619047619047616
+     }
+    }
+   },
+   "n_dyads": 166,
+   "n_epochs": 40,
+   "replicates": 200,
+   "simulated_reliability": 0.3179130858016945
+  },
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.6051213256000791,
+   "analytic_se": 0.11768897972472134,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.017432010784760317,
+     "n": 200,
+     "rate": 0.065
+    },
+    "p_raw_model": {
+     "mc_se": 0.016792855623746664,
+     "n": 200,
+     "rate": 0.06
+    },
+    "p_standardized_model": {
+     "mc_se": 0.017432010784760317,
+     "n": 200,
+     "rate": 0.065
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.020733427116615334,
+     "n": 200,
+     "rate": 0.095
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.015411035007422448,
+      "n": 200,
+      "rate": 0.95
+     },
+     "empirical_sd": 0.12666307129122326,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "mean": -0.004681690654775635,
+     "mean_se": 0.12942190983421928,
+     "median": -0.007774246002253252,
+     "median_significant_abs": 0.2594473609151936,
+     "reject": {
+      "mc_se": 0.014658615214269049,
+      "n": 200,
+      "rate": 0.045
+     },
+     "reject_fitted": {
+      "mc_se": 0.014658615214269049,
+      "n": 200,
+      "rate": 0.045
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5555555555555556
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.02073342711661533,
+      "n": 200,
+      "rate": 0.905
+     },
+     "empirical_sd": 0.12808942570869108,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.005918649758760209,
+     "mean_se": 0.114718229392733,
+     "median": 0.00045079464371988796,
+     "median_significant_abs": 0.2268476001495923,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.02023610634484806,
+      "n": 200,
+      "rate": 0.09
+     },
+     "reject_fitted": {
+      "mc_se": 0.02023610634484806,
+      "n": 200,
+      "rate": 0.09
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.4444444444444444
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.02073342711661533,
+      "n": 200,
+      "rate": 0.905
+     },
+     "empirical_sd": 0.1280899612095076,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.005918883242578899,
+     "mean_se": 0.11471822140926861,
+     "median": 0.00044901073651105387,
+     "median_significant_abs": 0.22684940696543868,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.02023610634484806,
+      "n": 200,
+      "rate": 0.09
+     },
+     "reject_fitted": {
+      "mc_se": 0.02023610634484806,
+      "n": 200,
+      "rate": 0.09
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.4444444444444444
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.09870155496980873,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.003016509045054811,
+     "mean_se": 0.09464706424594674,
+     "median": -0.0019948673257452858,
+     "median_significant_abs": 0.20865000732824057,
+     "reject": {
+      "mc_se": 0.017432010784760317,
+      "n": 200,
+      "rate": 0.065
+     },
+     "reject_fitted": {
+      "mc_se": 0.017432010784760317,
+      "n": 200,
+      "rate": 0.065
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.38461538461538464
+    }
+   },
+   "n_dyads": 166,
+   "n_epochs": 120,
+   "replicates": 200,
+   "simulated_reliability": 0.5982104736306517
+  },
+  {
+   "analytic_power": 0.24714930868347945,
+   "analytic_reliability": 0.6051213256000791,
+   "analytic_se": 0.11768897972472134,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.031016124838541645,
+     "n": 200,
+     "rate": 0.26
+    },
+    "p_raw_model": {
+     "mc_se": 0.031016124838541645,
+     "n": 200,
+     "rate": 0.26
+    },
+    "p_standardized_model": {
+     "mc_se": 0.031016124838541645,
+     "n": 200,
+     "rate": 0.26
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.03255572146336186,
+     "n": 200,
+     "rate": 0.305
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.015411035007422448,
+      "n": 200,
+      "rate": 0.95
+     },
+     "empirical_sd": 0.12574215246119505,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.0619832613799867,
+     "failed": 0,
+     "mean": -0.15549964734677538,
+     "mean_se": 0.12911779573800777,
+     "median": -0.1602058879386639,
+     "median_significant_abs": 0.29324647208718163,
+     "reject": {
+      "mc_se": 0.029981244136960027,
+      "n": 200,
+      "rate": 0.235
+     },
+     "reject_fitted": {
+      "mc_se": 0.029981244136960027,
+      "n": 200,
+      "rate": 0.235
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 47,
+      "rate": 0.0
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.02023610634484806,
+      "n": 200,
+      "rate": 0.91
+     },
+     "empirical_sd": 0.12646292464443387,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.927923465317845,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.15175058115988604,
+     "mean_se": 0.11250448222112656,
+     "median": -0.14887244805976058,
+     "median_significant_abs": 0.28237155833852445,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.0324037034920393,
+      "n": 200,
+      "rate": 0.3
+     },
+     "reject_fitted": {
+      "mc_se": 0.0324037034920393,
+      "n": 200,
+      "rate": 0.3
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 60,
+      "rate": 0.0
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.02023610634484806,
+      "n": 200,
+      "rate": 0.91
+     },
+     "empirical_sd": 0.12646298951377916,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.9279283025967897,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.1517507561904113,
+     "mean_se": 0.11250440054638634,
+     "median": -0.14886993209942223,
+     "median_significant_abs": 0.2823717782564107,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.0324037034920393,
+      "n": 200,
+      "rate": 0.3
+     },
+     "reject_fitted": {
+      "mc_se": 0.0324037034920393,
+      "n": 200,
+      "rate": 0.3
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 60,
+      "rate": 0.0
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.09793576723152746,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.11963919174965479,
+     "mean_se": 0.09390692006587396,
+     "median": -0.12491376650182726,
+     "median_significant_abs": 0.2294908798833633,
+     "reject": {
+      "mc_se": 0.030411757594719844,
+      "n": 200,
+      "rate": 0.245
+     },
+     "reject_fitted": {
+      "mc_se": 0.030411757594719844,
+      "n": 200,
+      "rate": 0.245
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 49,
+      "rate": 0.0
+     }
+    }
+   },
+   "n_dyads": 166,
+   "n_epochs": 120,
+   "replicates": 200,
+   "simulated_reliability": 0.5982104736306517
+  },
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.11369612910180177,
+   "analytic_se": 0.17490742093023576,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.016120638945153507,
+     "n": 200,
+     "rate": 0.055
+    },
+    "p_raw_model": {
+     "mc_se": 0.011039701082909808,
+     "n": 200,
+     "rate": 0.025
+    },
+    "p_standardized_model": {
+     "mc_se": 0.022558257911461158,
+     "n": 200,
+     "rate": 0.115
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.022558257911461158,
+     "n": 200,
+     "rate": 0.115
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.007365391716523041,
+      "n": 191,
+      "rate": 0.9895287958115183
+     },
+     "empirical_sd": 0.19802362969046045,
+     "estimates_structural_effect": true,
+     "failed": 9,
+     "mean": 0.0031215485206303934,
+     "mean_se": 0.226111251212471,
+     "median": -0.0018308121152246848,
+     "median_significant_abs": 0.5061397918871522,
+     "reject": {
+      "mc_se": 0.007035623639735145,
+      "n": 200,
+      "rate": 0.01
+     },
+     "reject_fitted": {
+      "mc_se": 0.007365391716523038,
+      "n": 191,
+      "rate": 0.010471204188481676
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.0
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.02514199661778696,
+      "n": 178,
+      "rate": 0.8707865168539326
+     },
+     "empirical_sd": 0.15441156246123364,
+     "estimates_structural_effect": true,
+     "failed": 22,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 22,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.002228468935286033,
+     "mean_se": 0.15742929570549888,
+     "median": 0.005437371361071256,
+     "median_significant_abs": 0.2709073600745761,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.012995191418367026,
+      "n": 200,
+      "rate": 0.035
+     },
+     "reject_fitted": {
+      "mc_se": 0.014568574921405779,
+      "n": 178,
+      "rate": 0.03932584269662921
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.2857142857142857
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.025329735766632635,
+      "n": 173,
+      "rate": 0.8728323699421965
+     },
+     "empirical_sd": 0.15124336706000907,
+     "estimates_structural_effect": true,
+     "failed": 27,
+     "failed_reasons": {
+      "boundary": 5,
+      "improper": 22,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.0007847787396861846,
+     "mean_se": 0.1559697782203923,
+     "median": 0.006803746001671785,
+     "median_significant_abs": 0.2709076996646767,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.012995191418367026,
+      "n": 200,
+      "rate": 0.035
+     },
+     "reject_fitted": {
+      "mc_se": 0.014980762169616416,
+      "n": 173,
+      "rate": 0.04046242774566474
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.2857142857142857
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.058758663344034213,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": 0.0019892969205713837,
+     "mean_se": 0.060402176183155645,
+     "median": 0.0035210407314468684,
+     "median_significant_abs": 0.14950523118790615,
+     "reject": {
+      "mc_se": 0.013856406460551017,
+      "n": 200,
+      "rate": 0.04
+     },
+     "reject_fitted": {
+      "mc_se": 0.013856406460551017,
+      "n": 200,
+      "rate": 0.04
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.375
+    }
+   },
+   "n_dyads": 400,
+   "n_epochs": 12,
+   "replicates": 200,
+   "simulated_reliability": 0.11156009949974152
+  },
+  {
+   "analytic_power": 0.13757048031642413,
+   "analytic_reliability": 0.11369612910180177,
+   "analytic_se": 0.17490742093023576,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.02592296279363144,
+     "n": 200,
+     "rate": 0.16
+    },
+    "p_raw_model": {
+     "mc_se": 0.021213203435596427,
+     "n": 200,
+     "rate": 0.1
+    },
+    "p_standardized_model": {
+     "mc_se": 0.030618621784789725,
+     "n": 200,
+     "rate": 0.25
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.031016124838541645,
+     "n": 200,
+     "rate": 0.26
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.008996829726424755,
+      "n": 191,
+      "rate": 0.9842931937172775
+     },
+     "empirical_sd": 0.20432741168420823,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.7339306083361743,
+     "failed": 9,
+     "mean": -0.1642883036375789,
+     "mean_se": 0.24442229676925914,
+     "median": -0.16243449709846616,
+     "median_significant_abs": 0.4059155865920354,
+     "reject": {
+      "mc_se": 0.012995191418367026,
+      "n": 200,
+      "rate": 0.035
+     },
+     "reject_fitted": {
+      "mc_se": 0.013595897464935417,
+      "n": 191,
+      "rate": 0.03664921465968586
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.8571428571428571,
+     "wrong_sign": {
+      "mc_se": 0.13226001425322165,
+      "n": 7,
+      "rate": 0.14285714285714285
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.025054617097260305,
+      "n": 189,
+      "rate": 0.8624338624338624
+     },
+     "empirical_sd": 0.15919281459852128,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.9822132001848713,
+     "failed": 11,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 11,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.12160401327525314,
+     "mean_se": 0.13472724517834006,
+     "median": -0.1389931496765192,
+     "median_significant_abs": 0.302551359681993,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.025248762345905194,
+      "n": 200,
+      "rate": 0.15
+     },
+     "reject_fitted": {
+      "mc_se": 0.02658070424772574,
+      "n": 189,
+      "rate": 0.15873015873015872
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.9,
+     "wrong_sign": {
+      "mc_se": 0.05477225575051661,
+      "n": 30,
+      "rate": 0.1
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.025009990457414796,
+      "n": 186,
+      "rate": 0.8655913978494624
+     },
+     "empirical_sd": 0.1547565391951626,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.9938702088273428,
+     "failed": 14,
+     "failed_reasons": {
+      "boundary": 3,
+      "improper": 11,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.1274304283215171,
+     "mean_se": 0.13578619811665524,
+     "median": -0.1419265086057333,
+     "median_significant_abs": 0.30446415016307926,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.02489728900904675,
+      "n": 200,
+      "rate": 0.145
+     },
+     "reject_fitted": {
+      "mc_se": 0.02659986355011911,
+      "n": 186,
+      "rate": 0.15591397849462366
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.896551724137931,
+     "wrong_sign": {
+      "mc_se": 0.056552304164538,
+      "n": 29,
+      "rate": 0.10344827586206896
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.05943357657265855,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.045024357285659615,
+     "mean_se": 0.060341805365642355,
+     "median": -0.042510658322187145,
+     "median_significant_abs": 0.13842448966224724,
+     "reject": {
+      "mc_se": 0.022124646889837587,
+      "n": 200,
+      "rate": 0.11
+     },
+     "reject_fitted": {
+      "mc_se": 0.022124646889837587,
+      "n": 200,
+      "rate": 0.11
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.9090909090909091,
+     "wrong_sign": {
+      "mc_se": 0.061290896587567464,
+      "n": 22,
+      "rate": 0.09090909090909091
+     }
+    }
+   },
+   "n_dyads": 400,
+   "n_epochs": 12,
+   "replicates": 200,
+   "simulated_reliability": 0.11156009949974152
+  },
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.3288833209080185,
+   "analytic_se": 0.10283954605221288,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.008595056718835542,
+     "n": 200,
+     "rate": 0.015
+    },
+    "p_raw_model": {
+     "mc_se": 0.008595056718835542,
+     "n": 200,
+     "rate": 0.015
+    },
+    "p_standardized_model": {
+     "mc_se": 0.012062338081814818,
+     "n": 200,
+     "rate": 0.03
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.015411035007422441,
+     "n": 200,
+     "rate": 0.05
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.012062338081814825,
+      "n": 200,
+      "rate": 0.97
+     },
+     "empirical_sd": 0.10217956152071664,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "mean": 0.012124887000029495,
+     "mean_se": 0.10747046485295712,
+     "median": 0.013986657757176824,
+     "median_significant_abs": 0.2215674389870531,
+     "reject": {
+      "mc_se": 0.012062338081814818,
+      "n": 200,
+      "rate": 0.03
+     },
+     "reject_fitted": {
+      "mc_se": 0.012062338081814818,
+      "n": 200,
+      "rate": 0.03
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.16666666666666666
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.015411035007422448,
+      "n": 200,
+      "rate": 0.95
+     },
+     "empirical_sd": 0.09527074261463529,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.012500346273195247,
+     "mean_se": 0.10269383780310204,
+     "median": 0.014462795232563143,
+     "median_significant_abs": 0.16943988980273955,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "reject_fitted": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.3
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.015411035007422448,
+      "n": 200,
+      "rate": 0.95
+     },
+     "empirical_sd": 0.09527075461743843,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.012500392021631007,
+     "mean_se": 0.10269373123690258,
+     "median": 0.014462873734814686,
+     "median_significant_abs": 0.16943943752952784,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "reject_fitted": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.3
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.056785814681302796,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": 0.007289888850589201,
+     "mean_se": 0.06016538478036185,
+     "median": 0.011616099208412958,
+     "median_significant_abs": 0.15080695200217475,
+     "reject": {
+      "mc_se": 0.009899494936611665,
+      "n": 200,
+      "rate": 0.02
+     },
+     "reject_fitted": {
+      "mc_se": 0.009899494936611665,
+      "n": 200,
+      "rate": 0.02
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.25
+    }
+   },
+   "n_dyads": 400,
+   "n_epochs": 40,
+   "replicates": 200,
+   "simulated_reliability": 0.32874372411085234
+  },
+  {
+   "analytic_power": 0.3083662457910948,
+   "analytic_reliability": 0.3288833209080185,
+   "analytic_se": 0.10283954605221288,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.03174901573277509,
+     "n": 200,
+     "rate": 0.28
+    },
+    "p_raw_model": {
+     "mc_se": 0.03255572146336186,
+     "n": 200,
+     "rate": 0.305
+    },
+    "p_standardized_model": {
+     "mc_se": 0.03298484500494128,
+     "n": 200,
+     "rate": 0.32
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.03224709289222828,
+     "n": 200,
+     "rate": 0.295
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.011039701082909813,
+      "n": 200,
+      "rate": 0.975
+     },
+     "empirical_sd": 0.10256752197451323,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.8229957346785186,
+     "failed": 0,
+     "mean": -0.13949767136056512,
+     "mean_se": 0.10891652876413416,
+     "median": -0.1342294424533466,
+     "median_significant_abs": 0.26434090795669635,
+     "reject": {
+      "mc_se": 0.029981244136960027,
+      "n": 200,
+      "rate": 0.235
+     },
+     "reject_fitted": {
+      "mc_se": 0.029981244136960027,
+      "n": 200,
+      "rate": 0.235
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 47,
+      "rate": 0.0
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.016120638945153514,
+      "n": 200,
+      "rate": 0.945
+     },
+     "empirical_sd": 0.0944724616981595,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.5677968280492924,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.13249723028331228,
+     "mean_se": 0.1005981054153561,
+     "median": -0.13174748015232465,
+     "median_significant_abs": 0.23174138868957553,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.031206970375222264,
+      "n": 200,
+      "rate": 0.265
+     },
+     "reject_fitted": {
+      "mc_se": 0.031206970375222264,
+      "n": 200,
+      "rate": 0.265
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 53,
+      "rate": 0.0
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.016120638945153514,
+      "n": 200,
+      "rate": 0.945
+     },
+     "empirical_sd": 0.09447252157395465,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.5677957052853437,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.13249709133095583,
+     "mean_se": 0.10059812559921333,
+     "median": -0.1317473276805356,
+     "median_significant_abs": 0.2317408278880077,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.031206970375222264,
+      "n": 200,
+      "rate": 0.265
+     },
+     "reject_fitted": {
+      "mc_se": 0.031206970375222264,
+      "n": 200,
+      "rate": 0.265
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 53,
+      "rate": 0.0
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.05686084419651942,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.0781474849013593,
+     "mean_se": 0.05996668642248072,
+     "median": -0.07412230287494412,
+     "median_significant_abs": 0.14985327941948834,
+     "reject": {
+      "mc_se": 0.030820042180373472,
+      "n": 200,
+      "rate": 0.255
+     },
+     "reject_fitted": {
+      "mc_se": 0.030820042180373472,
+      "n": 200,
+      "rate": 0.255
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 51,
+      "rate": 0.0
+     }
+    }
+   },
+   "n_dyads": 400,
+   "n_epochs": 40,
+   "replicates": 200,
+   "simulated_reliability": 0.32874372411085234
+  },
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.6051213256000791,
+   "analytic_se": 0.07581582169104306,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.016792855623746664,
+     "n": 200,
+     "rate": 0.06
+    },
+    "p_raw_model": {
+     "mc_se": 0.016792855623746664,
+     "n": 200,
+     "rate": 0.06
+    },
+    "p_standardized_model": {
+     "mc_se": 0.016792855623746664,
+     "n": 200,
+     "rate": 0.06
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.01804161855266872,
+     "n": 200,
+     "rate": 0.07
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.01679285562374667,
+      "n": 200,
+      "rate": 0.94
+     },
+     "empirical_sd": 0.07892718967424411,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "mean": 7.881749059633792e-05,
+     "mean_se": 0.07870740534027722,
+     "median": 0.0038389104856026176,
+     "median_significant_abs": 0.1722659538789971,
+     "reject": {
+      "mc_se": 0.016120638945153507,
+      "n": 200,
+      "rate": 0.055
+     },
+     "reject_fitted": {
+      "mc_se": 0.016120638945153507,
+      "n": 200,
+      "rate": 0.055
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.45454545454545453
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.01804161855266871,
+      "n": 200,
+      "rate": 0.93
+     },
+     "empirical_sd": 0.07712471131711578,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.0004056487289135946,
+     "mean_se": 0.0741340614446245,
+     "median": 0.005540227371133186,
+     "median_significant_abs": 0.1639414915494969,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.01804161855266872,
+      "n": 200,
+      "rate": 0.07
+     },
+     "reject_fitted": {
+      "mc_se": 0.01804161855266872,
+      "n": 200,
+      "rate": 0.07
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5714285714285714
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.01804161855266871,
+      "n": 200,
+      "rate": 0.93
+     },
+     "empirical_sd": 0.0771249559627804,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.00040600100415020076,
+     "mean_se": 0.07413408114067901,
+     "median": 0.005540443431867935,
+     "median_significant_abs": 0.16394252378836816,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.01804161855266872,
+      "n": 200,
+      "rate": 0.07
+     },
+     "reject_fitted": {
+      "mc_se": 0.01804161855266872,
+      "n": 200,
+      "rate": 0.07
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5714285714285714
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.06091280567258557,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": 0.00019710229969868126,
+     "mean_se": 0.06030302428356328,
+     "median": 0.003633351003862812,
+     "median_significant_abs": 0.13676598521022615,
+     "reject": {
+      "mc_se": 0.016792855623746664,
+      "n": 200,
+      "rate": 0.06
+     },
+     "reject_fitted": {
+      "mc_se": 0.016792855623746664,
+      "n": 200,
+      "rate": 0.06
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5833333333333334
+    }
+   },
+   "n_dyads": 400,
+   "n_epochs": 120,
+   "replicates": 200,
+   "simulated_reliability": 0.604439937213608
+  },
+  {
+   "analytic_power": 0.507426948244966,
+   "analytic_reliability": 0.6051213256000791,
+   "analytic_se": 0.07581582169104306,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.03514078826662828,
+     "n": 200,
+     "rate": 0.445
+    },
+    "p_raw_model": {
+     "mc_se": 0.03514078826662828,
+     "n": 200,
+     "rate": 0.445
+    },
+    "p_standardized_model": {
+     "mc_se": 0.03514078826662828,
+     "n": 200,
+     "rate": 0.445
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.03532704346531139,
+     "n": 200,
+     "rate": 0.48
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.014658615214269054,
+      "n": 200,
+      "rate": 0.955
+     },
+     "empirical_sd": 0.07643671166730488,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.435232593200891,
+     "failed": 0,
+     "mean": -0.1493256470905643,
+     "mean_se": 0.07886734215679135,
+     "median": -0.1434451079683653,
+     "median_significant_abs": 0.208689424807934,
+     "reject": {
+      "mc_se": 0.035211858797853886,
+      "n": 200,
+      "rate": 0.455
+     },
+     "reject_fitted": {
+      "mc_se": 0.035211858797853886,
+      "n": 200,
+      "rate": 0.455
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 91,
+      "rate": 0.0
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.014658615214269054,
+      "n": 200,
+      "rate": 0.955
+     },
+     "empirical_sd": 0.07444295023832641,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.3829560232346318,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.14692868499236902,
+     "mean_se": 0.07421798825444513,
+     "median": -0.13372337115532218,
+     "median_significant_abs": 0.19948957926185862,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.03532704346531139,
+      "n": 200,
+      "rate": 0.48
+     },
+     "reject_fitted": {
+      "mc_se": 0.03532704346531139,
+      "n": 200,
+      "rate": 0.48
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 96,
+      "rate": 0.0
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.014658615214269054,
+      "n": 200,
+      "rate": 0.955
+     },
+     "empirical_sd": 0.07444300156436964,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.3829562030614837,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.14692864498714261,
+     "mean_se": 0.07421804211814345,
+     "median": -0.13372301370556516,
+     "median_significant_abs": 0.199490150582916,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.03532704346531139,
+      "n": 200,
+      "rate": 0.48
+     },
+     "reject_fitted": {
+      "mc_se": 0.03532704346531139,
+      "n": 200,
+      "rate": 0.48
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 96,
+      "rate": 0.0
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.05942591732404295,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.11581829745129008,
+     "mean_se": 0.059882654052924415,
+     "median": -0.10897164720391807,
+     "median_significant_abs": 0.16511646867256072,
+     "reject": {
+      "mc_se": 0.03517811819867572,
+      "n": 200,
+      "rate": 0.45
+     },
+     "reject_fitted": {
+      "mc_se": 0.03517811819867572,
+      "n": 200,
+      "rate": 0.45
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 90,
+      "rate": 0.0
+     }
+    }
+   },
+   "n_dyads": 400,
+   "n_epochs": 120,
+   "replicates": 200,
+   "simulated_reliability": 0.604439937213608
+  },
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.11369612910180177,
+   "analytic_se": 0.12367822341961958,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.016120638945153507,
+     "n": 200,
+     "rate": 0.055
+    },
+    "p_raw_model": {
+     "mc_se": 0.015411035007422441,
+     "n": 200,
+     "rate": 0.05
+    },
+    "p_standardized_model": {
+     "mc_se": 0.021676600286945368,
+     "n": 200,
+     "rate": 0.105
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.02489728900904675,
+     "n": 200,
+     "rate": 0.145
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.011094462141412227,
+      "n": 199,
+      "rate": 0.9748743718592965
+     },
+     "empirical_sd": 0.14193914572360883,
+     "estimates_structural_effect": true,
+     "failed": 1,
+     "mean": 0.0038737963080974153,
+     "mean_se": 0.14172240383709275,
+     "median": 0.010181460071916892,
+     "median_significant_abs": 0.24743460537972486,
+     "reject": {
+      "mc_se": 0.011039701082909808,
+      "n": 200,
+      "rate": 0.025
+     },
+     "reject_fitted": {
+      "mc_se": 0.011094462141412227,
+      "n": 199,
+      "rate": 0.02512562814070352
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.8
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.0251272271539786,
+      "n": 198,
+      "rate": 0.8535353535353535
+     },
+     "empirical_sd": 0.12413511374552362,
+     "estimates_structural_effect": true,
+     "failed": 2,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 2,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.0008244207535660611,
+     "mean_se": 0.11348397266344093,
+     "median": -0.0007355075281302882,
+     "median_significant_abs": 0.2051498315885931,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.017432010784760317,
+      "n": 200,
+      "rate": 0.065
+     },
+     "reject_fitted": {
+      "mc_se": 0.017601908333575358,
+      "n": 198,
+      "rate": 0.06565656565656566
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.6153846153846154
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.02524377499739435,
+      "n": 197,
+      "rate": 0.8527918781725888
+     },
+     "empirical_sd": 0.12297817935455059,
+     "estimates_structural_effect": true,
+     "failed": 3,
+     "failed_reasons": {
+      "boundary": 1,
+      "improper": 2,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.0004922835357228502,
+     "mean_se": 0.11280547694170938,
+     "median": -0.0006355707436502888,
+     "median_significant_abs": 0.2051500517031284,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.017432010784760317,
+      "n": 200,
+      "rate": 0.065
+     },
+     "reject_fitted": {
+      "mc_se": 0.01768810258813752,
+      "n": 197,
+      "rate": 0.06598984771573604
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.6153846153846154
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.03917764572980129,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": 0.003572760677355712,
+     "mean_se": 0.04225533321075993,
+     "median": 0.003598313296457275,
+     "median_significant_abs": 0.09612428251230704,
+     "reject": {
+      "mc_se": 0.012062338081814818,
+      "n": 200,
+      "rate": 0.03
+     },
+     "reject_fitted": {
+      "mc_se": 0.012062338081814818,
+      "n": 200,
+      "rate": 0.03
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.6666666666666666
+    }
+   },
+   "n_dyads": 800,
+   "n_epochs": 12,
+   "replicates": 200,
+   "simulated_reliability": 0.11653864497027414
+  },
+  {
+   "analytic_power": 0.22824464619231047,
+   "analytic_reliability": 0.11369612910180177,
+   "analytic_se": 0.12367822341961958,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.032703210851535665,
+     "n": 200,
+     "rate": 0.31
+    },
+    "p_raw_model": {
+     "mc_se": 0.03208582241426889,
+     "n": 200,
+     "rate": 0.29
+    },
+    "p_standardized_model": {
+     "mc_se": 0.034139420030223126,
+     "n": 200,
+     "rate": 0.37
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.03456696399743547,
+     "n": 200,
+     "rate": 0.395
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.008637917432397585,
+      "n": 199,
+      "rate": 0.9849246231155779
+     },
+     "empirical_sd": 0.14254660681412212,
+     "estimates_structural_effect": true,
+     "exaggeration": 2.1912799748706053,
+     "failed": 1,
+     "mean": -0.15809318539242925,
+     "mean_se": 0.14788978444607312,
+     "median": -0.15312126260636902,
+     "median_significant_abs": 0.31908602827667154,
+     "reject": {
+      "mc_se": 0.02592296279363144,
+      "n": 200,
+      "rate": 0.16
+     },
+     "reject_fitted": {
+      "mc_se": 0.02604075731054363,
+      "n": 199,
+      "rate": 0.16080402010050251
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 32,
+      "rate": 0.0
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.022664212699257367,
+      "n": 199,
+      "rate": 0.8844221105527639
+     },
+     "empirical_sd": 0.12177147890170974,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.5413189777537104,
+     "failed": 1,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 1,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.128528509833356,
+     "mean_se": 0.09967361550035776,
+     "median": -0.13372059942173303,
+     "median_significant_abs": 0.22503580865595887,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.03255572146336186,
+      "n": 200,
+      "rate": 0.305
+     },
+     "reject_fitted": {
+      "mc_se": 0.03268322066056007,
+      "n": 199,
+      "rate": 0.3065326633165829
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 61,
+      "rate": 0.0
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.022771160110753762,
+      "n": 198,
+      "rate": 0.8838383838383839
+     },
+     "empirical_sd": 0.12200781462310423,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.5413186658805442,
+     "failed": 2,
+     "failed_reasons": {
+      "boundary": 1,
+      "improper": 1,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.12823152094235807,
+     "mean_se": 0.09968109472065528,
+     "median": -0.13319455597058139,
+     "median_significant_abs": 0.22503564811987167,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.03255572146336186,
+      "n": 200,
+      "rate": 0.305
+     },
+     "reject_fitted": {
+      "mc_se": 0.03281160054259915,
+      "n": 198,
+      "rate": 0.30808080808080807
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 61,
+      "rate": 0.0
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.04088311435813222,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.04285092734112318,
+     "mean_se": 0.042211689749773865,
+     "median": -0.04087459624450753,
+     "median_significant_abs": 0.10430203075653391,
+     "reject": {
+      "mc_se": 0.02489728900904675,
+      "n": 200,
+      "rate": 0.145
+     },
+     "reject_fitted": {
+      "mc_se": 0.02489728900904675,
+      "n": 200,
+      "rate": 0.145
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 29,
+      "rate": 0.0
+     }
+    }
+   },
+   "n_dyads": 800,
+   "n_epochs": 12,
+   "replicates": 200,
+   "simulated_reliability": 0.11653864497027414
+  },
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.3288833209080185,
+   "analytic_se": 0.07271854038766597,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.01804161855266872,
+     "n": 200,
+     "rate": 0.07
+    },
+    "p_raw_model": {
+     "mc_se": 0.01804161855266872,
+     "n": 200,
+     "rate": 0.07
+    },
+    "p_standardized_model": {
+     "mc_se": 0.01918332609325088,
+     "n": 200,
+     "rate": 0.08
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.018624580532189176,
+     "n": 200,
+     "rate": 0.075
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.01679285562374667,
+      "n": 200,
+      "rate": 0.94
+     },
+     "empirical_sd": 0.07690678568418345,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "mean": 0.0034459984236111414,
+     "mean_se": 0.07451539270707293,
+     "median": -0.0023266992524695676,
+     "median_significant_abs": 0.15203123406144115,
+     "reject": {
+      "mc_se": 0.016792855623746664,
+      "n": 200,
+      "rate": 0.06
+     },
+     "reject_fitted": {
+      "mc_se": 0.016792855623746664,
+      "n": 200,
+      "rate": 0.06
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5833333333333334
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.01862458053218917,
+      "n": 200,
+      "rate": 0.925
+     },
+     "empirical_sd": 0.07758044759052772,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.002466766692160314,
+     "mean_se": 0.0719273232069465,
+     "median": -0.0003092700696351308,
+     "median_significant_abs": 0.1389756845057022,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.01918332609325088,
+      "n": 200,
+      "rate": 0.08
+     },
+     "reject_fitted": {
+      "mc_se": 0.01918332609325088,
+      "n": 200,
+      "rate": 0.08
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.375
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.01862458053218917,
+      "n": 200,
+      "rate": 0.925
+     },
+     "empirical_sd": 0.077580369735506,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.0024668083306829337,
+     "mean_se": 0.07192730490118318,
+     "median": -0.0003085228106514295,
+     "median_significant_abs": 0.13897592115818852,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.01918332609325088,
+      "n": 200,
+      "rate": 0.08
+     },
+     "reject_fitted": {
+      "mc_se": 0.01918332609325088,
+      "n": 200,
+      "rate": 0.08
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.375
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.04368711201830323,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": 0.0019142137912558294,
+     "mean_se": 0.04180223616032057,
+     "median": -6.64048511904796e-05,
+     "median_significant_abs": 0.09566675269847673,
+     "reject": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "reject_fitted": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.5
+    }
+   },
+   "n_dyads": 800,
+   "n_epochs": 40,
+   "replicates": 200,
+   "simulated_reliability": 0.3242634922672474
+  },
+  {
+   "analytic_power": 0.540961440420093,
+   "analytic_reliability": 0.3288833209080185,
+   "analytic_se": 0.07271854038766597,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.03517811819867572,
+     "n": 200,
+     "rate": 0.55
+    },
+    "p_raw_model": {
+     "mc_se": 0.03514078826662828,
+     "n": 200,
+     "rate": 0.555
+    },
+    "p_standardized_model": {
+     "mc_se": 0.03500714212842859,
+     "n": 200,
+     "rate": 0.57
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.035099857549568486,
+     "n": 200,
+     "rate": 0.56
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.016120638945153514,
+      "n": 200,
+      "rate": 0.945
+     },
+     "empirical_sd": 0.0770407418297757,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.381427507877224,
+     "failed": 0,
+     "mean": -0.14891088034389077,
+     "mean_se": 0.075483411185378,
+     "median": -0.1563487548279316,
+     "median_significant_abs": 0.2015675194771713,
+     "reject": {
+      "mc_se": 0.03526861210765175,
+      "n": 200,
+      "rate": 0.535
+     },
+     "reject_fitted": {
+      "mc_se": 0.03526861210765175,
+      "n": 200,
+      "rate": 0.535
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 107,
+      "rate": 0.0
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.01862458053218917,
+      "n": 200,
+      "rate": 0.925
+     },
+     "empirical_sd": 0.07529366557913537,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.2834433455115488,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.14424115011049018,
+     "mean_se": 0.06981770728365913,
+     "median": -0.1419363031157507,
+     "median_significant_abs": 0.19133657885041175,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.035099857549568486,
+      "n": 200,
+      "rate": 0.56
+     },
+     "reject_fitted": {
+      "mc_se": 0.035099857549568486,
+      "n": 200,
+      "rate": 0.56
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 112,
+      "rate": 0.0
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.01862458053218917,
+      "n": 200,
+      "rate": 0.925
+     },
+     "empirical_sd": 0.07529366843724603,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.2834428245983587,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.1442410890300015,
+     "mean_se": 0.06981770569563313,
+     "median": -0.14193595610537638,
+     "median_significant_abs": 0.19133694979759908,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.035099857549568486,
+      "n": 200,
+      "rate": 0.56
+     },
+     "reject_fitted": {
+      "mc_se": 0.035099857549568486,
+      "n": 200,
+      "rate": 0.56
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 112,
+      "rate": 0.0
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.044470974167619436,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.08374499210330852,
+     "mean_se": 0.04163879104645403,
+     "median": -0.08514987202527113,
+     "median_significant_abs": 0.11475081043467861,
+     "reject": {
+      "mc_se": 0.03534826728426727,
+      "n": 200,
+      "rate": 0.51
+     },
+     "reject_fitted": {
+      "mc_se": 0.03534826728426727,
+      "n": 200,
+      "rate": 0.51
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 102,
+      "rate": 0.0
+     }
+    }
+   },
+   "n_dyads": 800,
+   "n_epochs": 40,
+   "replicates": 200,
+   "simulated_reliability": 0.3242634922672474
+  },
+  {
+   "analytic_power": 0.05,
+   "analytic_reliability": 0.6051213256000791,
+   "analytic_se": 0.05360988163896669,
+   "effect": 0.0,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.015411035007422441,
+     "n": 200,
+     "rate": 0.05
+    },
+    "p_raw_model": {
+     "mc_se": 0.015411035007422441,
+     "n": 200,
+     "rate": 0.05
+    },
+    "p_standardized_model": {
+     "mc_se": 0.015411035007422441,
+     "n": 200,
+     "rate": 0.05
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.015411035007422441,
+     "n": 200,
+     "rate": 0.05
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.01679285562374667,
+      "n": 200,
+      "rate": 0.94
+     },
+     "empirical_sd": 0.0564241615946474,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "mean": 0.006375652376077703,
+     "mean_se": 0.055119907543433745,
+     "median": 0.002523107780114872,
+     "median_significant_abs": 0.1327371803484068,
+     "reject": {
+      "mc_se": 0.016120638945153507,
+      "n": 200,
+      "rate": 0.055
+     },
+     "reject_fitted": {
+      "mc_se": 0.016120638945153507,
+      "n": 200,
+      "rate": 0.055
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.18181818181818182
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.015411035007422448,
+      "n": 200,
+      "rate": 0.95
+     },
+     "empirical_sd": 0.056007645969478104,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.006388240045863426,
+     "mean_se": 0.05364185747054052,
+     "median": 0.0016323215229571333,
+     "median_significant_abs": 0.12802838236133535,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "reject_fitted": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.1
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.015411035007422448,
+      "n": 200,
+      "rate": 0.95
+     },
+     "empirical_sd": 0.05600777321871618,
+     "estimates_structural_effect": true,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": 0.006388168620844339,
+     "mean_se": 0.05364183526224111,
+     "median": 0.0016321722964488096,
+     "median_significant_abs": 0.12802972644038416,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "reject_fitted": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.1
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.043859369057811404,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": 0.004792575526898767,
+     "mean_se": 0.042033271777026655,
+     "median": 0.00233194947740728,
+     "median_significant_abs": 0.1010138694917774,
+     "reject": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "reject_fitted": {
+      "mc_se": 0.015411035007422441,
+      "n": 200,
+      "rate": 0.05
+     },
+     "replicates": 200,
+     "significant_negative_share": 0.1
+    }
+   },
+   "n_dyads": 800,
+   "n_epochs": 120,
+   "replicates": 200,
+   "simulated_reliability": 0.6053539138662898
+  },
+  {
+   "analytic_power": 0.7989933886455413,
+   "analytic_reliability": 0.6051213256000791,
+   "analytic_se": 0.05360988163896669,
+   "effect": -0.15,
+   "latent_tests": {
+    "p_lrt": {
+     "mc_se": 0.031016124838541645,
+     "n": 200,
+     "rate": 0.74
+    },
+    "p_raw_model": {
+     "mc_se": 0.031016124838541645,
+     "n": 200,
+     "rate": 0.74
+    },
+    "p_standardized_model": {
+     "mc_se": 0.031016124838541645,
+     "n": 200,
+     "rate": 0.74
+    },
+    "p_standardized_robust": {
+     "mc_se": 0.030820042180373472,
+     "n": 200,
+     "rate": 0.745
+    }
+   },
+   "methods": {
+    "calibrated_two_stage": {
+     "coverage": {
+      "mc_se": 0.014658615214269054,
+      "n": 200,
+      "rate": 0.955
+     },
+     "empirical_sd": 0.05521694188829345,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.1302106535552163,
+     "failed": 0,
+     "mean": -0.14457859457251615,
+     "mean_se": 0.05515324587190596,
+     "median": -0.14606871693680548,
+     "median_significant_abs": 0.16647512367405176,
+     "reject": {
+      "mc_se": 0.031206970375222264,
+      "n": 200,
+      "rate": 0.735
+     },
+     "reject_fitted": {
+      "mc_se": 0.031206970375222264,
+      "n": 200,
+      "rate": 0.735
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 147,
+      "rate": 0.0
+     }
+    },
+    "latent_joint": {
+     "coverage": {
+      "mc_se": 0.015411035007422448,
+      "n": 200,
+      "rate": 0.95
+     },
+     "empirical_sd": 0.054410646612732975,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.1085048723469728,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.14339840955207206,
+     "mean_se": 0.052880325273601,
+     "median": -0.1428170834535153,
+     "median_significant_abs": 0.16354966003850993,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.030618621784789725,
+      "n": 200,
+      "rate": 0.75
+     },
+     "reject_fitted": {
+      "mc_se": 0.030618621784789725,
+      "n": 200,
+      "rate": 0.75
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 150,
+      "rate": 0.0
+     }
+    },
+    "latent_joint_single": {
+     "coverage": {
+      "mc_se": 0.015411035007422448,
+      "n": 200,
+      "rate": 0.95
+     },
+     "empirical_sd": 0.05441052919598865,
+     "estimates_structural_effect": true,
+     "exaggeration": 1.1085052409988354,
+     "failed": 0,
+     "failed_reasons": {
+      "boundary": 0,
+      "improper": 0,
+      "not_converged": 0,
+      "singular": 0
+     },
+     "improper_seen": 200,
+     "mean": -0.14339849284559728,
+     "mean_se": 0.052880300227595205,
+     "median": -0.14281721585319657,
+     "median_significant_abs": 0.16355184875434792,
+     "not_converged": 0,
+     "reject": {
+      "mc_se": 0.030618621784789725,
+      "n": 200,
+      "rate": 0.75
+     },
+     "reject_fitted": {
+      "mc_se": 0.030618621784789725,
+      "n": 200,
+      "rate": 0.75
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 150,
+      "rate": 0.0
+     }
+    },
+    "naive_two_stage": {
+     "empirical_sd": 0.04292446805914972,
+     "estimates_structural_effect": false,
+     "failed": 0,
+     "mean": -0.11251804461824748,
+     "mean_se": 0.04175575169661506,
+     "median": -0.11367231371271154,
+     "median_significant_abs": 0.12814481840574585,
+     "reject": {
+      "mc_se": 0.030820042180373472,
+      "n": 200,
+      "rate": 0.745
+     },
+     "reject_fitted": {
+      "mc_se": 0.030820042180373472,
+      "n": 200,
+      "rate": 0.745
+     },
+     "replicates": 200,
+     "significant_negative_share": 1.0,
+     "wrong_sign": {
+      "mc_se": 0.0,
+      "n": 149,
+      "rate": 0.0
+     }
+    }
+   },
+   "n_dyads": 800,
+   "n_epochs": 120,
+   "replicates": 200,
+   "simulated_reliability": 0.6053539138662898
+  }
+ ],
+ "seed": 20261220,
+ "synthetic": true
+}

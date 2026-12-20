@@ -1,0 +1,151 @@
+{
+ "synthetic": true,
+ "method": "calibrated_two_stage",
+ "outcome": "y_mother",
+ "first_seed": 9000,
+ "seed_stride_between_worlds": 1000000,
+ "worlds": {
+  "published_null": {
+   "dyads": 166,
+   "epochs": 12,
+   "true_interaction": 0.0,
+   "coefficient_estimates_the_true_interaction": true,
+   "cohorts": 4000,
+   "fitted": 3348,
+   "error_is_hc3_alone": 0,
+   "sd_of_estimate": 0.34029237558439757,
+   "with_first_stage": {
+    "rejects": 0.014038231780167264,
+    "rejects_mc_se": 0.0020332628100947618,
+    "mean_error": 0.43852134948085225,
+    "largest_error": 10.133424007255703,
+    "coverage": 0.9859617682198327
+   },
+   "hc3_alone": {
+    "rejects": 0.04032258064516129,
+    "rejects_mc_se": 0.0033997272246013015,
+    "mean_error": 0.3276162821530772,
+    "largest_error": 1.4518737996840234,
+    "coverage": 0.9596774193548387
+   }
+  },
+  "published_hidden_moderator": {
+   "dyads": 166,
+   "epochs": 12,
+   "true_interaction": 0.0,
+   "coefficient_estimates_the_true_interaction": false,
+   "cohorts": 4000,
+   "fitted": 3355,
+   "error_is_hc3_alone": 0,
+   "sd_of_estimate": 0.36749819533946215,
+   "with_first_stage": {
+    "rejects": 0.019672131147540985,
+    "rejects_mc_se": 0.0023975358937344685,
+    "mean_error": 0.46657107020237354,
+    "largest_error": 10.540314890298854
+   },
+   "hc3_alone": {
+    "rejects": 0.048286140089418776,
+    "rejects_mc_se": 0.003700992285062687,
+    "mean_error": 0.35364263998556117,
+    "largest_error": 1.859506522416737
+   }
+  },
+  "published_signal": {
+   "dyads": 166,
+   "epochs": 12,
+   "true_interaction": -0.15,
+   "coefficient_estimates_the_true_interaction": true,
+   "cohorts": 4000,
+   "fitted": 3330,
+   "error_is_hc3_alone": 0,
+   "sd_of_estimate": 0.3434538438987855,
+   "with_first_stage": {
+    "rejects": 0.03783783783783784,
+    "rejects_mc_se": 0.0033064744870045207,
+    "mean_error": 0.43826368941793975,
+    "largest_error": 7.647188371639145,
+    "coverage": 0.9756756756756757
+   },
+   "hc3_alone": {
+    "rejects": 0.08288288288288288,
+    "rejects_mc_se": 0.004777742144818401,
+    "mean_error": 0.3253171083939673,
+    "largest_error": 1.4403206392470103,
+    "coverage": 0.9390390390390391
+   }
+  },
+  "published_as_reported": {
+   "dyads": 166,
+   "epochs": 12,
+   "true_interaction": -0.5,
+   "coefficient_estimates_the_true_interaction": true,
+   "cohorts": 4000,
+   "fitted": 3368,
+   "error_is_hc3_alone": 0,
+   "sd_of_estimate": 0.4353227758976491,
+   "with_first_stage": {
+    "rejects": 0.166270783847981,
+    "rejects_mc_se": 0.006415558079934031,
+    "mean_error": 0.6550311064552221,
+    "largest_error": 18.465194839106882,
+    "coverage": 0.9706057007125891
+   },
+   "hc3_alone": {
+    "rejects": 0.32868171021377673,
+    "rejects_mc_se": 0.008094051574957815,
+    "mean_error": 0.3721860677107548,
+    "largest_error": 1.848828672719017,
+    "coverage": 0.9308194774346793
+   }
+  },
+  "proposed_null": {
+   "dyads": 800,
+   "epochs": 120,
+   "true_interaction": 0.0,
+   "coefficient_estimates_the_true_interaction": true,
+   "cohorts": 4000,
+   "fitted": 4000,
+   "error_is_hc3_alone": 0,
+   "sd_of_estimate": 0.05222222348476304,
+   "with_first_stage": {
+    "rejects": 0.052,
+    "rejects_mc_se": 0.003510555511596419,
+    "mean_error": 0.052422379666651836,
+    "largest_error": 0.07607060363696791,
+    "coverage": 0.948
+   },
+   "hc3_alone": {
+    "rejects": 0.05225,
+    "rejects_mc_se": 0.003518520196758859,
+    "mean_error": 0.05242059656863282,
+    "largest_error": 0.07607893742681505,
+    "coverage": 0.94775
+   }
+  },
+  "proposed_signal": {
+   "dyads": 800,
+   "epochs": 120,
+   "true_interaction": -0.15,
+   "coefficient_estimates_the_true_interaction": true,
+   "cohorts": 4000,
+   "fitted": 4000,
+   "error_is_hc3_alone": 0,
+   "sd_of_estimate": 0.05188453598316735,
+   "with_first_stage": {
+    "rejects": 0.81775,
+    "rejects_mc_se": 0.006103993313806955,
+    "mean_error": 0.05270154257233405,
+    "largest_error": 0.08572456021201383,
+    "coverage": 0.952
+   },
+   "hc3_alone": {
+    "rejects": 0.81775,
+    "rejects_mc_se": 0.006103993313806955,
+    "mean_error": 0.05268316606379802,
+    "largest_error": 0.08549241831660642,
+    "coverage": 0.952
+   }
+  }
+ }
+}

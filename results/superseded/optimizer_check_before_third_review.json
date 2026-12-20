@@ -1,0 +1,123 @@
+{
+ "synthetic": true,
+ "tolerance_loglik": 0.05,
+ "wider_search_starts": 32,
+ "seed": 8000,
+ "residual_variance_floor": 0.01,
+ "worlds": {
+  "synchrony inert": {
+   "cohorts": 120,
+   "search_short_of_wider_search": 0,
+   "search_better_than_wider_search": 0,
+   "largest_shortfall": 0.008756766234000679,
+   "single_start_short_of_wider_search": 8,
+   "wider_search_best_is_improper": 24,
+   "wider_search_best_came_from_a_root_start": 4,
+   "search_reports_improper": 24,
+   "search_and_wider_search_disagree_on_improper": 0,
+   "single_start_reports_improper": 24,
+   "search_gives_an_estimate": 93,
+   "single_start_gives_an_estimate": 91,
+   "both_give_an_estimate": 91,
+   "both_give_an_estimate_with_opposite_signs": 1,
+   "search_significant": 7,
+   "single_start_significant": 6,
+   "significant_in_one_but_not_the_other": 1,
+   "search_not_converged": 0,
+   "search_no_estimate_for_another_reason": 0
+  },
+  "hidden moderator -0.30": {
+   "cohorts": 120,
+   "search_short_of_wider_search": 0,
+   "search_better_than_wider_search": 0,
+   "largest_shortfall": 2.6854519092012197e-05,
+   "single_start_short_of_wider_search": 14,
+   "wider_search_best_is_improper": 22,
+   "wider_search_best_came_from_a_root_start": 8,
+   "search_reports_improper": 22,
+   "search_and_wider_search_disagree_on_improper": 0,
+   "single_start_reports_improper": 24,
+   "search_gives_an_estimate": 96,
+   "single_start_gives_an_estimate": 88,
+   "both_give_an_estimate": 88,
+   "both_give_an_estimate_with_opposite_signs": 3,
+   "search_significant": 9,
+   "single_start_significant": 8,
+   "significant_in_one_but_not_the_other": 1,
+   "search_not_converged": 0,
+   "search_no_estimate_for_another_reason": 0
+  },
+  "true interaction -0.15": {
+   "cohorts": 120,
+   "search_short_of_wider_search": 1,
+   "search_better_than_wider_search": 0,
+   "largest_shortfall": 0.06415873031096453,
+   "single_start_short_of_wider_search": 9,
+   "wider_search_best_is_improper": 22,
+   "wider_search_best_came_from_a_root_start": 6,
+   "search_reports_improper": 22,
+   "search_and_wider_search_disagree_on_improper": 0,
+   "single_start_reports_improper": 21,
+   "search_gives_an_estimate": 97,
+   "single_start_gives_an_estimate": 95,
+   "both_give_an_estimate": 95,
+   "both_give_an_estimate_with_opposite_signs": 2,
+   "search_significant": 9,
+   "single_start_significant": 9,
+   "significant_in_one_but_not_the_other": 0,
+   "search_not_converged": 0,
+   "search_no_estimate_for_another_reason": 0
+  }
+ },
+ "total": {
+  "cohorts": 360,
+  "search_short_of_wider_search": 1,
+  "search_better_than_wider_search": 0,
+  "single_start_short_of_wider_search": 31,
+  "wider_search_best_is_improper": 68,
+  "wider_search_best_came_from_a_root_start": 18,
+  "search_reports_improper": 68,
+  "search_and_wider_search_disagree_on_improper": 0,
+  "single_start_reports_improper": 69,
+  "search_gives_an_estimate": 286,
+  "single_start_gives_an_estimate": 274,
+  "both_give_an_estimate": 274,
+  "both_give_an_estimate_with_opposite_signs": 6,
+  "search_significant": 25,
+  "single_start_significant": 23,
+  "significant_in_one_but_not_the_other": 2,
+  "search_not_converged": 0,
+  "search_no_estimate_for_another_reason": 0,
+  "largest_shortfall": 0.06415873031096453
+ },
+ "floor_profile": {
+  "world": "synchrony inert",
+  "cohorts": 120,
+  "floors": {
+   "0.001": {
+    "estimate": 93,
+    "improper": 24,
+    "significant": 7,
+    "estimate_status_differs_from_floor_0.01": 0,
+    "significance_differs_from_floor_0.01": 0,
+    "largest_change_in_estimate_where_both_estimate": 0.0
+   },
+   "0.01": {
+    "estimate": 93,
+    "improper": 24,
+    "significant": 7,
+    "estimate_status_differs_from_floor_0.01": 0,
+    "significance_differs_from_floor_0.01": 0,
+    "largest_change_in_estimate_where_both_estimate": 0.0
+   },
+   "0.05": {
+    "estimate": 93,
+    "improper": 24,
+    "significant": 7,
+    "estimate_status_differs_from_floor_0.01": 0,
+    "significance_differs_from_floor_0.01": 0,
+    "largest_change_in_estimate_where_both_estimate": 1.6854566022017625e-07
+   }
+  }
+ }
+}
