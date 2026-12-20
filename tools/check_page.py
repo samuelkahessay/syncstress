@@ -38,12 +38,14 @@ KIT_EXPECTED_CONSOLE = '[kit-check-missing]'
 
 # Text or markup each route always contains once its view has rendered.
 EXPECTED = {
-    "overview": ["What it found", "Synthetic data only.", "Nothing here shows the published finding is wrong.", 'class="tile"'],
-    "evidence": ["Evidence map", 'class="claim"', 'class="node"'],
-    "published": ["What the published numbers imply", "Inputs, each tied to where it is printed"],
-    "design": ["Causal design", 'class="dag wb-svg"', "Every edge, with what supports it"],
-    "stress": ["Stress test on synthetic cohorts", 'id="legacy-histogram"', 'id="legacy-reliability"', 'id="legacy-power"'],
-    "calculator": ["Design calculator", 'id="legacy-reliability"', "Usable recording per dyad", "Dyads needed for 80% power"],
+    "overview": ["How this was checked", "Synthetic data only.", "Nothing here shows the published finding is wrong.", 'class="tile"',
+                 *(f'id="{name}"' for name in ("dyad-trace", "published-fan", "reliability-cloud", "cohort-rain", "hidden-dose", "impostors", "power-landscape", "decision-rule")),
+                 "Figure 8"],
+    "evidence": ["Evidence map", 'class="claim"', 'id="claim-map"'],
+    "published": ["What the published numbers imply", "Inputs, each tied to where it is printed", 'id="published-fan"', 'id="retrodesign"', 'id="variance-u"'],
+    "design": ["Causal design", 'class="dag wb-svg"', 'id="causal-diagram"', "Every edge, with what supports it"],
+    "stress": ["Stress test on synthetic cohorts", 'id="world-matrix"', 'id="cohort-rain"', 'id="hidden-dose"', 'id="impostors"', 'id="decision-rule"'],
+    "calculator": ["Design calculator", 'id="power-landscape"', 'id="reliability-cloud"', "Usable recording per dyad", "Dyads needed for 80% power"],
     "documents": ["Reviewer brief", 'class="doc"'],
     "gallery": ["0 figure errors", 'class="gallery-name"'],
     "kit": ["KIT OK"],
@@ -279,7 +281,8 @@ def main() -> int:
         print("check_page: skipped, no Chromium found (set CHROME or install Playwright's chrome-headless-shell)")
         return 0
     args.out.mkdir(parents=True, exist_ok=True)
-    loads = [Load(route, theme, 1400) for route in EXPECTED if route != "kit" for theme in ("light", "dark")]
+    # The dark loads run with reduced motion, so their screenshots show the cohort dots where they land.
+    loads = [Load(route, theme, 1400, reduced_motion=theme == "dark") for route in EXPECTED if route != "kit" for theme in ("light", "dark")]
     loads += [Load(route, theme, 390) for route in NARROW_ROUTES for theme in ("light", "dark")]
     loads += [Load("overview", "system", 1400), Load("kit", "light", 1400), Load("kit", "dark", 1400, reduced_motion=True)]
     with tempfile.TemporaryDirectory() as tmp:

@@ -85,6 +85,7 @@
     illustration: { label: "Illustration from the planning formula, not data", icon: [["M1.5 9.5c2-5 4-5 5.5-1.5s4 3.5 5.5-3", 1.4], ["M1.5 12.5h2M6 12.5h2M10.5 12.5h2", 1]] },
     example: { label: "One synthetic example cohort", icon: [["M7 2a5 5 0 1 0 0 10a5 5 0 1 0 0-10", 1.3], ["M7 7h.01", 3]] },
     evidence: { label: "Evidence base, sources checked", icon: [["M2 7.5l3 3 7-7", 1.6]] },
+    assumption: { label: "Assumed structure, not a result", icon: [["M2.5 3.5h3v3h-3zM8.5 7.5h3v3h-3z", 1.2], ["M5.5 5l3 4", 1.2]] },
   };
   function basisChip(key) {
     const b = BASIS[key];

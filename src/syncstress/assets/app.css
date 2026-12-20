@@ -101,7 +101,7 @@ main > section + section { margin-top: 44px; }
 
 /* ------------------------------------------------------------------- prose */
 .reading { max-width: var(--reading); }
-.lede, .prose, .doc, .finding-text, .fig-deck, .fig-note, .claim-statement { font-family: var(--font-serif); }
+.lede, .prose, .doc, .fig-deck, .fig-note, .claim-statement { font-family: var(--font-serif); }
 .lede { font-size: 19px; line-height: 1.55; max-width: 68ch; margin-bottom: 14px; }
 .prose { font-size: 17px; line-height: 1.6; max-width: 68ch; }
 .sub { color: var(--text-secondary); max-width: 72ch; margin: 0 0 16px; }
@@ -122,12 +122,6 @@ ul.plain li { margin: 6px 0; }
 .tile-label { font-size: 13px; color: var(--text-secondary); }
 .tile-value { font-size: 28px; font-weight: 650; line-height: 1.15; margin: 4px 0 2px; letter-spacing: -0.01em; align-self: end; }
 .tile-note { font-size: 12.5px; color: var(--text-secondary); }
-.findings { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-top: 6px; }
-.finding { background: var(--surface-1); border: 1px solid var(--rule); border-radius: var(--radius-fig); padding: 16px 18px; display: flex; flex-direction: column; }
-.finding-source { font-size: 13px; color: var(--text-secondary); margin: 0; }
-.finding-big { font-size: 24px; font-weight: 650; margin: 2px 0 8px; letter-spacing: -0.01em; }
-.finding-text { font-size: 15.5px; line-height: 1.55; flex: 1; }
-.finding-links { margin: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
 /* ------------------------------------------------------------ figure frame */
 .fig { margin: 0; background: var(--surface-1); border: 1px solid var(--rule); border-radius: var(--radius-fig); padding: 18px 20px 14px; min-width: 0; }
@@ -225,29 +219,8 @@ tbody tr:last-child td { border-bottom: 0; }
 th { font-weight: 600; color: var(--text-secondary); font-size: 12.5px; background: var(--surface-2); }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 td.num { white-space: nowrap; }
-tr.rowbtn { cursor: pointer; }
-tr.rowbtn:hover td { background: var(--surface-hover); }
-tr.rowbtn[aria-selected="true"] td { background: var(--surface-2); }
-tr.rowbtn[aria-selected="true"] td:first-child { box-shadow: inset 3px 0 0 var(--text-primary); }
-.ratecell { display: grid; grid-template-columns: 3.4em 1fr; gap: 6px; align-items: center; min-width: 110px; }
-.ratebar { position: relative; height: 8px; background: var(--grid); border-radius: 0 4px 4px 0; }
-.ratebar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 0 4px 4px 0; background: var(--series-1); }
-.ratebar.inert i { background: var(--series-2); }
-table.worlds th, table.worlds td { padding: 7px 8px; }
-table.worlds th:first-child, table.worlds td:first-child { min-width: 200px; }
-table.worlds .ratecell { min-width: 96px; grid-template-columns: 3.1em 1fr; }
-.ratebar b { position: absolute; top: -3px; bottom: -3px; width: 1.5px; background: var(--text-secondary); left: 5%; }
 
 /* --------------------------------------------------------------- evidence */
-.board { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin-bottom: 20px; }
-.node { display: flex; flex-direction: column; text-align: left; appearance: none; font: inherit; color: inherit; cursor: pointer;
-  background: var(--surface-1); border: 1px solid var(--rule); border-radius: var(--radius-fig); padding: 12px 14px; }
-.node:hover { border-color: var(--rule-strong); }
-.node[aria-pressed="true"] { border-color: var(--text-primary); box-shadow: inset 0 0 0 1px var(--text-primary); }
-.node .nid { font: 600 12px var(--font-mono); color: var(--text-secondary); }
-.node .ntitle { font-weight: 650; margin: 2px 0 4px; }
-.node .nsum { font-size: 12.5px; color: var(--text-secondary); min-height: 3.2em; }
-.node .ncounts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .claim { background: var(--surface-1); border: 1px solid var(--rule); border-radius: var(--radius-fig); padding: 14px 16px; margin-bottom: 10px; }
 .claim header, .drawer header { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-bottom: 8px; }
 .cid { font: 600 12px var(--font-mono); color: var(--text-secondary); }
@@ -321,3 +294,12 @@ dl.kv dd { margin: 0; }
   body, .viz-root { background: #fff; }
   .fig, .panel, .tile, .finding { break-inside: avoid; }
 }
+
+/* Overview: prose in the reading column, each figure at the full content width beneath it. */
+.step .reading { margin-bottom: 18px; }
+.step h2, .reading h2 { margin-bottom: 10px; }
+.calc-charts { display: grid; gap: 16px; min-width: 0; }
+.world-detail { display: grid; gap: 16px; min-width: 0; }
+.world-detail:focus { outline: none; }
+.world-detail > .sub, .world-detail > h2, .world-detail > h3 { margin: 0; }
+.dag-scroll { border: 0; margin: 0; }

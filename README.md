@@ -14,11 +14,12 @@ Open `workbench/index.html` in a browser, or read the same page at <https://samu
 
 | Tab | What it shows |
 |---|---|
-| Evidence map | Every claim that bears on one hypothesis and five alternatives. Each published finding carries a verbatim quote, its source, design, sample and limits, and a record of the check that found the quote in the source. Inferences and search gaps are labelled as such. |
-| Published numbers | What the paper's own tables imply, and where each input is printed. |
+| Overview | The argument in eight figures: one dyad's recording, the reported finding, how well three minutes measures a dyad, what the published design returns when the truth is known, two impostors, and a design that could tell. |
+| Evidence map | One mark per claim, laid out by hypothesis and by whether it supports or challenges the buffering reading. Every claim that bears on one hypothesis and five alternatives. Each published finding carries a verbatim quote, its source, design, sample and limits, and a record of the check that found the quote in the source. Inferences and search gaps are labelled as such. |
+| Published numbers | What the paper's own tables imply, drawn: the reported simple slopes, the size a significant estimate must have, and the model-implied spread of the outcome. Then where each input is printed. |
 | Causal design | The assumed diagram, estimand, bias risks, negative controls and sensitivity analyses. |
-| Stress test | How each analysis behaves across synthetic worlds in which the truth is known, with the distribution of estimates in each. |
-| Design calculator | Power and exaggeration for any sample size, recording length or moderator reliability. |
+| Stress test | A matrix of every analysis in every synthetic world, where the truth is known. Selecting a world shows each of its cohorts as one dot. |
+| Design calculator | Power and exaggeration for any sample size, recording length or moderator reliability, with a power map over dyads and minutes. |
 | Documents | The reviewer brief, scientific case, study design, validation plan, novelty search and decision log. |
 
 Start with `docs/brief.md` for the one-page version.

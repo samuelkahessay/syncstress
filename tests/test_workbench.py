@@ -58,7 +58,7 @@ def test_page_loads_every_script_once_in_order(page):
     """The formulas, then the kit, then every figure file by name, then the views that place the figures."""
     names = [p.name for p in PAGE_SCRIPTS]
     assert names[:2] == ["calc.js", "kit.js"] and names[-1] == "views.js"
-    assert names[2:-1] == sorted(n for n in names if n.startswith("fig_")) and "fig_legacy.js" in names
+    assert names[2:-1] == sorted(n for n in names if n.startswith("fig_")) and len(names) > 3
     loaded = re.findall(r"<script>/\* (\S+\.js) \*/", page)
     assert loaded == names
 
