@@ -2,6 +2,15 @@
 
 # Synchrony stress test
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset=".github/readme/reliability-dark-still.jpg">
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/reliability-light-still.jpg">
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/reliability-dark.svg">
+  <img src=".github/readme/reliability-light.svg" width="100%" alt="Left, twelve-epoch traces from three synthetic mother and infant pairs. Right, the estimated reliability of one pair’s synchrony score rises from 0.11 at 12 epochs to 0.50 at 80.">
+</picture>
+
+*The traces are synthetic. The curve is a planning estimate computed from the paper's published variances, not a value the paper reports.*
+
 An evidence-to-hypothesis workbench built around one published result: Lan et al. (2024), *Maternal postnatal depressive symptoms and children's internalizing problems: the moderating role of mother-infant RSA synchrony* ([PMC10932888](https://pmc.ncbi.nlm.nih.gov/articles/PMC10932888/)).
 
 It asks whether the reported synchrony-by-depression interaction is specific to dyadic co-regulation, or is what a 3-minute measurement and a latent-moderator model would return anyway. It answers with sourced evidence, arithmetic on the published numbers, a study design with falsification tests, and a simulation in which the truth is known.
@@ -118,6 +127,11 @@ More in `docs/decisions.md`, including two of this project's own ideas that fail
 
 ## Independent review
 
+Models from two other vendors reviewed the project over several rounds and found errors that changed its results, including a false headline statement that was withdrawn. No domain expert has reviewed it.
+
+<details>
+<summary>What each round found and what changed</summary>
+
 A model from a different vendor reviewed the citations, the calculations and the critical assumptions without write access. It confirmed that the sampled quotes were present in their sources, that every published number matched, that its own arithmetic reproduced the audit, and that the model's likelihood agreed with numerical integration. It also found fourteen problems. The ones that changed results:
 
 | Finding | Response |
@@ -179,6 +193,8 @@ The same reviewer then re-checked the correction against an independent derivati
 |---|---|
 | The corrected error is first order. At the published design, where the spread of synchrony across dyads is weakly identified, it is conservative: the reviewer measured a 3.0% false-positive rate and 14.0% power for an interaction of -0.50, against 6.0% and 28.5% with the uncorrected error. | Stated as a limit and measured here on 4,000 cohorts a world: 1.4% against 4.0% with synchrony inert, and identical rates at the proposed design (`docs/results.md`, section 9). The estimator is unchanged. The analysis command reports both errors. |
 | The fallback to the uncorrected error is not counted in the simulation, and the tests of the correction cannot see the sign of its cross term. | Both stated. No fallback in 21,401 fits counted here. The sign was confirmed by the reviewer against the weighted refit and here by a delete-one-dyad jackknife. |
+
+</details>
 
 The full list, with what was not acted on, is in `docs/decisions.md`.
 
